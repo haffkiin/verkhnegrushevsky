@@ -149,6 +149,7 @@
           <button class="chip" type="button" data-kind="all" aria-pressed="true">Все</button>
           <button class="chip" type="button" data-kind="video" aria-pressed="false">Видео</button>
           <button class="chip" type="button" data-kind="clip" aria-pressed="false">Клипы</button>
+          <button class="chip" type="button" data-kind="external" aria-pressed="false">YouTube</button>
         </div>
 
         <p class="small" id="vid-count" aria-live="polite" style="margin-bottom: var(--space-lg);">Загрузка каталога видео…</p>
@@ -192,7 +193,7 @@
       return m ? m[1] : 'Без даты';
     }
 
-    function createPosterFallback(v) {
+    function createPosterFallback(v, isExternal) {
       const box = document.createElement('div');
       box.className = 'video-fallback';
       if (v.thumb) {
@@ -209,10 +210,12 @@
       cta.href = v.source_url;
       cta.target = '_blank';
       cta.rel = 'noopener';
-      cta.textContent = 'Смотреть видео на ВК';
+      cta.textContent = isExternal ? 'Смотреть на YouTube' : 'Смотреть видео на ВК';
       const note = document.createElement('span');
       note.className = 'video-fallback__note';
-      note.textContent = 'Веб-версия портала (локальные MP4 играют при запуске с диска)';
+      note.textContent = isExternal
+        ? `Внешний ролик (${v.source_site || 'YouTube'})`
+        : 'Веб-версия портала (локальные MP4 играют при запуске с диска)';
       ov.append(cta, note);
       box.appendChild(ov);
       return box;
@@ -222,16 +225,18 @@
       const q = searchEl.value.trim().toLowerCase();
       const yr = yearEl.value;
       const list = ALL_V.filter((v) => {
-        if (!v.file) return false;
+        if (!v.file && v.kind !== 'external') return false;
         if (activeKind !== 'all' && v.kind !== activeKind) return false;
         if (yr !== 'all' && getYear(v) !== yr) return false;
         if (q && !`${v.title} ${v.date || ''} ${v.source_site || ''}`.toLowerCase().includes(q)) return false;
         return true;
       });
+      const localCount = list.filter((v) => v.file).length;
+      const extCount = list.filter((v) => v.kind === 'external').length;
       const totalMb = list.reduce((s, v) => s + (v.size_mb || 0), 0).toFixed(1);
       countEl.textContent = localMp4Available
-        ? `Показано ${list.length} роликов (${totalMb} МБ локально)`
-        : `Показано ${list.length} роликов (онлайн-версия: постеры и прямой переход в ВК; локальные MP4 ${totalMb} МБ доступны при запуске с диска)`;
+        ? `Показано ${list.length} роликов (${localCount} локальных MP4, ${totalMb} МБ${extCount ? `, +${extCount} YouTube` : ''})`
+        : `Показано ${list.length} роликов (онлайн-версия: постеры и прямой переход к первоисточнику; локальные MP4 ${totalMb} МБ доступны при запуске с диска)`;
       grid.innerHTML = '';
       if (!list.length) {
         const p = document.createElement('p');
@@ -243,6 +248,7 @@
       list.forEach((v) => {
         const card = document.createElement('article');
         card.className = 'video-card';
+        const isExt = v.kind === 'external' || !v.file;
 
         const body = document.createElement('div');
         body.className = 'video-card__body';
@@ -250,8 +256,10 @@
         h3.textContent = v.title;
         const meta = document.createElement('p');
         meta.className = 'small';
-        const kindLbl = v.kind === 'clip' ? 'Клип' : 'Видео';
-        meta.textContent = `${kindLbl}, ${v.duration || 'ролик'}, ${v.date || 'дата не указана'}, ${v.size_mb || 0} МБ`;
+        const kindLbl = isExt ? 'YouTube' : (v.kind === 'clip' ? 'Клип' : 'Видео');
+        meta.textContent = isExt
+          ? `${kindLbl}, ${v.date || 'дата не указана'}, ${v.source_site || 'YouTube'}`
+          : `${kindLbl}, ${v.duration || 'ролик'}, ${v.date || 'дата не указана'}, ${v.size_mb || 0} МБ`;
         const foot = document.createElement('div');
         foot.className = 'video-card__foot';
         const src = document.createElement('a');
@@ -259,35 +267,35 @@
         src.href = v.source_url;
         src.target = '_blank';
         src.rel = 'noopener';
-        src.textContent = 'Открыть на ВК';
-        const dl = document.createElement('a');
-        dl.className = 'btn btn--outline btn--sm';
-        dl.href = `./${v.file}`;
-        dl.download = `${v.id}.mp4`;
-        dl.textContent = 'Скачать MP4';
+        src.textContent = isExt ? 'Открыть на YouTube' : 'Открыть на ВК';
 
-        if (localMp4Available) {
+        if (!isExt && localMp4Available) {
           const vid = document.createElement('video');
           vid.controls = true;
           vid.preload = 'none';
           vid.src = `./${v.file}`;
           if (v.thumb) vid.poster = `./${v.thumb}`;
+          const dl = document.createElement('a');
+          dl.className = 'btn btn--outline btn--sm';
+          dl.href = `./${v.file}`;
+          dl.download = `${v.id}.mp4`;
+          dl.textContent = 'Скачать MP4';
           vid.addEventListener('error', () => {
             if (!vid.parentNode) return;
-            vid.replaceWith(createPosterFallback(v));
+            vid.replaceWith(createPosterFallback(v, false));
             dl.hidden = true;
           });
           foot.append(src, dl);
           card.append(vid, body);
         } else {
-          const vkBtn = document.createElement('a');
-          vkBtn.className = 'btn btn--outline btn--sm';
-          vkBtn.href = v.source_url;
-          vkBtn.target = '_blank';
-          vkBtn.rel = 'noopener';
-          vkBtn.textContent = 'Открыть в ВК';
-          foot.append(src, vkBtn);
-          card.append(createPosterFallback(v), body);
+          const extBtn = document.createElement('a');
+          extBtn.className = 'btn btn--outline btn--sm';
+          extBtn.href = v.source_url;
+          extBtn.target = '_blank';
+          extBtn.rel = 'noopener';
+          extBtn.textContent = isExt ? 'Открыть на YouTube' : 'Открыть в ВК';
+          foot.append(src, extBtn);
+          card.append(createPosterFallback(v, isExt), body);
         }
 
         body.append(h3, meta, foot);
@@ -310,10 +318,11 @@
       .then((r) => r.json())
       .then(async (data) => {
         ALL_V = data;
-        const avail = data.filter((v) => v.file);
-        if (avail.length) {
+        const avail = data.filter((v) => v.file || v.kind === 'external');
+        const firstLocal = data.find((v) => v.file);
+        if (firstLocal) {
           try {
-            const probe = await fetch(`./${avail[0].file}`, { method: 'HEAD' });
+            const probe = await fetch(`./${firstLocal.file}`, { method: 'HEAD' });
             localMp4Available = probe.ok;
           } catch (_) {
             localMp4Available = false;
@@ -329,6 +338,8 @@
         document.querySelector('[data-kind="all"]').textContent = `Все (${avail.length})`;
         document.querySelector('[data-kind="video"]').textContent = `Видео (${avail.filter((v) => v.kind === 'video').length})`;
         document.querySelector('[data-kind="clip"]').textContent = `Клипы (${avail.filter((v) => v.kind === 'clip').length})`;
+        const extBtn = document.querySelector('[data-kind="external"]');
+        if (extBtn) extBtn.textContent = `YouTube (${avail.filter((v) => v.kind === 'external').length})`;
         render();
       })
       .catch(() => {
