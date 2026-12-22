@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Видеоархив школы № 33 и посёлка Верхнегрушевский</title>
+  <meta name="description" content="Все открытые видеозаписи и клипы МБОУ СОШ № 33 им. Н. П. Ксагорариса и отряда Юный Патриот (vk.ru/ssh33): локальное воспроизведение MP4, постеры и ссылки на оригиналы.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Golos+Text:wght@400;500&family=PT+Sans+Narrow:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%233d2817'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' fill='%23e8c477'%3E%D0%92%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <style>
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--gap-columns);
+    }
+    .video-card {
+      background: var(--color-paper-2);
+      border: var(--rule-bar) solid var(--color-ink);
+      outline: var(--rule-hair) solid var(--color-gold);
+      outline-offset: -6px;
+      box-shadow: 6px 6px 0 var(--color-paper-3);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-md);
+    }
+    .video-card video {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--color-ink);
+      color: var(--color-paper-2);
+      display: block;
+    }
+    .video-fallback {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--color-ink);
+      border-bottom: var(--rule-bar) solid var(--color-ink);
+    }
+    .video-fallback img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.76);
+    }
+    .video-fallback__overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      padding: var(--space-md);
+      background: linear-gradient(
+        to top,
+        var(--surface-scrim-strong) 0%,
+        var(--surface-scrim-mid) 55%,
+        var(--surface-scrim-clear) 100%
+      );
+      text-align: center;
+    }
+    .video-fallback__note {
+      font-family: var(--font-outlier);
+      font-size: var(--text-xs);
+      font-weight: var(--fw-small);
+      color: var(--color-gold-2);
+    }
+    .video-card__body {
+      padding-inline: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2xs);
+      flex: 1;
+    }
+    .video-card__body h3 {
+      font-size: var(--text-title);
+      line-height: 1.25;
+    }
+    .video-card__foot {
+      margin-top: auto;
+      padding-top: var(--space-xs);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+    }
+    @media (max-width: 60rem) {
+      .video-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+
+  <header class="site-nav-wrap site-nav-wrap--solid">
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a class="brand" href="./index.html" aria-label="На главную, Верхнегрушевский">Верхнегрушевский</a>
+      <ul class="nav-links" id="nav-links" data-nav-links>
+        <li><a href="./index.html">Главная</a></li>
+        <li><a href="./history.html">Летопись</a></li>
+        <li><a href="./archive.html">Фотоархив</a></li>
+        <li><a href="./videos.html" aria-current="page">Видео</a></li>
+        <li><a href="./school.html">Школа № 33</a></li>
+        <li><a href="./guide.html">Путеводитель</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="a11y-btn" type="button" data-toggle-large aria-pressed="false" aria-label="Переключить крупный шрифт">А+</button>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-links">Меню</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Видеоархив</h1>
+        <p class="lead">Открытые видео и клипы школы № 33 и отряда «Юный Патриот» скачаны локально.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="videos-title">
+      <div class="container">
+        <div class="split" style="margin-bottom: var(--space-md); align-items: end;">
+          <div class="field">
+            <label for="vid-search">Поиск по названию</label>
+            <input class="input" id="vid-search" type="search" placeholder="Например: 9 мая, Живая классика, ГТО, лагерь, космонавтики">
+          </div>
+          <div class="field">
+            <label for="vid-year">Год публикации</label>
+            <select class="input" id="vid-year">
+              <option value="all">Все годы</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Тип записи">
+          <button class="chip" type="button" data-kind="all" aria-pressed="true">Все</button>
+          <button class="chip" type="button" data-kind="video" aria-pressed="false">Видео</button>
+          <button class="chip" type="button" data-kind="clip" aria-pressed="false">Клипы</button>
+        </div>
+
+        <p class="small" id="vid-count" aria-live="polite" style="margin-bottom: var(--space-lg);">Загрузка каталога видео…</p>
+        <h2 class="visually-hidden" id="videos-title">Список видеозаписей</h2>
+        <div class="video-grid" id="vid-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-statement">Живая школьная хроника с 2022 года сохранена локально.</p>
+      <div class="footer-bottom">
+        <ul class="footer-links">
+          <li><a href="./index.html">Главная</a></li>
+          <li><a href="./history.html">Летопись</a></li>
+          <li><a href="./archive.html">Фотоархив</a></li>
+          <li><a href="./videos.html">Видео</a></li>
+          <li><a href="./school.html">Школа № 33</a></li>
+          <li><a href="./guide.html">Путеводитель</a></li>
+        </ul>
+        <p>Файлы лежат в site/assets/videos/ (до 720p MP4) и открываются без внешнего плеера ВК.</p>
+        <p class="footer-credit">Источник: МБОУ СОШ № 33 (vk.ru/ssh33, vkvideo.ru/@ssh33) и отряд «Юный Патриот» (vk.ru/public216890469).</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/shared.js"></script>
+  <script>
+    let ALL_V = [];
+    let activeKind = 'all';
+    let localMp4Available = true;
+    const grid = document.getElementById('vid-grid');
+    const countEl = document.getElementById('vid-count');
+    const searchEl = document.getElementById('vid-search');
+    const yearEl = document.getElementById('vid-year');
+
+    function getYear(v) {
+      const d = v.date || '';
+      const m = d.match(/(\d{4})/);
+      return m ? m[1] : 'Без даты';
+    }
+
+    function createPosterFallback(v) {
+      const box = document.createElement('div');
+      box.className = 'video-fallback';
+      if (v.thumb) {
+        const img = document.createElement('img');
+        img.src = `./${v.thumb}`;
+        img.alt = v.title;
+        img.loading = 'lazy';
+        box.appendChild(img);
+      }
+      const ov = document.createElement('div');
+      ov.className = 'video-fallback__overlay';
+      const cta = document.createElement('a');
+      cta.className = 'btn btn--sm';
+      cta.href = v.source_url;
+      cta.target = '_blank';
+      cta.rel = 'noopener';
+      cta.textContent = 'Смотреть видео на ВК';
+      const note = document.createElement('span');
+      note.className = 'video-fallback__note';
+      note.textContent = 'Веб-версия портала (локальные MP4 играют при запуске с диска)';
+      ov.append(cta, note);
+      box.appendChild(ov);
+      return box;
+    }
+
+    function render() {
+      const q = searchEl.value.trim().toLowerCase();
+      const yr = yearEl.value;
+      const list = ALL_V.filter((v) => {
+        if (!v.file) return false;
+        if (activeKind !== 'all' && v.kind !== activeKind) return false;
+        if (yr !== 'all' && getYear(v) !== yr) return false;
+        if (q && !`${v.title} ${v.date || ''} ${v.source_site || ''}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+      const totalMb = list.reduce((s, v) => s + (v.size_mb || 0), 0).toFixed(1);
+      countEl.textContent = localMp4Available
+        ? `Показано ${list.length} роликов (${totalMb} МБ локально)`
+        : `Показано ${list.length} роликов (онлайн-версия: постеры и прямой переход в ВК; локальные MP4 ${totalMb} МБ доступны при запуске с диска)`;
+      grid.innerHTML = '';
+      if (!list.length) {
+        const p = document.createElement('p');
+        p.textContent = 'По этому фильтру видеозаписи не найдены.';
+        grid.appendChild(p);
+        return;
+      }
+      const frag = document.createDocumentFragment();
+      list.forEach((v) => {
+        const card = document.createElement('article');
+        card.className = 'video-card';
+
+        const body = document.createElement('div');
+        body.className = 'video-card__body';
+        const h3 = document.createElement('h3');
+        h3.textContent = v.title;
+        const meta = document.createElement('p');
+        meta.className = 'small';
+        const kindLbl = v.kind === 'clip' ? 'Клип' : 'Видео';
+        meta.textContent = `${kindLbl}, ${v.duration || 'ролик'}, ${v.date || 'дата не указана'}, ${v.size_mb || 0} МБ`;
+        const foot = document.createElement('div');
+        foot.className = 'video-card__foot';
+        const src = document.createElement('a');
+        src.className = 'small';
+        src.href = v.source_url;
+        src.target = '_blank';
+        src.rel = 'noopener';
+        src.textContent = 'Открыть на ВК';
+        const dl = document.createElement('a');
+        dl.className = 'btn btn--outline btn--sm';
+        dl.href = `./${v.file}`;
+        dl.download = `${v.id}.mp4`;
+        dl.textContent = 'Скачать MP4';
+
+        if (localMp4Available) {
+          const vid = document.createElement('video');
+          vid.controls = true;
+          vid.preload = 'none';
+          vid.src = `./${v.file}`;
+          if (v.thumb) vid.poster = `./${v.thumb}`;
+          vid.addEventListener('error', () => {
+            if (!vid.parentNode) return;
+            vid.replaceWith(createPosterFallback(v));
+            dl.hidden = true;
+          });
+          foot.append(src, dl);
+          card.append(vid, body);
+        } else {
+          const vkBtn = document.createElement('a');
+          vkBtn.className = 'btn btn--outline btn--sm';
+          vkBtn.href = v.source_url;
+          vkBtn.target = '_blank';
+          vkBtn.rel = 'noopener';
+          vkBtn.textContent = 'Открыть в ВК';
+          foot.append(src, vkBtn);
+          card.append(createPosterFallback(v), body);
+        }
+
+        body.append(h3, meta, foot);
+        frag.appendChild(card);
+      });
+      grid.appendChild(frag);
+    }
+
+    document.querySelectorAll('[data-kind]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeKind = btn.dataset.kind;
+        document.querySelectorAll('[data-kind]').forEach((b) => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+        render();
+      });
+    });
+    searchEl.addEventListener('input', render);
+    yearEl.addEventListener('change', render);
+
+    fetch('data/videos.json')
+      .then((r) => r.json())
+      .then(async (data) => {
+        ALL_V = data;
+        const avail = data.filter((v) => v.file);
+        if (avail.length) {
+          try {
+            const probe = await fetch(`./${avail[0].file}`, { method: 'HEAD' });
+            localMp4Available = probe.ok;
+          } catch (_) {
+            localMp4Available = false;
+          }
+        }
+        const yrs = [...new Set(avail.map(getYear))].sort((a, b) => (a === 'Без даты' ? 1 : b === 'Без даты' ? -1 : b.localeCompare(a)));
+        yrs.forEach((y) => {
+          const opt = document.createElement('option');
+          opt.value = y;
+          opt.textContent = y;
+          yearEl.appendChild(opt);
+        });
+        document.querySelector('[data-kind="all"]').textContent = `Все (${avail.length})`;
+        document.querySelector('[data-kind="video"]').textContent = `Видео (${avail.filter((v) => v.kind === 'video').length})`;
+        document.querySelector('[data-kind="clip"]').textContent = `Клипы (${avail.filter((v) => v.kind === 'clip').length})`;
+        render();
+      })
+      .catch(() => {
+        countEl.textContent = 'Не удалось загрузить каталог data/videos.json.';
+      });
+  </script>
+</body>
+</html>

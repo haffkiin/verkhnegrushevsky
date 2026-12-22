@@ -1,0 +1,2877 @@
+{
+  "home_links": [
+    {
+      "url": "http://zwonok.ucoz.ru/",
+      "label": "-->Главная -->"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/register",
+      "label": "-->Регистрация -->"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/news/rss/",
+      "label": "RSS"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/",
+      "label": "Главная страница"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526",
+      "label": "Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/telefon_doverija/0-431",
+      "label": "Телефон доверия"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/distancionnoe_obuchenie/0-348",
+      "label": "Дистанционное обучение"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/raspisanie_urokov/0-352",
+      "label": "Расписание уроков"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/fgos/0-327",
+      "label": "Программа воспитания на 2021-2025 гг."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/celevaja_model_nastavnichestva/0-436",
+      "label": "Целевая модель наставничества"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/informacija_o_nastavnikakh/0-439",
+      "label": "Наставничество"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/tochka_rosta/0-469",
+      "label": "Точка роста"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/dokumenty/0-471",
+      "label": "Документы"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/pedagogicheskij_sostav/0-480",
+      "label": "Педагогический состав"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/galereja_centra_tochka_rosta/0-481",
+      "label": "Галерея Центра «Точка роста»"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/materialno_tekhnicheskaja_baza/0-482",
+      "label": "Материально-техническая база"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "label": "Мероприятия"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/rezhim_zanjatij_centra_obrazovanija_tochka_rosta/0-490",
+      "label": "Режим занятий Центра образования «Точка роста»"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/obrazovatelnye_programmy/0-473",
+      "label": "Образовательные программы"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/obratnaja_svjaz/0-483",
+      "label": "Обратная связь"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/shkola_minprosveshhenija_rossii/0-507",
+      "label": "Школа Минпросвещения России"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/federalnye/0-511",
+      "label": "Федеральные"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/regionalnye/0-510",
+      "label": "Региональные"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/lokalnye/0-509",
+      "label": "Локальные"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/tor_moja_shkola/0-552",
+      "label": "ТОР Моя школа"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/federalnye_akty/0-553",
+      "label": "Федеральные акты"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/regionalnye_akty/0-554",
+      "label": "Региональные акты"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/municipalnye_akty/0-555",
+      "label": "Муниципальные акты"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/lokalnye_akty/0-556",
+      "label": "Локальные акты"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/razgovory_o_vazhnom/0-458",
+      "label": "Разговоры о важном"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/profilaktika/0-521",
+      "label": "Профилактика"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/gia_2022_g/0-440",
+      "label": "ГИА -2027 г."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/gia_11_klass/0-442",
+      "label": "ГИА-11 КЛАСС"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/is_11_klass/0-444",
+      "label": "ИС-11 КЛАСС"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/gia_9_klass/0-441",
+      "label": "ГИА - 9 КЛАСС"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/is_9_klass/0-443",
+      "label": "ИС-9 КЛАСС"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/gia_2026/0-545",
+      "label": "ГИА 2026"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/is_11_klass/0-546",
+      "label": "ИС - 11 класс"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/is_9/0-547",
+      "label": "ИС-9"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/gia_11/0-551",
+      "label": "ГИА 11"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/gia_9/0-550",
+      "label": "ГИА 9"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/gia_2025_g/0-453",
+      "label": "ГИА - 2025 г."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/gia_11_klass/0-454",
+      "label": "ГИА - 11 класс"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/is_11_klass/0-455",
+      "label": "ИС - 11 класс."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/gia_9_klass/0-456",
+      "label": "ГИА - 9 класс"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/is_9_klass/0-457",
+      "label": "ИС-9 класс"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/egeh/0-517",
+      "label": "ЕГЭ"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/ogeh/0-518",
+      "label": "ОГЭ"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/vsosh/0-489",
+      "label": "ВсОШ"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/proforientacija/0-484",
+      "label": "Профориентация"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/svedenija_ob_obrazovatelnoj_organizacii/0-203",
+      "label": "Сведения об образова..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/osnovnye_svedenija/0-204",
+      "label": "Основные сведения"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/rezhim_raboty_shkoly/0-235",
+      "label": "Режим работы школы"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/struktura_i_organy_upravlenija_obrazovatelnoj_organizaciej/0-205",
+      "label": "Структура и органы у..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/pravila_prijoma_obuchajushhikhsja/0-317",
+      "label": "Правила приёма обуча..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/prikaz_ot_2_sentjabrja_2020_g_n_458_ob_utverzhdenii_porjadka_priema/0-417",
+      "label": "ПРИКАЗ от 2 сентября..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/postanovlenie_148/0-418",
+      "label": "Постановление №148"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/polozhenie_o_pravilakh_priema/0-419",
+      "label": "Положение о правилах..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/informacija_o_provedenii_organizovannogo_priema_grazhdan_v_pervyj_klass/0-420",
+      "label": "Информация о проведении организованного приема граждан в первый класс"
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/zajavlenie_o_prijome_v_shkolu/0-321",
+      "label": "Заявление о приёме в..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/porjadok_i_osnovanie_perevoda_otchislenija_obuchajushhikhsja_mbou_sosh_33/0-492",
+      "label": "Порядок и основание перевода, отчисления обучающихся МБОУ СОШ № 33"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/dokumenty_ustav_licenzija_akkreditacija_plan_finansovo_khozjajstvennoj_dejatelnosti/0-206",
+      "label": "Документы:устав,лице..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/ustav/0-219",
+      "label": "Устав"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/licenzija/0-220",
+      "label": "Лицензия"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/akkreditacija/0-221",
+      "label": "Аккредитация"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/kollektivnyj_dogovor/0-381",
+      "label": "Коллективный договор"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/pravila_vnutrennego_trudovogo_rasporjadka/0-382",
+      "label": "Правила внутреннего трудового распорядка"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/pravila_vnutrennego_rasporjadka_uchashhikhsja/0-401",
+      "label": "Правила внутреннего ..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/lokalnye_akty/0-222",
+      "label": "Локальные акты"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/programma_razvitija_shkoly/0-228",
+      "label": "Программа развития ш..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/publichnyj_otchet_mbou_sosh_33_o_dejatelnosti_shkoly_za_2017_2018_uchebnyj_god/0-288",
+      "label": "Публичный отчет МБОУ..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/otchjot_o_raskhodovanii_vnebjudzhetnykh_sredstv/0-310",
+      "label": "Отчёт о расходовании..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/nulevoj_travmatizm/0-309",
+      "label": "Нулевой травматизм."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/svidetelstvo_o_vnesenii_zapisi/0-313",
+      "label": "Свидетельство о внес..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/svidetelstvo_o_gosudarstvennoj_registracii_prava/0-314",
+      "label": "Свидетельство о госу..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/svidetelstvo_o_postanovke_na_uchjot/0-315",
+      "label": "Свидетельство о пост..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/kodeks_professionalnoj_ehtiki/0-316",
+      "label": "Кодекс профессиональ..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/samoobsledovanie/0-325",
+      "label": "Самообследование"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/grafik_provedenija_ocenochnykh_procedur/0-432",
+      "label": "График проведения оценочных процедур"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/organizacija_uchebnogo_processa_v_2020_2021_godu/0-357",
+      "label": "Организация учебного..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/organizacija_raboty_pedagogicheskikh_rabotnikov_osushhestvljajushhikh_klassnoe_rukovodstvo/0-358",
+      "label": "Организация работы п..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/organizacija_pitanija_obuchajushhikhsja_obshheobrazovatelnykh_organizacij/0-359",
+      "label": "Организация питания ..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/obrazovanie/0-207",
+      "label": "Образование"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/uchebnyj_plan/0-218",
+      "label": "Учебный план"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/obrazovatelnye_programmy/0-450",
+      "label": "Образовательные программы"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/vserossijskaja_olimpiada_shkolnikov/0-451",
+      "label": "Всероссийская олимпиада школьников"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/uchebno_metodicheskoe_obespechenie/0-225",
+      "label": "Учебно-методическое ..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/obespechennost_uchebnoj_literaturoj/0-226",
+      "label": "Обеспеченность учебн..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/obespechennost_uchebnoj_literaturoj/0-227",
+      "label": "Обеспеченность учебн..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/chislennost_uchashhikhsja_v_shkole/0-229",
+      "label": "Численность учащихся в школе"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/rabochie_programmy_uchitelej/0-232",
+      "label": "Методическая копилка учителя"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/potapova_evgenija_vladimirovna/0-238",
+      "label": "Потапова Евгения Вла..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/magdalinova_irina_aleksandrovna/0-337",
+      "label": "Магдалинова Ирина Ал..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/krylova_elena_aleksandrovna/0-329",
+      "label": "Крылова Елена Алекса..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/informacija_o_realizuemykh_urovnjakh_obrazovanija/0-233",
+      "label": "Информация о реализу..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/informacija_o_realizuemykh_urovnjakh_obrazovanija/0-234",
+      "label": "Информация о реализу..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/godovoj_kalendarnyj_grafik/0-236",
+      "label": "Годовой календарный график"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/vsoko/0-466",
+      "label": "ВСОКО"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/vserossijskie_proverochnye_raboty/0-472",
+      "label": "Всероссийские проверочные работы"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/obrazovatelnye_standarty/0-208",
+      "label": "Образовательные стан..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/perekhod_na_obnovlennye_fgos_noo_i_fgos_ooo/0-437",
+      "label": "Переход на обновленные ФГОС НОО,ФГОС ООО и ФГОС СОО ."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/rukovodstvo/0-209",
+      "label": "Руководство"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/pedagogicheskij_sostav/0-210",
+      "label": "Педагогический состав"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/materialno_tekhnicheskoe_obespechenie_i_osnashhennost_obrazovatelnogo_processa/0-211",
+      "label": "Материально-техническое обеспечение и оснащенность образовательного процесса"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/trudoustrojstvo_vypusknikov/0-212",
+      "label": "Трудоустройство выпускников"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/platnye_obrazovatelnye_uslugi/0-214",
+      "label": "Платные образователь..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/prikaz_o_realizacii_platnykh_uslug/0-383",
+      "label": "Приказ о реализации платных услуг"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/uchebnyj_plan/0-385",
+      "label": "Учебный план"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/polozhenie/0-386",
+      "label": "Положение"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/polozhenie_o_raskhodovanii_dokhodov/0-387",
+      "label": "Положение о расходов..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/dogovor_ob_uslugakh/0-388",
+      "label": "Договор об услугах"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/grafik_provedenija_zanjatij_po_platnym_obrazovatelnym_uslugam/0-391",
+      "label": "График проведения занятий по платным образовательным услугам"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/prikaz_ob_ustanovlenii_stoimosti_dopolnitelnykh_platnykh_obrazovatelnykh_uslug/0-392",
+      "label": "Приказ об установлении стоимости дополнительных платных образовательных услуг"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/finansovo_khozjajstvennaja_dejatelnost/0-215",
+      "label": "Финансово-хозяйственная деятельность"
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/0-289",
+      "label": "План финансово-хозяйственной деятельности"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/municipalnoe_zadanie/0-338",
+      "label": "Муниципальное задание"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/vakantnye_mesta_dlja_priema_perevoda/0-216",
+      "label": "Вакантные места для приема (перевода)"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/dostupnaja_sreda/0-403",
+      "label": "Доступная среда"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/cozdanie_specialnykh_uslovij_dlja_poluchenija_obrazovanija_obuchajushhimsja_s_ovz/0-406",
+      "label": "Cоздание специальных условий для получения образования обучающимся с ОВЗ"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/mezhdunarodnoe_sotrudnichestvo/0-404",
+      "label": "Международное сотрудничество"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/perechen_ehlektronno_obrazovatelnykh_resursov/0-459",
+      "label": "Перечень электронно – образовательных ресурсов"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/akkreditacionnyj_monitoring_2026/0-560",
+      "label": "Аккредитационный мониторинг 2026"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/pitanie_uchashhikhsja_v_2020_21_uchebnom_godu/0-354",
+      "label": "Горячее питание"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/besplatnoe_gorjachee_pitanie_dlja_1_4_klassov/0-397",
+      "label": "Бесплатное горячее питание для 1-4 классов"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/lgotnoe_pitanie/0-398",
+      "label": "Льготное питание"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/menju/0-399",
+      "label": "Меню"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/food/0-423",
+      "label": "Food"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/ezhednevnoe_menju/0-415",
+      "label": "Ежедневное меню"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/roditelskij_kontrol/0-394",
+      "label": "Родительский контроль"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/gorjachie_linii/0-461",
+      "label": "Горячие линии"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/obratnaja_svjaz/0-462",
+      "label": "Обратная связь"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/chasto_zadavaemye_voprosy_roditelej_po_pitaniju_i_otvety_na_nikh/0-463",
+      "label": "Часто задаваемые вопросы родителей по питанию и ответы на них"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/perechni_juridicheskikh_lic_i_individualnykh_predprinimatelej_okazyvajushhikh_uslugi_po_organizacii_pitanija/0-465",
+      "label": "Перечни юридических лиц и индивидуальных предпринимателей оказывающих услуги по организации питания"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/programma_proizvodstvennogo_kontrolja/0-464",
+      "label": "Программа производственного контроля"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/kontaktnaja_informacija_otvetstvennogo_lica/0-421",
+      "label": "Контактная информаци..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/fotografii/0-374",
+      "label": "Фотографии"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/fgis_quot_moja_shkola_quot/0-478",
+      "label": "ФГИС \"Моя школа\"."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/dokumenty/0-479",
+      "label": "Документы"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/snizhenie_bjurokraticheskoj_nagruzki_na_uchitelej/0-495",
+      "label": "Снижение бюрократической нагрузки на учителей"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/sportivnyj_klub/0-377",
+      "label": "Спортивный клуб"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/sportivnye_ploshhadki/0-428",
+      "label": "Спортивные площадки"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/politika_obrabotki_personalnykh_dannykh/0-460",
+      "label": "Политика обработки персональных данных"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/detskoe_obshhestvennoe_obedinenie_quot_galaktika_stremitelnykh_quot/0-90",
+      "label": "Детское общественное..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/ustav_detskogo_obshhestvennogo_obedinenija_galaktika_stremitelnykh/0-96",
+      "label": "Устав детского общес..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/programma_detskogo_obshhestvennogo_obedinenija/0-97",
+      "label": "Программа детского о..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/gimn/0-98",
+      "label": "гимн"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/vybory_prezidenta_detskogo_obedinenija/0-122",
+      "label": "Выборы президента Детского объединения"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/shtab_vospitatelnoj_raboty_shvr/0-468",
+      "label": "Штаб воспитательной работы (ШВР)"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/organizacija_otdykha_detej_i_ikh_ozdorovlenija/0-527",
+      "label": "Организация отдыха детей и их оздоровления"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/ob_organizacii_otdykha_detej_i_ikh_ozdorovlenija/0-528",
+      "label": "Об организации отдыха детей и их оздоровления"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/osnovnye_svedenija/0-534",
+      "label": "Основные сведения"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/dokumenty/0-533",
+      "label": "Документы"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/rukovodstvo/0-535",
+      "label": "Руководство"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/pedagogicheskij_i_vozhatskij_sostav/0-536",
+      "label": "Педагогический и вожатский состав"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/dejatelnost/0-529",
+      "label": "Деятельность"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/materialno_tekhnicheskoe_obespechenie_i_osnashhennost_organizacii_otdykha_detej_i_ikh_ozdorovlenija/0-530",
+      "label": "Материально-техническое обеспечение и оснащенность организации отдыха детей и их оздоровления"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/uslugi_predostavljaemye_organizaciej_otdykha_detej_i_ikh_ozdorovlenija/0-531",
+      "label": "Услуги, предоставляемые организацией отдыха детей и их оздоровления"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/dostupnaja_sreda/0-532",
+      "label": "Доступная среда"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/kontakty/0-537",
+      "label": "Контакты"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/vnedrenie_celevoj_modeli_razvitija_regionalnoj_sistemy_dopolnitelnogo_obrazovanija/0-493",
+      "label": "Внедрение Целевой модели развития региональной системы дополнительного образования"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/istorija_shkoly/0-8",
+      "label": "история школы"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/shkola_na_karte/0-110",
+      "label": "Школа на карте"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/photo",
+      "label": "Фотоальбомы"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "label": "ЮИД"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/shkolnyj_teatr/0-447",
+      "label": "Школьный театр"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/shkolnyj_muzej/0-541",
+      "label": "Школьный музей"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/mediacentr/0-543",
+      "label": "Медиацентр"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/ozdorovlenie/0-506",
+      "label": "Оздоровление"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/novosti/0-66",
+      "label": "Новости"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/2024/0-497",
+      "label": "2024"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/sentjabr/0-513",
+      "label": "Сентябрь"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/oktjabr/0-515",
+      "label": "Октябрь"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/nojabr/0-516",
+      "label": "ноябрь"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/janvar/0-498",
+      "label": "Январь"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/fevral/0-499",
+      "label": "Февраль"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/mart/0-500",
+      "label": "Март"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/aprel/0-505",
+      "label": "Апрель"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/2025/0-519",
+      "label": "2025"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/janvar/0-520",
+      "label": "Январь"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/fevral/0-522",
+      "label": "Февраль"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/mart/0-524",
+      "label": "март"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/dekabr/0-544",
+      "label": "Декабрь"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/2026/0-557",
+      "label": "2026"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/avgust/0-558",
+      "label": "август"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/arkhiv/0-496",
+      "label": "Архив"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/akcija_quot_pozdrav_voina_quot/0-86",
+      "label": "Акция\"Поздравь ..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/vserossijskaja_akcija_dari_dobro/0-312",
+      "label": "Всероссийская акция ..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/vstrecha_s_prepodavatelem_cikla_aviaciannogo_oborudovanija_fgkvpou/0-304",
+      "label": "Встреча с преподават..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/povyshenie_nalogovoj_gramotnosti_shkolnikov/0-286",
+      "label": "Повышение налоговой ..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/osennij_bal/0-285",
+      "label": "Осенний бал"
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/akcija_belye_zhuravli/0-284",
+      "label": "Акция «Белые журавли»"
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/krashe_net_rodnogo_kraja/0-264",
+      "label": "Краше нет родного кр..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/rezultaty_shkolnogo_ehtapa_vserossijskoj_olimpiady_shkolnikov_2016_2017_uchebnogo_goda/0-280",
+      "label": "Результаты школьного..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/den_neizvestnogo_soldata/0-231",
+      "label": "День неизвестного со..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/prazdnichnye_meroprijatija_posvjashhennye_77_letiju_rostovskoj_oblasti/0-202",
+      "label": "Праздничные мероприя..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/corevnovanija_po_pozharno_prikladnomu/0-201",
+      "label": "Cоревнования по пожа..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/1_sentjabrja_2014_goda/0-200",
+      "label": "1 сентября 2014 года"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/den_drevonasazhdenij/0-194",
+      "label": "День древонасаждений"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/final_konkursa_lider_goda/0-193",
+      "label": "Финал конкурса «Лиде..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/rajonnyj_konkurs_otrjadov_juid/0-192",
+      "label": "Районный конкурс от..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/rajonnyj_seminar_bibliotekarej/0-186",
+      "label": "Районный семинар биб..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/ceremonija_nagrazhdenija_uchitelej_professionalnymi_prizami/0-185",
+      "label": "Церемония награждени..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/muzejnyj_urok_quot_vakhta_pamjati_voinskoj_slavy_quot/0-184",
+      "label": "Музейный урок \"..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/cmotr_stroja_i_pesni/0-183",
+      "label": "Cмотр строя и песни"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/galaktika_stremitelnykh/0-182",
+      "label": "Галактика Стремительных"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/torzhestvennoe_sobranie_quot_ehkho_afganskoj_vojny_quot/0-173",
+      "label": "Торжественное собран..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/torzhestvennoe_sobranie_posvjashhennoe_dnju_geroev_otechestva/0-163",
+      "label": "Торжественное собран..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/itogi_municipalnogo_ehtapa_vserossijskoj_olimpiady_shkolnikov/0-162",
+      "label": "ИТОГИ МУНИЦИПАЛЬНОГО..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/edinyj_urok_zanjatosti/0-150",
+      "label": "Единый урок занятости"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/vybory_prezidenta_detskogo_obedinenija_galaktika_stremitelnykh/0-149",
+      "label": "Выборы Президента Де..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/realizacija_programmy_po_blagoustrojstvu_shkolnoj_territorii/0-148",
+      "label": "Реализация Программы..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/konkurs_sochinenij_shkolnikov_rostovskoj_oblasti/0-147",
+      "label": "Конкурс сочинений ш..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/pitanie_uchashhikhsja/0-146",
+      "label": "Питание учащихся"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/sorevnovanija_po_pozharno_prikladnomu_sportu_sredi_druzhin_junykh_pozharnykh/0-145",
+      "label": "соревнования по пожа..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/kross_nacii_2013/0-144",
+      "label": "Кросс нации - 2013"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/den_gosudarstvennogo_flaga_rossijskoj_federacii/0-142",
+      "label": "День Государственног..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/den_prizyvnika/0-138",
+      "label": "День призывника"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/teatralnyj_festival_svet_rozhdestva/0-137",
+      "label": "Театральный фестивал..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/den_bolshoj_profilaktiki/0-136",
+      "label": "День большой профила..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/prizjor_regionalnogo_tura/0-135",
+      "label": "Призёр регионального..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/kross_nacii/0-120",
+      "label": "Кросс нации"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/den_otkrytykh_dverej_gbou_npo_ro_pl_89/0-103",
+      "label": "День открытых дверей..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/prijom_v_peshekhody/0-84",
+      "label": "Приём в пешеходы"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/molnija/0-82",
+      "label": "Молния"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/informacija_o_subbotnike_v_mbou_sosh_33/0-191",
+      "label": "Информация о субботн..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/subbotnik/0-68",
+      "label": "Субботник"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/zakrytie_osennego_prishkolnogo_lagerja_s_dnevnym_prebyvaniem/0-336",
+      "label": "Закрытие осеннего пр..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/akcija_svecha_pamjati/0-339",
+      "label": "Акция «Свеча памяти»"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/konkurs_quot_zhivaja_letopis_vojny_quot/0-351",
+      "label": "Конкурс \"Живая ..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/itogovyj_klassnyj_chas_1_klassa_mbou_sosh_33/0-353",
+      "label": "Итоговый классный ча..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/vserossijskaja_onlajn_olimpiada_bezopasnye_dorogi/0-402",
+      "label": "Всероссийская онлайн..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/televizionnaja_transljacija_obshherossijskoj_elki/0-405",
+      "label": "Телевизионная трансл..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/prezidentskie_sportivnye_igry/0-434",
+      "label": "Президентские спорти..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/soobshhi_gde_torgujut_smertju/0-433",
+      "label": "Сообщи, где торгуют ..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/smotr_festival_s_petrovskikh_vremen_do_nashikh_dnej/0-435",
+      "label": "Смотр-фестиваль «С ..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/den_350_letija_rozhdenija_petra_velikogo/0-445",
+      "label": "День 350-летия рождения Петра Великого"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/den_pravovoj_pomoshhi_detjam/0-452",
+      "label": "ДЕНЬ ПРАВОВОЙ ПОМОЩИ ДЕТЯМ"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/nedelja_tekhnologii/0-467",
+      "label": "Неделя технологии"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/gb",
+      "label": "Электронная приёмная"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/ehios/0-561",
+      "label": "«ЭИОС»"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/dostup_k_informacionnym_sistemam_i_informacionno_telekommunikacionnym_setjam/0-562",
+      "label": "Доступ к информационным системам и информационно-телекоммуникационным сетям"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/modernizacija_sistemy_obrazovanija/0-124",
+      "label": "Модернизация системы..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/meroprijatija_strategicheskogo_razvitija_municipalnogo_bjudzhetnogo/0-127",
+      "label": "Мероприятия стратег..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/rezultaty_realizacii/0-128",
+      "label": "Результаты реализации"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/informacija_ob_ispolzovanii_vnebjudzhetnykh_sredstv/0-141",
+      "label": "Информация об исполь..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/informacija/0-151",
+      "label": "Информация"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/profilaktika_grippa_koronavirusnoj_infekcii_i_orvi/0-341",
+      "label": "Профилактика гриппа, коронавирусной инфекции и ОРВИ"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/gigiena_pri_grippe_koronavirusnoj_infekcii_i_drugikh_orvi/0-346",
+      "label": "Гигиена при гриппе, ..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/gripp_koronavirusnaja_infekcija_i_drugie_ostrye_respiratornye_virusnye_infekcii_orvi/0-347",
+      "label": "Грипп, коронавирусна..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/navigatory_detstva/0-155",
+      "label": "Навигаторы детства"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/dvizhenie_pervykh/0-330",
+      "label": "Движение Первых"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/uchenikam/0-197",
+      "label": "Ученикам"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/uchiteljam/0-198",
+      "label": "Учителям"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/roditeljam/0-199",
+      "label": "Родителям"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/telefony_gorjachej_linii/0-240",
+      "label": "Телефоны «горячей линии»"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/bezopasnyj_internet/0-470",
+      "label": "Безопасный интернет"
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/vserossijskaja_vstrecha_s_roditeljami/0-311",
+      "label": "Всероссийская встреч..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/priem_zajavlenij_v_pervyj_klass/0-322",
+      "label": "Прием заявлений в пе..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/deti_rossii_2018/0-326",
+      "label": "«Дети России - 2018»"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/ostorozhno_snjus/0-340",
+      "label": "Осторожно СНЮС!"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/novosti_minprosveshhenija_rossii/0-491",
+      "label": "Новости Минпросвещения России"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/priem_v_shkolu/0-525",
+      "label": "Прием в школу"
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/bezopasnost/0-243",
+      "label": "Безопасность"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/infograficheskie_materialy/0-514",
+      "label": "Инфографические материалы"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/bezopasnost_rebenka_v_seti_internet/0-335",
+      "label": "Безопасность ребенка в сети интернет"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/profilaktika_detskogo_travmatizma/0-376",
+      "label": "Профилактика детского травматизма"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/pravila_bezopasnosti_na_zheleznodorozhnom_transporte/0-416",
+      "label": "Правила безопасности на железнодорожном транспорте"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/bezopasnost_detej_na_vodnykh_obektakh/0-424",
+      "label": "Безопасность детей н..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/profilaktika_grippa/0-486",
+      "label": "Профилактика гриппа"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/kabinet_bzhd/0-449",
+      "label": "Кабинет БЖД"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/kabinet_obzh/0-448",
+      "label": "Кабинет ОБЖ"
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/antiterroristicheskaja_dejatelnost/0-296",
+      "label": "Антитеррористическая..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/profilaktika_radikalizma/0-297",
+      "label": "Профилактика радикал..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/meroprijatija_po_informacionnomu_protivodejstviju_terrorizmu_i_ehkstremizmu_v_seti_internet/0-334",
+      "label": "Мероприятия по инфор..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/ehlektronnye_adresa_vpo/0-247",
+      "label": "Электронные адреса ВПО"
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/protivodejstvie_korrupcii/0-255",
+      "label": "Противодействие корр..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/gorjachaja_linija/0-539",
+      "label": "Горячая линия"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/normativnye_pravovye_i_inye_akty_v_sfere_protivodejstvija_korrupcii/0-425",
+      "label": "Нормативные правовые..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/prikaz_ob_itogakh_realizacii_plana_meroprijatij_po_protivodejstviju_korrupcii/0-426",
+      "label": "Приказ об итогах реа..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/plan_po_protivodejstviju_korrupcii_v_mbou_sosh_33na_2016_god/0-260",
+      "label": "Приказ об утверждении плана по противодействию коррупции"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/plan_po_protivodejstviju_korrupcii_v_mbou_sosh_33/0-427",
+      "label": "План по противодействию коррупции в МБОУ СОШ № 33"
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/otvetstvennaja_za_antikorrupcionnye_meroprijatija/0-258",
+      "label": "Ответственная за ан..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/polozhenie_o_shkolnoj_komissii_po_protivodejstviju_korrupcii/0-256",
+      "label": "Положение о школьно..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/otchjot_ob_ispolnenii_meroprijatij_po_protivodejstviju_korrupcii_v_sfere_obrazovanija/0-259",
+      "label": "Добровольные пожертвования."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/svedenija_o_dokhodakh/0-261",
+      "label": "Комиссия по противодействию коррупции МБОУ СОШ №33"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/informirovanie_rabotnikov/0-540",
+      "label": "Информирование работников"
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/polozhenie_o_porjadke_rassmotrenija_obrashhenij_i_prijoma_grazhdan/0-263",
+      "label": "Положение о порядке ..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/grafik_osushhestvlenija_lichnogo_priema_grazhdan_administraciej_mbou_sosh_33/0-262",
+      "label": "График осуществления..."
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/proverki/0-305",
+      "label": "Проверки"
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/0-306",
+      "label": "Акт проверки МЧС"
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/akt_proverki_rospotrebnadzor/0-307",
+      "label": "Акт проверки РОСПОТРЕБНАДЗОР"
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/0-308",
+      "label": "Акт проверки РОСОБРНАДЗОР"
+    },
+    {
+      "url": "http://zwonok.ucoz.ru/index/informacija_o_srednej_zarabotnoj_plate/0-323",
+      "label": "Информация о средней..."
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/videoroliki/0-538",
+      "label": "Видеоролики"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/video",
+      "label": "Видео"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/stranica_pedagoga_psikhologa/0-548",
+      "label": "Страница педагога - психолога"
+    },
+    {
+      "url": "https://zwonok.ucoz.ru/index/administrator/0-67",
+      "label": "Администратор"
+    }
+  ],
+  "pages": {
+    "/index/istorija_shkoly/0-8": {
+      "url": "https://zwonok.ucoz.ru/index/istorija_shkoly/0-8",
+      "status": 200,
+      "title": "МОУ СОШ №33 - история школы",
+      "text": "Normal\n0\nfalse\nfalse\nfalse\nRU\nX-NONE\nX-NONE\nMicrosoftInternetExplorer4\nИстория\nшколы № 33 начинается с 1949г. До этого времени ребята, проживающие на\nтерритории совхоза № 10, учились в начальной школе  хутора Привольный,\nзатем в небольшой начальной школе совхоза № 10 ( С 1947 года заведующая\n-  Прокопенко Ефросинья Степановна).  А первым директором\n7-летней школы № 33 стал Поваляев Михаил Антонович. Много лет руководил\nшколой Ксагорарис Николай Пантелеевич. Шли годы. Школа из 7-летней\nстала 8-летней. Затем - средней. Построено новое  здание. Увеличилось\nколичество  классных комнат,их площадь.В 2001 году  средняя школа №\n33 преобразована в МОУ СОШ № 33,  в\n2011 году – в МБОУ СОШ № 33\n( Муниципальное бюджетное\nобщеобразовательное учреждение средняя общеобразовательная школа № 33) Школа\nстала другой. Появилась возможность общаться с компьютером, изучать новые\nпредметы, школа продолжает учить детей любить свою Родину - большую и малую,\nбережно относиться к природе, быть добрым и человечным .В школе складываются\nновые традиции, но и сохраняются старые. Школа теперь имеет свой\nкраеведческий музей, свой компьютерный класс В школе имеются оборудованные\nкабинеты, библиотека, столовая, комбинированные мастерские, спортивный зал,\nспортивная площадка. Созданы условия для качественного образования. Уютное и\nпо-домашнему теплое здание школы, ухоженный школьный двор - поистине\n\"второй дом\", свет и тепло которого поддерживается и бережно\nхранится учителями. Директор школы с 1985 года - Долматова Татьяна\nВитальевна - Отличник народного просвещения.Педколлектив школы 19учителей.\nИмеют:\nВысшую\nквалификационную категорию - 4 человека\nПервую\nквалификационную категорию - 10 человек.\nИмеют\nнагрудный знак «Почетный работник общего образования Российской Федерации» -\n3 человека.\nЛюбая\nшкола славится своими учениками . За 60 лет учителя нашей школы выпустили во\nвзрослую жизнь более 1200 выпускников, которые трудятся, воспитывают детей,\nучатся в самых разных уголках необъятной России и за её пределами. Мы\nгордимся тем, что11 выпускников школы награждены золотыми и серебряными\nмедалями.\nСодержание\nобразования в школе соответствует обновленным целям образования, согласно\nФедеральной целевой программе развития образования на 2006-2010 годы, а также\nнацелено на реализацию приоритетных направлений президентской инициативы\n«Наша новая школа»",
+      "images": [],
+      "docs": [],
+      "links": []
+    },
+    "/index/2026/0-557": {
+      "url": "https://zwonok.ucoz.ru/index/2026/0-557",
+      "status": 200,
+      "title": "МОУ СОШ №33 - 2026",
+      "text": "2026",
+      "images": [],
+      "docs": [],
+      "links": []
+    },
+    "/index/2025/0-519": {
+      "url": "https://zwonok.ucoz.ru/index/2025/0-519",
+      "status": 200,
+      "title": "МОУ СОШ №33 - 2025",
+      "text": "2025",
+      "images": [],
+      "docs": [],
+      "links": []
+    },
+    "/index/2024/0-497": {
+      "url": "https://zwonok.ucoz.ru/index/2024/0-497",
+      "status": 200,
+      "title": "МОУ СОШ №33 - 2024",
+      "text": "2024",
+      "images": [],
+      "docs": [],
+      "links": []
+    },
+    "/index/arkhiv/0-496": {
+      "url": "https://zwonok.ucoz.ru/index/arkhiv/0-496",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Архив",
+      "text": "Архив",
+      "images": [],
+      "docs": [],
+      "links": []
+    },
+    "/index/gimn/0-98": {
+      "url": "https://zwonok.ucoz.ru/index/gimn/0-98",
+      "status": 200,
+      "title": "МОУ СОШ №33 - гимн",
+      "text": "Музыка: Минков М.                    Слова: Энтин Ю.\nСпроси у жизни строгой, какой идти дорогой,\nКуда по свету белому отправиться с утра,\nИди за солнцем следом, хоть этот путь неведом,\nИди, мой друг, всегда иди дорогою добра.\nИди за солнцем следом, хоть этот путь неведом,\nИди, мой друг, всегда иди дорогою добра.\nЗабудь свои заботы, падения и взлёты,\nНе хнычь, когда судьба себя ведёт не как сестра.\nНо если с другом худо, не уповай на чудо,\nСпеши к нему, всегда иди дорогою добра.\nНо если с другом худо, не уповай на чудо,\nСпеши к нему, всегда иди дорогою добра.\nАх, сколько будет разных сомнений и соблазнов,\nНе забывай, что эта жизнь не детская игра.\nТы прочь гони соблазны, усвой закон негласный,\nИди, мой друг, всегда иди дорогою добра.\nТы прочь гони соблазны, усвой закон негласный,\nИди, мой друг, всегда иди дорогою добра.\nТы прочь гони соблазны, усвой закон негласный,\nИди, мой друг, всегда иди дорогою добра.\nТы прочь гони соблазны, усвой закон негласный,\nИди, мой друг, всегда иди дорогою добра.",
+      "images": [],
+      "docs": [],
+      "links": []
+    },
+    "/index/osnovnye_svedenija/0-204": {
+      "url": "https://zwonok.ucoz.ru/index/osnovnye_svedenija/0-204",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Основные сведения",
+      "text": "Основные сведения\nПолное название образовательной организации:  Муниципальное бюджетное общеобразовательное учреждение средняя общеобразовательная школа № 33 имени ветерана ВОВ Николая Пантелеевича Ксагорариса\nСокращенное название:  МБОУ СОШ № 33 им.Н.П.Ксагорариса\nДата создания образовательной организации:  1 сентября 1949 года.\nРежим и график работы образовательной организации:\nГрафик работы: рабочие дни – понедельник - пятница;\nНерабочие дни – суббота, воскресенье;\nРабочее время по рабочим дням - c 8-00 час до 18-00 час;\n5-ти дневная рабочая неделя, занятия проводятся в одну смену, продолжительность урока - 40 минут,\nНачало занятий - 8.30\nЮридический адрес:  346490 Ростовская область, Октябрьский район, посёлок Верхнегрушевский , ул. Школьная, 1\nФактический адрес : 346490 Ростовская область, Октябрьский район, посёлок Верхнегрушевский , ул. Школьная, 1\nМестонахождение МБОУ СОШ №  33: © Яндекс, © Antrix Corporation Ltd., © ООО ИТЦ «СКАНЭКС»\nGPS координаты:  47.593269348,40.155128479\nОбразовательная организации не имеет представительств  (в том числе, находящихся за пределами Российской Федерации)\nРодители (законные представители), желающие обучать своих детей в МБОУ СОШ № 33 им. Н.П.Ксагорариса, могут прислать заявление на электронный адрес школы:  mousosh 33@ mail . ru\nФорма заявления: Заявление о приёме в МБОУ СОШ № 33 им.Н.П.Ксагорариса\nЭлектронный адрес школы:  mousosh 33@ mail . ru\nТелефон школы: 8-863- 60-3-75-21\nМБОУ СОШ № 33 им.Н.П.Ксагорариса не имеет филиалов.\nУчредитель:  Муниципальное образование \" Октябрьский район\". Отдел образования Администрации Октябрьского района Ростовской области\nадрес: 346480 Ростовская область, Октябрьский район р.п. Каменоломни, ул. Дзержинского 78 \"А\"\nтел: 886360 2-33-82 график работы: понедельник- пятница 8:00-17:00\nсайт:  http://obr-octob.ru/\nэл. адрес:  roo_oktyabrsky_s@rostobr.ru\nРеализуемые уровни образования и нормативные сроки обучения:\nначальное общее образование  — 1-4 классы (нормативный срок обучения 4 года); обеспечивает обучающимся освоение образовательных программ начального общего образования. Задачами этой ступени образования являются овладение обучающимися чтением, письмом, счетом, основными навыками учебной деятельности, элементами теоретического мышления, простейшими навыками самоконтроля, культурой поведения и речи, основами личной гигиены и здорового образа жизни.\nосновное общее образование  — 5-9 классы (нормативный срок обучения 5 лет); обеспечивает овладение обучающимися образовательных программ основного общего образования, условия становления и формирования личности, склонностей, интересов и способностей, способствует социальному самоопределению.\nсреднее общее образование  — 10-11 классы (нормативный срок освоения 2 года); является завершающим этапом общеобразовательной подготовки, обеспечивающим освоение обучающимися общеобразовательных программ среднего общего образования, развитие устойчивых познавательных интересов и творческих способностей, формирование навыков самостоятельной учебной деятельности на основе дифференциации обучения.\nОбразование осуществляется на русском языке.\nВ здание образовательной организации обеспечен доступ инвалидам и лицам с ограниченными возможностями здоровья.",
+      "images": [],
+      "docs": [],
+      "links": []
+    },
+    "/index/osnovnye_svedenija/0-534": {
+      "url": "https://zwonok.ucoz.ru/index/osnovnye_svedenija/0-534",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Основные сведения",
+      "text": "Основные сведения\nа) Оздоровительное учреждение с дневным пребыванием Муниципальное\nбюджетное общеобразовательное учреждение средняя общеобразовательная школа\nNo33 имени ветерана ВОВ Николая Пантелеевича Ксагорариса ( МБОУ СОШ No 33\nим. Н.П.Ксагорариса)\nб) Начальник оздоровительного учреждения с дневным пребыванием МБОУ СОШ\nNo 33 им. Н.П.Ксагорариса Блажко Лариса Леонидовна\nв) оздоровительный лагерь с дневным пребыванием\nг) пришкольный лагерь с дневным пребыванием\nд) Ростовская область, Октябрьский район, п.Верхнегрушевский, ул. Школьная, 1\nе) сезонный График работы: периоды каникул с 8:30 -14:30",
+      "images": [],
+      "docs": [],
+      "links": []
+    },
+    "/index/kontakty/0-537": {
+      "url": "https://zwonok.ucoz.ru/index/kontakty/0-537",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Контакты",
+      "text": "а) телефон 88636037521\nб)  адрес электронной почты: mousosh33@mail.ru\nв) почтовый адрес: 346490, Ростовская область, Октябрьский район, п. Верхнегрушевский, ул. Школьная, 1",
+      "images": [],
+      "docs": [],
+      "links": []
+    },
+    "/index/pedagogicheskij_sostav/0-480": {
+      "url": "https://zwonok.ucoz.ru/index/pedagogicheskij_sostav/0-480",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Педагогический состав",
+      "text": "Ковригина Ольга Евгениевна,\nруководитель Центра «Точка роста», заместитель директора по УВР,\nучитель начальных классов.\nВысшая категория.\nПедагогический стаж – 20 лет\nКрылова Елена Александровна,\nучитель химии и биологии.\nВысшая категория.\nПедагогический стаж – 15 лет\nЛамакина Ольга Васильевна,\nучитель физики и географии\nВысшая категория.\nПедагогический стаж – 47 лет\nБлажко Лариса Леонидовна,\nучитель начальных классов\nВысшая категория.\nПедагогический стаж – 24 года\nИнформация об образовательном уровне педагогических работников Центра Точка роста",
+      "images": [
+        "https://zwonok.ucoz.ru/_si/2/50444261.jpg",
+        "https://zwonok.ucoz.ru/_si/2/56306710.jpg",
+        "https://zwonok.ucoz.ru/_si/2/59682432.jpg",
+        "https://zwonok.ucoz.ru/_si/2/77387284.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s50444261.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s56306710.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s59682432.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s77387284.jpg"
+      ],
+      "docs": [
+        {
+          "url": "https://zwonok.ucoz.ru/TOCHKAROSTA/informacija_ob_obrazovatelnom_urovne_pedagogichesk.pdf",
+          "label": "Информация об образовательном уровне педагогических работников Центра Точка роста"
+        }
+      ],
+      "links": []
+    },
+    "/index/pedagogicheskij_sostav/0-210": {
+      "url": "https://zwonok.ucoz.ru/index/pedagogicheskij_sostav/0-210",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Педагогический состав",
+      "text": "Информация об образовательном уровне педагогических работников МБОУ СОШ № 33 им. Н.П. Ксагорариса",
+      "images": [],
+      "docs": [
+        {
+          "url": "https://zwonok.ucoz.ru/svedobrorganiz/pedagogi/informacija_ob_obrazovatelnom_urovne_pedagogichesk.docx",
+          "label": "Информация об образовательном уровне педагогических работников МБОУ СОШ № 33 им. Н.П. Ксагорариса"
+        }
+      ],
+      "links": []
+    },
+    "/index/chislennost_uchashhikhsja_v_shkole/0-229": {
+      "url": "https://zwonok.ucoz.ru/index/chislennost_uchashhikhsja_v_shkole/0-229",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Численность учащихся в школе",
+      "text": "Численность обучающихся по классам и ступеням образования\nна 09.01.2024 года\nНачальное общее образование\nКласс\nКоличество человек\n1 класс\n18\n2 класс\n23\n3«А» класс\n14\n3«Б» класс\n10\n4 класс\n14\nВсего:\n79\nОсновное общее образование\nКласс\nКоличество человек\n5 класс\n15\n6 класс\n15\n7 «А» класс\n13\n7 «Б» класс\n14\n8 класс\n15\n9 класс\n23\nВсего:\n95\nСреднее полное общее образование\nКласс\nКоличество человек\n10 класс\n9\n11 класс\n9\nВсего:\n18\nИтого по школе: 192 человека\nЧисленность обучающихся по классам и ступеням образования на 2024-2025 учебный год в МБОУ СОШ № 33 им. Н.П. Ксагорариса\nЧисленность обучающихся по классам и ступеням образования на 2025-2026 учебный год в МБОУ СОШ № 33 им. Н.П. Ксагорариса\nЧисленность обучающихся по классам и ступеням образования на 2026-2027 учебный год в МБОУ СОШ № 33 им. Н.П. Ксагорариса",
+      "images": [],
+      "docs": [
+        {
+          "url": "https://zwonok.ucoz.ru/svedobrorganiz/Obrazowanie/KolvoUchenikov/1.chislennost_obuchajushhikhsja_po_klassam_i_stupe.pdf",
+          "label": "Численность обучающихся по классам и ступеням образования на 2024-2025 учебный год в МБОУ СОШ № 33 им. Н.П. Ксагорариса"
+        },
+        {
+          "url": "https://zwonok.ucoz.ru/svedobrorganiz/Obrazowanie/KolvoUchenikov/2.chislennost_obuchajushhikhsja_po_klassam_i_stupe.pdf",
+          "label": "Численность обучающихся по классам и ступеням образования на 2025-2026 учебный год в МБОУ СОШ № 33 им. Н.П. Ксагорариса"
+        },
+        {
+          "url": "https://zwonok.ucoz.ru/svedobrorganiz/Obrazowanie/KolvoUchenikov/3.chislennost_obuchajushhikhsja_po_klassam_i_stupe.pdf",
+          "label": "Численность обучающихся по классам и ступеням образования на 2026-2027 учебный год в МБОУ СОШ № 33 им. Н.П. Ксагорариса"
+        }
+      ],
+      "links": []
+    },
+    "/index/galereja_centra_tochka_rosta/0-481": {
+      "url": "https://zwonok.ucoz.ru/index/galereja_centra_tochka_rosta/0-481",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Галерея Центра «Точка роста»",
+      "text": "Галерея Центра «Точка роста»",
+      "images": [
+        "https://zwonok.ucoz.ru/_si/2/06522500.jpg",
+        "https://zwonok.ucoz.ru/_si/2/11961035.jpg",
+        "https://zwonok.ucoz.ru/_si/2/34692773.jpg",
+        "https://zwonok.ucoz.ru/_si/2/55684490.jpg",
+        "https://zwonok.ucoz.ru/_si/2/66501150.jpg",
+        "https://zwonok.ucoz.ru/_si/2/77371920.jpg",
+        "https://zwonok.ucoz.ru/_si/2/80010402.jpg",
+        "https://zwonok.ucoz.ru/_si/2/92989340.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s06522500.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s11961035.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s34692773.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s55684490.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s66501150.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s77371920.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s80010402.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s92989340.jpg"
+      ],
+      "docs": [],
+      "links": []
+    },
+    "/index/fotografii/0-374": {
+      "url": "https://zwonok.ucoz.ru/index/fotografii/0-374",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Фотографии",
+      "text": "",
+      "images": [
+        "https://zwonok.ucoz.ru/_si/1/30382292.jpg",
+        "https://zwonok.ucoz.ru/_si/1/30852421.jpg",
+        "https://zwonok.ucoz.ru/_si/1/31591710.jpg",
+        "https://zwonok.ucoz.ru/_si/1/45050315.jpg",
+        "https://zwonok.ucoz.ru/_si/1/59063538.jpg",
+        "https://zwonok.ucoz.ru/_si/1/80108147.jpg",
+        "https://zwonok.ucoz.ru/_si/1/88365778.jpg",
+        "https://zwonok.ucoz.ru/_si/1/93660285.jpg",
+        "https://zwonok.ucoz.ru/_si/1/96152986.jpg",
+        "https://zwonok.ucoz.ru/_si/1/97365891.jpg"
+      ],
+      "docs": [],
+      "links": []
+    },
+    "/index/novosti/0-66": {
+      "url": "https://zwonok.ucoz.ru/index/novosti/0-66",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Новости",
+      "text": "Новости",
+      "images": [],
+      "docs": [],
+      "links": []
+    },
+    "/index/dvizhenie_pervykh/0-330": {
+      "url": "https://zwonok.ucoz.ru/index/dvizhenie_pervykh/0-330",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Движение Первых",
+      "text": "Движение Первых",
+      "images": [],
+      "docs": [],
+      "links": []
+    },
+    "/index/mediacentr/0-543": {
+      "url": "https://zwonok.ucoz.ru/index/mediacentr/0-543",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Медиацентр",
+      "text": "Приказ\nПоложение",
+      "images": [],
+      "docs": [
+        {
+          "url": "https://zwonok.ucoz.ru/MediaCentr/prikaz.pdf",
+          "label": "Приказ"
+        },
+        {
+          "url": "https://zwonok.ucoz.ru/MediaCentr/polozhenie.pdf",
+          "label": "Положение"
+        }
+      ],
+      "links": []
+    },
+    "/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526": {
+      "url": "https://zwonok.ucoz.ru/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "text": "",
+      "images": [
+        "https://zwonok.ucoz.ru/_si/2/09107541.webp",
+        "https://zwonok.ucoz.ru/_si/2/13567148.webp",
+        "https://zwonok.ucoz.ru/_si/2/16979808.webp",
+        "https://zwonok.ucoz.ru/_si/2/21962574.webp",
+        "https://zwonok.ucoz.ru/_si/2/28138475.webp",
+        "https://zwonok.ucoz.ru/_si/2/45165192.webp",
+        "https://zwonok.ucoz.ru/_si/2/47842145.webp",
+        "https://zwonok.ucoz.ru/_si/2/52854488.webp",
+        "https://zwonok.ucoz.ru/_si/2/64121754.webp",
+        "https://zwonok.ucoz.ru/_si/2/75427696.webp",
+        "https://zwonok.ucoz.ru/_si/2/79394539.webp",
+        "https://zwonok.ucoz.ru/_si/2/84961315.webp",
+        "https://zwonok.ucoz.ru/_si/2/95265790.webp",
+        "https://zwonok.ucoz.ru/_si/2/98500001.webp",
+        "https://zwonok.ucoz.ru/_si/2/99649511.webp",
+        "https://zwonok.ucoz.ru/_si/2/s09107541.webp",
+        "https://zwonok.ucoz.ru/_si/2/s13567148.webp",
+        "https://zwonok.ucoz.ru/_si/2/s16979808.webp",
+        "https://zwonok.ucoz.ru/_si/2/s21962574.webp",
+        "https://zwonok.ucoz.ru/_si/2/s28138475.webp",
+        "https://zwonok.ucoz.ru/_si/2/s45165192.webp",
+        "https://zwonok.ucoz.ru/_si/2/s47842145.webp",
+        "https://zwonok.ucoz.ru/_si/2/s52854488.webp",
+        "https://zwonok.ucoz.ru/_si/2/s64121754.webp",
+        "https://zwonok.ucoz.ru/_si/2/s75427696.webp",
+        "https://zwonok.ucoz.ru/_si/2/s79394539.webp",
+        "https://zwonok.ucoz.ru/_si/2/s84961315.webp",
+        "https://zwonok.ucoz.ru/_si/2/s95265790.webp",
+        "https://zwonok.ucoz.ru/_si/2/s98500001.webp",
+        "https://zwonok.ucoz.ru/_si/2/s99649511.webp"
+      ],
+      "docs": [],
+      "links": []
+    },
+    "/index/muzejnyj_urok_quot_vakhta_pamjati_voinskoj_slavy_quot/0-184": {
+      "url": "https://zwonok.ucoz.ru/index/muzejnyj_urok_quot_vakhta_pamjati_voinskoj_slavy_quot/0-184",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Музейный урок \"Вахта памяти воинской славы\"",
+      "text": "6 марта 2014 года в школе был проведён музейный урок \"Вахта памяти воинской славы\", посвящённый военной истории нашего государства. Урок провёл замечательный человек - Чуцков Виктор Иванович -  председатель Ростовского духовно-патриоти ческого Центра Святого Георгия Победоносца, директор Донского военно-историчес кого музея, который занимается пропагандой идей военной истории.\nВиктор Иванович привёз с собой передвижную экспозиционную выставку «Вахта памяти воинской службы», которую смогли посмотреть все учащиеся школы.",
+      "images": [
+        "http://zwonok.ucoz.ru/_si/0/09712696.jpg",
+        "http://zwonok.ucoz.ru/_si/0/59124960.jpg",
+        "http://zwonok.ucoz.ru/_si/0/s09712696.jpg",
+        "http://zwonok.ucoz.ru/_si/0/s59124960.jpg"
+      ],
+      "docs": [],
+      "links": []
+    },
+    "/index/konkurs_quot_zhivaja_letopis_vojny_quot/0-351": {
+      "url": "https://zwonok.ucoz.ru/index/konkurs_quot_zhivaja_letopis_vojny_quot/0-351",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Живая летопись войны",
+      "text": "",
+      "images": [],
+      "docs": [],
+      "links": []
+    },
+    "/index/1_sentjabrja_2014_goda/0-200": {
+      "url": "https://zwonok.ucoz.ru/index/1_sentjabrja_2014_goda/0-200",
+      "status": 200,
+      "title": "МОУ СОШ №33 - 1 сентября 2014 года",
+      "text": "1 сентября 2014 года в школе были проведены уроки,  посвященные памятным датам:\n1, 2 классы   «Год культуры в Российской Федерации»\n3 класс  «Воссоединение Крыма и Севастополя с Российской Федерацией»\n4 класс  «700 лет преподобному Сергию Радонежскому»\n5 класс «Мы вместе» (Воссоединение Крыма с Россией)\n6 класс «Присоединение Крыма к России»\n7 класс «100-летие  начала Первой мировой войны»\n8 класс  «Ах, Эрмитаж! Ах, Эрмитаж!»\n9 класс «10-я годовщина трагических событий в г. Беслане»\n10 класс   «100-летие начала Первой мировой войны»\n11 класс «Твой ясный свет сияет над Россией. Святой Сергий Радонежский»",
+      "images": [
+        "http://zwonok.ucoz.ru/_si/1/18254592.jpg",
+        "http://zwonok.ucoz.ru/_si/1/20347609.jpg",
+        "http://zwonok.ucoz.ru/_si/1/51900142.jpg",
+        "http://zwonok.ucoz.ru/_si/1/52589209.jpg",
+        "http://zwonok.ucoz.ru/_si/1/56088029.jpg",
+        "http://zwonok.ucoz.ru/_si/1/71346866.jpg",
+        "http://zwonok.ucoz.ru/_si/1/84873647.jpg",
+        "http://zwonok.ucoz.ru/_si/1/98953552.jpg",
+        "http://zwonok.ucoz.ru/_si/1/s18254592.jpg",
+        "http://zwonok.ucoz.ru/_si/1/s20347609.jpg",
+        "http://zwonok.ucoz.ru/_si/1/s51900142.jpg",
+        "http://zwonok.ucoz.ru/_si/1/s52589209.jpg",
+        "http://zwonok.ucoz.ru/_si/1/s56088029.jpg",
+        "http://zwonok.ucoz.ru/_si/1/s71346866.jpg",
+        "http://zwonok.ucoz.ru/_si/1/s84873647.jpg",
+        "http://zwonok.ucoz.ru/_si/1/s98953552.jpg"
+      ],
+      "docs": [],
+      "links": []
+    },
+    "/index/prazdnichnye_meroprijatija_posvjashhennye_77_letiju_rostovskoj_oblasti/0-202": {
+      "url": "https://zwonok.ucoz.ru/index/prazdnichnye_meroprijatija_posvjashhennye_77_letiju_rostovskoj_oblasti/0-202",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Праздничные мероприятия посвященные 77-летию Ростовской области",
+      "text": "В честь 77- летия со дня рождения Ростовской области в школе проведен ряд праздничных мероприятий:\nТоржественная линейка для учащихся 5-11 классов;\nМузейные уроки для учащихся 1-4 классов;\nПоисковая работа (пополнение материалов школьного музея);\nКлассные часы в 1-11 классах.\n​",
+      "images": [
+        "http://zwonok.ucoz.ru/_si/1/04763149.jpg",
+        "http://zwonok.ucoz.ru/_si/1/28934531.jpg",
+        "http://zwonok.ucoz.ru/_si/1/40690097.jpg",
+        "http://zwonok.ucoz.ru/_si/1/42362884.jpg",
+        "http://zwonok.ucoz.ru/_si/1/93750733.jpg",
+        "http://zwonok.ucoz.ru/_si/1/s04763149.jpg",
+        "http://zwonok.ucoz.ru/_si/1/s28934531.jpg",
+        "http://zwonok.ucoz.ru/_si/1/s40690097.jpg",
+        "http://zwonok.ucoz.ru/_si/1/s42362884.jpg",
+        "http://zwonok.ucoz.ru/_si/1/s93750733.jpg"
+      ],
+      "docs": [],
+      "links": []
+    },
+    "/index/detskoe_obshhestvennoe_obedinenie_quot_galaktika_stremitelnykh_quot/0-90": {
+      "url": "https://zwonok.ucoz.ru/index/detskoe_obshhestvennoe_obedinenie_quot_galaktika_stremitelnykh_quot/0-90",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Детское общественное объединение \"Галактика стремительных\".",
+      "text": "Регистрационная  карта.\nДетское объединение «Галактика Стремительных»\nДата создания: 1 февраля 1994 года\nЦели и задачи\nдетского объединения «Галактика Стремительных»\nЦель: Создание условий для формирования\nактивной гражданской позиции воспитанников,\nдля их всестороннего развития, раскрытия и реализации их творческого\nпотенциала, воспитания бережного отношения к\nприроде.\nЗадачи:\n1.\nРазвивать\nинициативу и творчество ребят в процессе коллективных дел.\n2.      Воспитывать в детях\nумение сопереживать, стремление прийти на помощь тем,  кто в ней нуждается.\n3.      Формировать основы\nздорового образа жизни.\n4.      Сформировать у детей\nумение жить в единстве с природой.\n5.\nРазвитие общей культуры личности.\n6.\nВоспитание патриотизма.\n7.\nСамореализация и самоутверждение личности.\n8.\nКоллективность в работе, взаимную и личную ответственность\nза выполнение порученных заданий.\n9.\nВключение учащихся в общественно-полезную деятельность.\nОсновные направления работы: «Милосердие», «Зелёная планета»,  «Наша забота»,\n«В здоровом теле - здоровый дух», «Игра – дело\nсерьёзное».\nВысший орган  детского объединения «Галактика Стремительных» -\nОбщее собрание (конференция).\nЧисленный состав\nдетского объединения «Галактика Стремительных» -\n137 человек\nНазвания отрядов: «Дружная семейка», «Казачок», «Дружба»,\n«Созвездие»,  «Стремительные», «Метеор», «Красная\nзвезда»,  «Венера», «Млечный путь».\nДетское объединение «Галактика\nСтремительных» принимало участие в:\n·\nФестивале\nдетского творчества «Детство без границ»;\n·\nАкция\n«Рождественский перезвон»\n·\nАкция\n«Нет, пакетам!!!»\n·\nКонкурс\nсоциальных проектов «Я - гражданин России»\n·\nи\nдр.\nРуководитель\nдетского объединения «Галактика Стремительных» -\nКрылова Елена Александровна – старшая вожатая\n346490, Ростовская область,\nОктябрьский район, х. Привольный, ул. Московская, д. 6\nАдрес детского\nобъединения «Галактика Стремительных»:\n346490, Ростовская область,\nОктябрьский район, п. Верхнегрушевский,\nул. Школьная, 1\nКонтактный телефон:\n8 (863 60) 3 – 75 – 21",
+      "images": [],
+      "docs": [],
+      "links": []
+    },
+    "/index/galaktika_stremitelnykh/0-182": {
+      "url": "https://zwonok.ucoz.ru/index/galaktika_stremitelnykh/0-182",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Галактика Стремительных",
+      "text": "22 февраля 2014 года в нашей школе пополнились ряды Детской общественной организации «Галактика Стремительных» учащимися 3 класса. После слов торжественной клятвы, произнесенной на общешкольной линейке, ребятам повязали желтые галстуки старшие товарищи.",
+      "images": [
+        "http://zwonok.ucoz.ru/_si/0/41509133.jpg",
+        "http://zwonok.ucoz.ru/_si/0/58892021.jpg",
+        "http://zwonok.ucoz.ru/_si/0/s41509133.jpg",
+        "http://zwonok.ucoz.ru/_si/0/s58892021.jpg"
+      ],
+      "docs": [],
+      "links": []
+    },
+    "/index/navigatory_detstva/0-155": {
+      "url": "https://zwonok.ucoz.ru/index/navigatory_detstva/0-155",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Навигаторы детства",
+      "text": "Настольная игра «Лингвистический шторм»\nСоветник директора по воспитанию и взаимодействию с детскими общественными объединениями МБОУ СОШ №33 им. Н.П. Ксагорариса Васянина Анастасия провела настольную игру «Лингвистический шторм»,\nв рамках которой участники смогли расширить знания о языке и устойчивых сочетаниях слов.\nТворческий конкурс рисунков «Обложка для сказки».\nСоветник директора по воспитанию и взаимодействию с детскими общественными объединениями МБОУ СОШ №33 им. Н.П. Ксагорариса Васянина Анастасия провела творческий конкурс,\nпосвященный 210-летию со дня рождения П.П. Ершова, на лучшую обложку для сказки «Конёк-Горбунок».\nВ рамках конкурса ребята  представили свои нарисованные обложки для книги.",
+      "images": [
+        "https://zwonok.ucoz.ru/_si/0/01407489.jpg",
+        "https://zwonok.ucoz.ru/_si/0/38320981.jpg",
+        "https://zwonok.ucoz.ru/_si/0/72421154.jpg",
+        "https://zwonok.ucoz.ru/_si/0/s01407489.jpg",
+        "https://zwonok.ucoz.ru/_si/0/s38320981.jpg",
+        "https://zwonok.ucoz.ru/_si/0/s72421154.jpg"
+      ],
+      "docs": [],
+      "links": []
+    },
+    "/index/materialno_tekhnicheskaja_baza/0-482": {
+      "url": "https://zwonok.ucoz.ru/index/materialno_tekhnicheskaja_baza/0-482",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Материально-техническая база",
+      "text": "Материально-техническая база",
+      "images": [],
+      "docs": [
+        {
+          "url": "https://zwonok.ucoz.ru/TOCHKAROSTA/materialno-tekhnicheskaja_baza.pdf",
+          "label": "Материально-техническая база"
+        }
+      ],
+      "links": []
+    },
+    "/index/materialno_tekhnicheskoe_obespechenie_i_osnashhennost_obrazovatelnogo_processa/0-211": {
+      "url": "https://zwonok.ucoz.ru/index/materialno_tekhnicheskoe_obespechenie_i_osnashhennost_obrazovatelnogo_processa/0-211",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Материально-техническое обеспечение и оснащенность образовательного процесса",
+      "text": "Материально-техническое обеспечение и оснащенность образовательного процесса\nСправка о МТО\nДоступ к информационно-телекоммуникационной сети «Интернет»\nhttps://zakupki.gov.ru/epz/contract/contractCard/document-info.html?reestrNumber=2616707418426000001&contractInfoId=106589508https://zakupki.gov.ru/epz/contract/contractCard/document-info.html?reestrNumber=2616707418426000001&contractInfoId=106589508",
+      "images": [],
+      "docs": [
+        {
+          "url": "https://zwonok.ucoz.ru/svedobrorganiz/spravka.pdf",
+          "label": "Справка о МТО"
+        }
+      ],
+      "links": []
+    },
+    "/index/juid/0-542": {
+      "url": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "status": 200,
+      "title": "МОУ СОШ №33 - ЮИД",
+      "text": "Приказ\n10.11.2025 г. активисты отряда ЮИД «NEXT» провели мероприятие для учеников 1 класса «Посвящение в пещеходы».\nИнтерактивные задания и конкурсы помогли первоклассниками узнать основные правила дорожного движения.\nВ рамках областной широкомасштабной акции «Осень. Дети. Безопасность»  отряд ЮИД провел информационно-пропагандистскую акцию «Засветись», «Пешеход на переход» для учеников 3 класса.\n2026-2027\nПриказ о назначении руководителя ЮИД\n22 сентября в МБОУ СОШ № 33 им. Н.П. Ксагорариса в рамках недели безопасного дорожного движения в первом классе прошло мероприятие \"Посвящение первоклассников в пешеходы\". Отряд ЮИД школы приготовил и провел игровую программу. Ребята отгадывали загадки, отвечали на вопросы викторины, участвовали в играх-кричалках. В конце мероприятия первоклассники произнесли клятву пешеходов, получили памятки-раскраски.",
+      "images": [
+        "https://zwonok.ucoz.ru/_si/2/04872613.jpg",
+        "https://zwonok.ucoz.ru/_si/2/07838122.jpg",
+        "https://zwonok.ucoz.ru/_si/2/10234677.jpg",
+        "https://zwonok.ucoz.ru/_si/2/13705388.jpg",
+        "https://zwonok.ucoz.ru/_si/2/17112093.jpg",
+        "https://zwonok.ucoz.ru/_si/2/17113960.jpg",
+        "https://zwonok.ucoz.ru/_si/2/18870659.jpg",
+        "https://zwonok.ucoz.ru/_si/2/54331916.jpg",
+        "https://zwonok.ucoz.ru/_si/2/64597356.jpg",
+        "https://zwonok.ucoz.ru/_si/2/69260473.jpg",
+        "https://zwonok.ucoz.ru/_si/2/71921748.jpg",
+        "https://zwonok.ucoz.ru/_si/2/76507939.jpg",
+        "https://zwonok.ucoz.ru/_si/2/80593966.jpg",
+        "https://zwonok.ucoz.ru/_si/2/85148539.jpg",
+        "https://zwonok.ucoz.ru/_si/2/87626272.jpg",
+        "https://zwonok.ucoz.ru/_si/2/92242204.jpg",
+        "https://zwonok.ucoz.ru/_si/2/97673700.jpg",
+        "https://zwonok.ucoz.ru/_si/2/99932465.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s04872613.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s07838122.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s10234677.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s13705388.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s17112093.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s17113960.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s18870659.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s54331916.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s64597356.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s69260473.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s71921748.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s76507939.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s80593966.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s85148539.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s87626272.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s92242204.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s97673700.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s99932465.jpg"
+      ],
+      "docs": [
+        {
+          "url": "https://zwonok.ucoz.ru/UIIID/prikaz.pdf",
+          "label": "Приказ"
+        },
+        {
+          "url": "https://zwonok.ucoz.ru/UIIID/prikaz_o_naznachenii_rukovoditelja_juid.pdf",
+          "label": "Приказ о назначении руководителя ЮИД"
+        }
+      ],
+      "links": []
+    },
+    "/index/avgust/0-558": {
+      "url": "https://zwonok.ucoz.ru/index/avgust/0-558",
+      "status": 200,
+      "title": "МОУ СОШ №33 - август",
+      "text": "Меньше бумаг – больше творчества!\nЧто изменится для донских педагогов с 1 сентября с внедрением «Госуслуги Моя школа»\nНовый учебный год стартует с важного цифрового обновления. С 1 сентября цифровым рабочим местом педагога станет платформа «Госуслуги Моя школа» –она заменит региональную систему «Электронная школа». Мы знаем, как важно освободить время учителя для живого общения с детьми, а не для заполнения бумаг. Рассказываем легко и просто, какие новые возможности и преимущества принесёт платформа.\n1. Конец бумажной рутине. Забудьте о бесконечном копировании одних и тех же данных. Материалы для урока, внеурочной деятельности и дополнительного образования – всё собрано в едином конструкторе. Ввод посещаемости, оценок, комментариев и домашних заданий – в пару касаний, без бумажного журнала.\n2. Готовая библиотека проверенных материалов. Больше не нужно часами искать качественные задания в интернете. В платформе собрана верифицированная база уроков, тестов и интерактивных заданий. Вы можете использовать готовые материалы из УБ ЦОК как основу или адаптировать под свой класс.\n3. Журнал, расписание и домашние задания – под рукой: ⸻ Расписание уроков и календарь событий всегда актуальны – об изменениях платформа сообщит сама. ⸻ Задавайте домашнее всему классу или отдельным ученикам, прикрепляйте файлы и ссылки. ⸻ Отмечайте отсутствующих прямо в журнале. ⸻ Прикрепляйте презентации и раздаточные материалы к урокам – ученики увидят их в своём дневнике.\n4. Аналитика, которая видит всё. Платформа сама строит графики и аналитику успеваемости класса. Вы сразу увидите, какие темы ребята усвоили плохо, а какие «отлетели от зубов». Что нужно сделать до 1 сентября? Ничего сложного! Убедитесь, что вы вошли в систему через свою подтверждённую учётную запись ЕСИА (Госуслуги). Остальное платформа сделает сама: все данные о ваших классах и расписании подгрузятся автоматически. Желаем всем педагогам вдохновения, талантливых учеников и лёгкого старта нового учебного года!\nПусть бумаг будет меньше, а творчества –больше.\nСегодня",
+      "images": [
+        "https://zwonok.ucoz.ru/_si/2/05407685.jpg",
+        "https://zwonok.ucoz.ru/_si/2/39447419.jpg",
+        "https://zwonok.ucoz.ru/_si/2/95348007.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s05407685.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s39447419.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s95348007.jpg"
+      ],
+      "docs": [],
+      "links": []
+    },
+    "/index/meroprijatija/0-485": {
+      "url": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "text": "7 сентября 2023 года обучающиеся   8 класса выполнили  практическую работу по\nхимии  «Правила работы в лаборатории и приёмы обращения с лабораторным\nоборудованием» с использованием оборудования Центра образования «Точка роста».\n13 сентября в учебном центре школы «Точка роста» состоялось занятие кружка « Креативный\nконструктор» на тему : « Путешествие в мир LEGO». Обучающиеся познакомились с техникой\nбезопасности при работе с кубиками конструктора, узнали о новых способах соединения деталей.\nПод руководством руководителя кружка Блажко Л.Л. ребята по схеме сконструировали своего\nпервого плоского робота , дали ему имя, придумали для него назначение. Занятие прошло в\nтворческой обстановке. Дети узнали много нового и интересного про знакомый конструктор,\nполучили первые навыки конструирования из кубиков LEGO.\n19 сентября 2023 года в Центре образования  «Точка роста» состоялось занятие кружка «Креативный конструктор» на тему «Путешествие на планету Роботов». Обучающиеся 2-3 классов под руководством учителя начальных классов Блажко Л.Л. познакомились с разнообразием роботов и с практическим применением их в современном мире. Ребята смастерили из конструктора LEGO  плоских роботов с подвижными соединениями. Занятие способствовало развитию конструктивного мышления младших школьников, навыков сборки по схемам. Дети с воодушевлением осуществляли партнерское взаимодействие, доводили желаемое до конца.\n12.10.2023г.\nЗанятие по внеурочной деятельности «Мир шахмат» с обучающимися 2 класса с использованием оборудования Центра образования «Точка роста».\n6 октября 2023 года в 4 классе прошло занятие по внеурочной\nдеятельности \"Расти здоровым. Правильное питание\" по теме \"Витамины и\nминеральные вещества\" с использованием оборудования Центра образования\n\"Точка роста\". Ребята узнали, какое влияние оказывают витамины и\nминеральные вещества на различные органы человеческого организма.\n10 октября в учебном центре школы «Точка роста» проведен урок технологии во 2 классе  на тему\n«Спасательный плот» ( начальное моделирование). Урок прошел под девизом «Учиться,\nисследовать, творить!».  Ребята под руководством учителя начальных классов Блажко Л.Л. из\nпредложенных картинок выбрали плот, который поплывет быстро и правильно,\nпроанализировали его строение. Затем, работая в группах, сконструировали свой плоский плот с\nмаленьким парусом. Таким образом, урок в «Точке роста» позволил расширить знания младших\nшкольников об окружающем мире, о способах работы с технологическими инструкциями в\nпроцессе проектирования, способствовал развитию культуры общения.\n17 октября 2023 года  в 10 классе прошёл  урок биологии «Полуавтономные\nорганоиды клетки: митохондрии, пластиды», на котором обучающиеся выполнили\nлабораторную работу «Исследование плазмолиза и деплазмолиза в растительных клетках»\nс использованием оборудования Центра образования «Точка роста».\nстраница 1 2 3",
+      "images": [
+        "https://zwonok.ucoz.ru/_si/2/05208015.jpg",
+        "https://zwonok.ucoz.ru/_si/2/05563574.jpg",
+        "https://zwonok.ucoz.ru/_si/2/09113291.jpg",
+        "https://zwonok.ucoz.ru/_si/2/13474437.jpg",
+        "https://zwonok.ucoz.ru/_si/2/13706518.jpg",
+        "https://zwonok.ucoz.ru/_si/2/17024486.jpg",
+        "https://zwonok.ucoz.ru/_si/2/23971178.jpg",
+        "https://zwonok.ucoz.ru/_si/2/27369932.jpg",
+        "https://zwonok.ucoz.ru/_si/2/34104095.jpg",
+        "https://zwonok.ucoz.ru/_si/2/34420197.jpg",
+        "https://zwonok.ucoz.ru/_si/2/38829244.jpg",
+        "https://zwonok.ucoz.ru/_si/2/48882981.jpg",
+        "https://zwonok.ucoz.ru/_si/2/71039519.jpg",
+        "https://zwonok.ucoz.ru/_si/2/75452616.jpg",
+        "https://zwonok.ucoz.ru/_si/2/83274106.jpg",
+        "https://zwonok.ucoz.ru/_si/2/86187932.jpg",
+        "https://zwonok.ucoz.ru/_si/2/89036874.jpg",
+        "https://zwonok.ucoz.ru/_si/2/91844942.jpg",
+        "https://zwonok.ucoz.ru/_si/2/92335666.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s05208015.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s05563574.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s09113291.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s13474437.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s13706518.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s17024486.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s23971178.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s27369932.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s34104095.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s34420197.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s38829244.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s48882981.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s71039519.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s75452616.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s83274106.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s86187932.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s89036874.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s91844942.jpg",
+        "https://zwonok.ucoz.ru/_si/2/s92335666.jpg"
+      ],
+      "docs": [],
+      "links": [
+        {
+          "url": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+          "label": "1"
+        },
+        {
+          "url": "https://zwonok.ucoz.ru/index/meroprijatija/0-494",
+          "label": "2"
+        },
+        {
+          "url": "https://zwonok.ucoz.ru/index/meroprijatija/0-504",
+          "label": "3"
+        }
+      ]
+    },
+    "/index/akcija_svecha_pamjati/0-339": {
+      "url": "https://zwonok.ucoz.ru/index/akcija_svecha_pamjati/0-339",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Акция «Свеча памяти»",
+      "text": "Акция «Свеча памяти»\nВ жизни нашей страны есть много дат и событий, о которых мы вспоминаем, когда приходит их время. Но есть среди них одно, о котором мы обязаны помнить всегда: Великая Отечественная война.\nОсобое место в ее летописи занимает героическая оборона Ленинграда, который 900 дней находился в кольце вражеской блокады. На долю его жителей выпали неимоверные трудности и лишения. Они жили под постоянными бомбежками и обстрелами, мерзли, умирали от голода. Не было ни одной ленинградской семьи, которая не потеряла бы своих близких. Жизнь ленинградцев во время блокады – каждодневный подвиг.\nВсем героическим защитникам Ленинграда, всем участникам прорыва и снятия блокады любимого города, всем, пережившим страшную 900-дневную блокаду, всем, ныне живущим и павшим смертью храбрых, 27 января были посвящены классные часы в МБОУ СОШ № 33.\nЮнармейский отряд школы «Патриот» провел в этот день акцию «Свеча памяти».\nИстория блокадного Ленинграда пробудила в юнармейцах чувство сострадания и гордости за стойкость своего народа.\nПод звуки метронома слушали ребята прозвучавшие с экрана свидетельства очевидцев, переживших блокаду, читали дневник Тани Савичевой и другие документы блокадного города.\nВызовом врагу была работа 39 школ в осажденном городе. Даже в жутких условиях блокадной жизни, когда не хватало еды, дров, теплой одежды, многие ленинградские дети учились. Это был подвиг.\nВ память о ленинградцах, погибших от обстрелов и бомбежек, умерших от голода и холода, перенесших нечеловеческие муки и страдания, была объявлена Минута Молчания.\nЗакончилась акция словами из стихотворения Ольги Берггольц, которые высечены на Пискарёвском кладбище, где похоронены погибшие во время блокады:\nНикто не забыт и ничто не забыто!\nУчастники акции зажгли Свечи памяти.\nПрозвучали слова ведущего : «И каждый из нас, зажигая свечу, пусть склонит голову перед светлой памятью детей, женщин, солдат и вспомнит, что мы – сыны и дочери великого народа – победителя и будем достойны его».\nДолматов С.В., преподаватель-организатор ОБЖ МБОУ СОШ № 33",
+      "images": [
+        "https://zwonok.ucoz.ru/_si/1/41206374.jpg",
+        "https://zwonok.ucoz.ru/_si/1/46181441.jpg",
+        "https://zwonok.ucoz.ru/_si/1/49470293.jpg",
+        "https://zwonok.ucoz.ru/_si/1/51154376.jpg",
+        "https://zwonok.ucoz.ru/_si/1/s41206374.jpg",
+        "https://zwonok.ucoz.ru/_si/1/s46181441.jpg",
+        "https://zwonok.ucoz.ru/_si/1/s49470293.jpg",
+        "https://zwonok.ucoz.ru/_si/1/s51154376.jpg"
+      ],
+      "docs": [],
+      "links": []
+    },
+    "/index/den_neizvestnogo_soldata/0-231": {
+      "url": "https://zwonok.ucoz.ru/index/den_neizvestnogo_soldata/0-231",
+      "status": 200,
+      "title": "МОУ СОШ №33 - День неизвестного солдата",
+      "text": "Решением Госдумы в России установлена новая памятная дата – День неизвестного солдата, который страна отмечает 3 декабря впервые.\nВ этот день в нашу школу приехали на урок мужества почетные гости – Рябцев Евгений Викторович , подполковник запаса, председатель Совета ветеранов гарнизона Казачьи Лагери (войсковая часть 3660) и Кащенко Дмитрий Андреевич, лейтенант, заместитель командира роты по работе с личным составом, которые рассказали в ходе общения со старшеклассникам и об удивительных подвигах солдат во время боевых действий в «горячих точках».\nВ 5 классе прошел классный час «Дню неизвестного солдата посвящается » с участием старшего сержанта Чертова Алексея Леонидовича (войсковая часть 3033).",
+      "images": [
+        "http://zwonok.ucoz.ru/_si/1/33499516.jpg",
+        "http://zwonok.ucoz.ru/_si/1/65579988.jpg",
+        "http://zwonok.ucoz.ru/_si/1/s33499516.jpg",
+        "http://zwonok.ucoz.ru/_si/1/s65579988.jpg"
+      ],
+      "docs": [],
+      "links": []
+    },
+    "/index/cmotr_stroja_i_pesni/0-183": {
+      "url": "https://zwonok.ucoz.ru/index/cmotr_stroja_i_pesni/0-183",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Cмотр строя и песни",
+      "text": "25 февраля 2014 года в рамках Месячника по военно-патриотич ескому воспитанию прошел смотр строя и песни, в котором приняли участие ребята со 2 по 11 класс.\nПарад войск принимал преподаватель-ор ганизатор ОБЖ Долматов С.В. В начальных классах лучшим стал отряд 4 класса (классный руководительЯщук И.В.), в средних классах – отряд 7 класса ( классный руководитель Богучарская А.А.), в старших классах лучшими стали девятиклассники ( классный руководитель Гудько С.В.).",
+      "images": [
+        "http://zwonok.ucoz.ru/_si/0/26485203.jpg",
+        "http://zwonok.ucoz.ru/_si/0/42202550.jpg",
+        "http://zwonok.ucoz.ru/_si/0/s26485203.jpg",
+        "http://zwonok.ucoz.ru/_si/0/s42202550.jpg"
+      ],
+      "docs": [],
+      "links": []
+    },
+    "/index/den_drevonasazhdenij/0-194": {
+      "url": "https://zwonok.ucoz.ru/index/den_drevonasazhdenij/0-194",
+      "status": 200,
+      "title": "МОУ СОШ №33 - День древонасаждений",
+      "text": "12 апреля 2014 года в школе прошел День древонасаждений, в котором приняли участие сотрудники и учащиеся школы. Было посажено 38 деревьев.\n​",
+      "images": [
+        "http://zwonok.ucoz.ru/_si/0/07155019.jpg",
+        "http://zwonok.ucoz.ru/_si/0/46318397.jpg",
+        "http://zwonok.ucoz.ru/_si/0/95916908.jpg",
+        "http://zwonok.ucoz.ru/_si/0/s07155019.jpg",
+        "http://zwonok.ucoz.ru/_si/0/s46318397.jpg",
+        "http://zwonok.ucoz.ru/_si/0/s95916908.jpg"
+      ],
+      "docs": [],
+      "links": []
+    },
+    "/index/kross_nacii_2013/0-144": {
+      "url": "https://zwonok.ucoz.ru/index/kross_nacii_2013/0-144",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Кросс нации - 2013",
+      "text": "22 сентября 2013 года в МБОУ СОШ № 33 проводились традиционные массовые соревнования Всероссийского дня бега «Кросс нации - 2013».\nВ забеге приняли участие:\n3-5 классы 46 человек\n6-8 классы 41 человек\n9-11 классы 35 человек",
+      "images": [
+        "http://zwonok.ucoz.ru/_si/0/12747544.jpg",
+        "http://zwonok.ucoz.ru/_si/0/23764183.jpg",
+        "http://zwonok.ucoz.ru/_si/0/34438611.jpg",
+        "http://zwonok.ucoz.ru/_si/0/s12747544.jpg",
+        "http://zwonok.ucoz.ru/_si/0/s23764183.jpg",
+        "http://zwonok.ucoz.ru/_si/0/s34438611.jpg"
+      ],
+      "docs": [],
+      "links": []
+    },
+    "/index/prizjor_regionalnogo_tura/0-135": {
+      "url": "https://zwonok.ucoz.ru/index/prizjor_regionalnogo_tura/0-135",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Призёр регионального тура",
+      "text": "Призёр\nрегионального тура Всероссийской олимпиады школьников по биологии  ученица 10 класса\nКостенко Татьяна и учитель биологии Шерстнёва Валентина Георгиевна.",
+      "images": [
+        "http://zwonok.ucoz.ru/_si/0/54855981.jpg",
+        "http://zwonok.ucoz.ru/_si/0/s54855981.jpg"
+      ],
+      "docs": [],
+      "links": []
+    },
+    "/index/final_konkursa_lider_goda/0-193": {
+      "url": "https://zwonok.ucoz.ru/index/final_konkursa_lider_goda/0-193",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Финал конкурса «Лидер года»",
+      "text": "3 апреля 2014 года в МБОУ гимназии № 20 им. С.С.Станчева состоялся финал конкурса «Лидер года»,  в котором принял участие ученик 11 класса МБОУ СОШ № 33 Коваль Андрей, президент Детского Объединения «Галактика Стремительных». Успешно пройдя все этапы конкурса, Андрей получил в награду Диплом за участие в финале конкурса «Лидер года» и ценные подарки.\n​",
+      "images": [
+        "http://zwonok.ucoz.ru/_si/0/00669114.jpg",
+        "http://zwonok.ucoz.ru/_si/0/96892178.jpg",
+        "http://zwonok.ucoz.ru/_si/0/s00669114.jpg",
+        "http://zwonok.ucoz.ru/_si/0/s96892178.jpg"
+      ],
+      "docs": [],
+      "links": []
+    },
+    "/index/ceremonija_nagrazhdenija_uchitelej_professionalnymi_prizami/0-185": {
+      "url": "https://zwonok.ucoz.ru/index/ceremonija_nagrazhdenija_uchitelej_professionalnymi_prizami/0-185",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Церемония награждения учителей профессиональными призами",
+      "text": "7 марта 2014 года в школе была проведена торжественная церемония награждения учителей профессиональным и призами, посвященная Международному женскому дню 8 марта.  Церемонию награждения проводили учащиеся 11 класса.",
+      "images": [
+        "http://zwonok.ucoz.ru/_si/0/14425387.jpg",
+        "http://zwonok.ucoz.ru/_si/0/18056432.jpg",
+        "http://zwonok.ucoz.ru/_si/0/s14425387.jpg",
+        "http://zwonok.ucoz.ru/_si/0/s18056432.jpg"
+      ],
+      "docs": [],
+      "links": []
+    },
+    "/index/informacija_o_subbotnike_v_mbou_sosh_33/0-191": {
+      "url": "https://zwonok.ucoz.ru/index/informacija_o_subbotnike_v_mbou_sosh_33/0-191",
+      "status": 200,
+      "title": "МОУ СОШ №33 - Информация о субботнике в МБОУ СОШ № 33",
+      "text": "Информация о субботнике в МБОУ СОШ № 33\n4 апреля 2014 год\nРаботали 105 человек (учащиеся 5-11 классов, учителя и обслуживающий персонал школы).\nВыполненные работы:\n- очистка территории за школьным двором ( со стороны тока) от сухой растительности, мусора;\n- вывоз собранного мусора ( транспорт для вывоза мусора предоставлен руководителем КФХ Голодновым С.В.)\n- побелка деревьев ( 50 штук);\n- обрезка роз – 38 кустов;\n- подготовка к Дню древонасаждения ( выкопали 25 ямок для посадки деревьев);\n-очистка территории обелиска от сухой растительности и мусора.",
+      "images": [],
+      "docs": [],
+      "links": []
+    }
+  },
+  "photo_items_count": 52,
+  "resolved_photos": [
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/1/659630749.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/1",
+      "album_title": "Мои фотографии - Фотоальбомы",
+      "title": "Просмотры: 578 | Размеры: 1600x1122, 275.5Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/1/624591076.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/1",
+      "album_title": "Мои фотографии - Фотоальбомы",
+      "title": "Просмотры: 669 | Размеры: 1600x1216, 282.7Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/1/786513197.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/1",
+      "album_title": "Мои фотографии - Фотоальбомы",
+      "title": "Просмотры: 593 | Размеры: 1360x1001, 279.6Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/2/748834302.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/2",
+      "album_title": "Неделя английского языка - Фотоальбомы",
+      "title": "Просмотры: 567 | Размеры: 1600x1200, 188.5Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/2/293091777.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/2",
+      "album_title": "Неделя английского языка - Фотоальбомы",
+      "title": "Просмотры: 537 | Размеры: 1600x1200, 131.9Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/5/49495598.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/shkola/5",
+      "album_title": "shckola - Фотоальбомы",
+      "title": "Просмотры: 852 | Размеры: 1600x1200, 187.5Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/5/294756136.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/shkola/5",
+      "album_title": "shckola - Фотоальбомы",
+      "title": "Просмотры: 792 | Размеры: 1600x1200, 169.5Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/5/318779206.jpg",
+      "thumb_url": "https://zwonok.ucoz.ru/_ph/5/2/318779206.jpg",
+      "source_page": "https://zwonok.ucoz.ru/photo/shkola/5",
+      "album_title": "shckola - Фотоальбомы",
+      "title": "Просмотры: 613 | Размеры: 500x400, 33.5Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/5/657438246.jpg",
+      "thumb_url": "https://zwonok.ucoz.ru/_ph/5/2/657438246.jpg",
+      "source_page": "https://zwonok.ucoz.ru/photo/shkola/5",
+      "album_title": "shckola - Фотоальбомы",
+      "title": "Просмотры: 609 | Размеры: 500x400, 46.5Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/5/157944302.jpg",
+      "thumb_url": "https://zwonok.ucoz.ru/_ph/5/2/157944302.jpg",
+      "source_page": "https://zwonok.ucoz.ru/photo/shkola/5",
+      "album_title": "shckola - Фотоальбомы",
+      "title": "Просмотры: 586 | Размеры: 500x400, 53.2Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/5/968451230.jpg",
+      "thumb_url": "https://zwonok.ucoz.ru/_ph/5/2/968451230.jpg",
+      "source_page": "https://zwonok.ucoz.ru/photo/shkola/5",
+      "album_title": "shckola - Фотоальбомы",
+      "title": "Просмотры: 630 | Размеры: 500x400, 44.1Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/5/212982876.jpg",
+      "thumb_url": "https://zwonok.ucoz.ru/_ph/5/2/212982876.jpg",
+      "source_page": "https://zwonok.ucoz.ru/photo/shkola/5",
+      "album_title": "shckola - Фотоальбомы",
+      "title": "Просмотры: 603 | Размеры: 500x400, 45.4Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/5/63968548.jpg",
+      "thumb_url": "https://zwonok.ucoz.ru/_ph/5/2/63968548.jpg",
+      "source_page": "https://zwonok.ucoz.ru/photo/shkola/5",
+      "album_title": "shckola - Фотоальбомы",
+      "title": "Просмотры: 599 | Размеры: 500x400, 37.7Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/4/772916095.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/zdorovesberegajushhie_tekhnologii_v_nachalnoj_shkole/4",
+      "album_title": "Здоровьесберегающие технологии в начальной школе - Фотоальбомы",
+      "title": "Просмотры: 830 | Размеры: 1600x1200, 322.2Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/4/584593078.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/zdorovesberegajushhie_tekhnologii_v_nachalnoj_shkole/4",
+      "album_title": "Здоровьесберегающие технологии в начальной школе - Фотоальбомы",
+      "title": "Просмотры: 692 | Размеры: 1600x1200, 394.8Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/4/615125654.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/zdorovesberegajushhie_tekhnologii_v_nachalnoj_shkole/4",
+      "album_title": "Здоровьесберегающие технологии в начальной школе - Фотоальбомы",
+      "title": "Просмотры: 696 | Размеры: 1200x1600, 300.0Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/4/526263598.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/zdorovesberegajushhie_tekhnologii_v_nachalnoj_shkole/4",
+      "album_title": "Здоровьесберегающие технологии в начальной школе - Фотоальбомы",
+      "title": "Просмотры: 731 | Размеры: 1600x1200, 263.3Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/4/495403043.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/zdorovesberegajushhie_tekhnologii_v_nachalnoj_shkole/4",
+      "album_title": "Здоровьесберегающие технологии в начальной школе - Фотоальбомы",
+      "title": "Просмотры: 619 | Размеры: 1200x1600, 144.2Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/4/860536659.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/zdorovesberegajushhie_tekhnologii_v_nachalnoj_shkole/4",
+      "album_title": "Здоровьесберегающие технологии в начальной школе - Фотоальбомы",
+      "title": "Просмотры: 633 | Размеры: 1600x1200, 349.5Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/4/885792829.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/zdorovesberegajushhie_tekhnologii_v_nachalnoj_shkole/4",
+      "album_title": "Здоровьесберегающие технологии в начальной школе - Фотоальбомы",
+      "title": "Просмотры: 634 | Размеры: 1600x1200, 212.4Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/4/759473883.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/zdorovesberegajushhie_tekhnologii_v_nachalnoj_shkole/4",
+      "album_title": "Здоровьесберегающие технологии в начальной школе - Фотоальбомы",
+      "title": "Просмотры: 604 | Размеры: 1600x1200, 204.0Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/4/572214758.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/zdorovesberegajushhie_tekhnologii_v_nachalnoj_shkole/4",
+      "album_title": "Здоровьесберегающие технологии в начальной школе - Фотоальбомы",
+      "title": "Просмотры: 577 | Размеры: 1600x1200, 199.4Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/3/978433508.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/zhizn_shkoly_v_foto/3",
+      "album_title": "Жизнь школы в фото - Фотоальбомы",
+      "title": "Просмотры: 642 | Размеры: 1600x1200, 194.3Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/3/653586867.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/zhizn_shkoly_v_foto/3",
+      "album_title": "Жизнь школы в фото - Фотоальбомы",
+      "title": "Просмотры: 636 | Размеры: 1600x1200, 390.9Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/3/75618676.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/zhizn_shkoly_v_foto/3",
+      "album_title": "Жизнь школы в фото - Фотоальбомы",
+      "title": "Просмотры: 626 | Размеры: 1600x1200, 249.4Kb",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_ph/3/366095581.jpg",
+      "thumb_url": "",
+      "source_page": "https://zwonok.ucoz.ru/photo/zhizn_shkoly_v_foto/3",
+      "album_title": "Жизнь школы в фото - Фотоальбомы",
+      "title": "Просмотры: 624 | Размеры: 1600x1200, 263.2Kb",
+      "date": ""
+    }
+  ],
+  "page_inline_photos": [
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/50444261.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/pedagogicheskij_sostav/0-480",
+      "album_title": "МОУ СОШ №33 - Педагогический состав",
+      "title": "МОУ СОШ №33 - Педагогический состав",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/56306710.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/pedagogicheskij_sostav/0-480",
+      "album_title": "МОУ СОШ №33 - Педагогический состав",
+      "title": "МОУ СОШ №33 - Педагогический состав",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/59682432.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/pedagogicheskij_sostav/0-480",
+      "album_title": "МОУ СОШ №33 - Педагогический состав",
+      "title": "МОУ СОШ №33 - Педагогический состав",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/77387284.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/pedagogicheskij_sostav/0-480",
+      "album_title": "МОУ СОШ №33 - Педагогический состав",
+      "title": "МОУ СОШ №33 - Педагогический состав",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/06522500.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/galereja_centra_tochka_rosta/0-481",
+      "album_title": "МОУ СОШ №33 - Галерея Центра «Точка роста»",
+      "title": "МОУ СОШ №33 - Галерея Центра «Точка роста»",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/11961035.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/galereja_centra_tochka_rosta/0-481",
+      "album_title": "МОУ СОШ №33 - Галерея Центра «Точка роста»",
+      "title": "МОУ СОШ №33 - Галерея Центра «Точка роста»",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/34692773.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/galereja_centra_tochka_rosta/0-481",
+      "album_title": "МОУ СОШ №33 - Галерея Центра «Точка роста»",
+      "title": "МОУ СОШ №33 - Галерея Центра «Точка роста»",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/55684490.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/galereja_centra_tochka_rosta/0-481",
+      "album_title": "МОУ СОШ №33 - Галерея Центра «Точка роста»",
+      "title": "МОУ СОШ №33 - Галерея Центра «Точка роста»",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/66501150.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/galereja_centra_tochka_rosta/0-481",
+      "album_title": "МОУ СОШ №33 - Галерея Центра «Точка роста»",
+      "title": "МОУ СОШ №33 - Галерея Центра «Точка роста»",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/77371920.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/galereja_centra_tochka_rosta/0-481",
+      "album_title": "МОУ СОШ №33 - Галерея Центра «Точка роста»",
+      "title": "МОУ СОШ №33 - Галерея Центра «Точка роста»",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/80010402.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/galereja_centra_tochka_rosta/0-481",
+      "album_title": "МОУ СОШ №33 - Галерея Центра «Точка роста»",
+      "title": "МОУ СОШ №33 - Галерея Центра «Точка роста»",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/92989340.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/galereja_centra_tochka_rosta/0-481",
+      "album_title": "МОУ СОШ №33 - Галерея Центра «Точка роста»",
+      "title": "МОУ СОШ №33 - Галерея Центра «Точка роста»",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/1/30382292.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/fotografii/0-374",
+      "album_title": "МОУ СОШ №33 - Фотографии",
+      "title": "МОУ СОШ №33 - Фотографии",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/1/30852421.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/fotografii/0-374",
+      "album_title": "МОУ СОШ №33 - Фотографии",
+      "title": "МОУ СОШ №33 - Фотографии",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/1/31591710.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/fotografii/0-374",
+      "album_title": "МОУ СОШ №33 - Фотографии",
+      "title": "МОУ СОШ №33 - Фотографии",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/1/45050315.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/fotografii/0-374",
+      "album_title": "МОУ СОШ №33 - Фотографии",
+      "title": "МОУ СОШ №33 - Фотографии",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/1/59063538.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/fotografii/0-374",
+      "album_title": "МОУ СОШ №33 - Фотографии",
+      "title": "МОУ СОШ №33 - Фотографии",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/1/80108147.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/fotografii/0-374",
+      "album_title": "МОУ СОШ №33 - Фотографии",
+      "title": "МОУ СОШ №33 - Фотографии",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/1/88365778.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/fotografii/0-374",
+      "album_title": "МОУ СОШ №33 - Фотографии",
+      "title": "МОУ СОШ №33 - Фотографии",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/1/93660285.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/fotografii/0-374",
+      "album_title": "МОУ СОШ №33 - Фотографии",
+      "title": "МОУ СОШ №33 - Фотографии",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/1/96152986.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/fotografii/0-374",
+      "album_title": "МОУ СОШ №33 - Фотографии",
+      "title": "МОУ СОШ №33 - Фотографии",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/1/97365891.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/fotografii/0-374",
+      "album_title": "МОУ СОШ №33 - Фотографии",
+      "title": "МОУ СОШ №33 - Фотографии",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/09107541.webp",
+      "source_page": "https://zwonok.ucoz.ru/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526",
+      "album_title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/13567148.webp",
+      "source_page": "https://zwonok.ucoz.ru/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526",
+      "album_title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/16979808.webp",
+      "source_page": "https://zwonok.ucoz.ru/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526",
+      "album_title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/21962574.webp",
+      "source_page": "https://zwonok.ucoz.ru/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526",
+      "album_title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/28138475.webp",
+      "source_page": "https://zwonok.ucoz.ru/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526",
+      "album_title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/45165192.webp",
+      "source_page": "https://zwonok.ucoz.ru/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526",
+      "album_title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/47842145.webp",
+      "source_page": "https://zwonok.ucoz.ru/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526",
+      "album_title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/52854488.webp",
+      "source_page": "https://zwonok.ucoz.ru/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526",
+      "album_title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/64121754.webp",
+      "source_page": "https://zwonok.ucoz.ru/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526",
+      "album_title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/75427696.webp",
+      "source_page": "https://zwonok.ucoz.ru/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526",
+      "album_title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/79394539.webp",
+      "source_page": "https://zwonok.ucoz.ru/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526",
+      "album_title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/84961315.webp",
+      "source_page": "https://zwonok.ucoz.ru/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526",
+      "album_title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/95265790.webp",
+      "source_page": "https://zwonok.ucoz.ru/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526",
+      "album_title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/98500001.webp",
+      "source_page": "https://zwonok.ucoz.ru/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526",
+      "album_title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/99649511.webp",
+      "source_page": "https://zwonok.ucoz.ru/index/kalendar_k_80_j_godovshhine_pobedy_sovetskogo_naroda_v_velikoj_otechestvennoj_vojne_1941_1945/0-526",
+      "album_title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "title": "МОУ СОШ №33 - Календарь к 80-й годовщине Победы советского народа в Великой Отечественной Войне 1941-1945.",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/0/09712696.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/muzejnyj_urok_quot_vakhta_pamjati_voinskoj_slavy_quot/0-184",
+      "album_title": "МОУ СОШ №33 - Музейный урок \"Вахта памяти воинской славы\"",
+      "title": "МОУ СОШ №33 - Музейный урок \"Вахта памяти воинской славы\"",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/0/59124960.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/muzejnyj_urok_quot_vakhta_pamjati_voinskoj_slavy_quot/0-184",
+      "album_title": "МОУ СОШ №33 - Музейный урок \"Вахта памяти воинской славы\"",
+      "title": "МОУ СОШ №33 - Музейный урок \"Вахта памяти воинской славы\"",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/1/18254592.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/1_sentjabrja_2014_goda/0-200",
+      "album_title": "МОУ СОШ №33 - 1 сентября 2014 года",
+      "title": "МОУ СОШ №33 - 1 сентября 2014 года",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/1/20347609.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/1_sentjabrja_2014_goda/0-200",
+      "album_title": "МОУ СОШ №33 - 1 сентября 2014 года",
+      "title": "МОУ СОШ №33 - 1 сентября 2014 года",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/1/51900142.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/1_sentjabrja_2014_goda/0-200",
+      "album_title": "МОУ СОШ №33 - 1 сентября 2014 года",
+      "title": "МОУ СОШ №33 - 1 сентября 2014 года",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/1/52589209.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/1_sentjabrja_2014_goda/0-200",
+      "album_title": "МОУ СОШ №33 - 1 сентября 2014 года",
+      "title": "МОУ СОШ №33 - 1 сентября 2014 года",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/1/56088029.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/1_sentjabrja_2014_goda/0-200",
+      "album_title": "МОУ СОШ №33 - 1 сентября 2014 года",
+      "title": "МОУ СОШ №33 - 1 сентября 2014 года",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/1/71346866.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/1_sentjabrja_2014_goda/0-200",
+      "album_title": "МОУ СОШ №33 - 1 сентября 2014 года",
+      "title": "МОУ СОШ №33 - 1 сентября 2014 года",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/1/84873647.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/1_sentjabrja_2014_goda/0-200",
+      "album_title": "МОУ СОШ №33 - 1 сентября 2014 года",
+      "title": "МОУ СОШ №33 - 1 сентября 2014 года",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/1/98953552.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/1_sentjabrja_2014_goda/0-200",
+      "album_title": "МОУ СОШ №33 - 1 сентября 2014 года",
+      "title": "МОУ СОШ №33 - 1 сентября 2014 года",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/1/04763149.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/prazdnichnye_meroprijatija_posvjashhennye_77_letiju_rostovskoj_oblasti/0-202",
+      "album_title": "МОУ СОШ №33 - Праздничные мероприятия посвященные 77-летию Ростовской области",
+      "title": "МОУ СОШ №33 - Праздничные мероприятия посвященные 77-летию Ростовской области",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/1/28934531.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/prazdnichnye_meroprijatija_posvjashhennye_77_letiju_rostovskoj_oblasti/0-202",
+      "album_title": "МОУ СОШ №33 - Праздничные мероприятия посвященные 77-летию Ростовской области",
+      "title": "МОУ СОШ №33 - Праздничные мероприятия посвященные 77-летию Ростовской области",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/1/40690097.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/prazdnichnye_meroprijatija_posvjashhennye_77_letiju_rostovskoj_oblasti/0-202",
+      "album_title": "МОУ СОШ №33 - Праздничные мероприятия посвященные 77-летию Ростовской области",
+      "title": "МОУ СОШ №33 - Праздничные мероприятия посвященные 77-летию Ростовской области",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/1/42362884.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/prazdnichnye_meroprijatija_posvjashhennye_77_letiju_rostovskoj_oblasti/0-202",
+      "album_title": "МОУ СОШ №33 - Праздничные мероприятия посвященные 77-летию Ростовской области",
+      "title": "МОУ СОШ №33 - Праздничные мероприятия посвященные 77-летию Ростовской области",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/1/93750733.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/prazdnichnye_meroprijatija_posvjashhennye_77_letiju_rostovskoj_oblasti/0-202",
+      "album_title": "МОУ СОШ №33 - Праздничные мероприятия посвященные 77-летию Ростовской области",
+      "title": "МОУ СОШ №33 - Праздничные мероприятия посвященные 77-летию Ростовской области",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/0/41509133.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/galaktika_stremitelnykh/0-182",
+      "album_title": "МОУ СОШ №33 - Галактика Стремительных",
+      "title": "МОУ СОШ №33 - Галактика Стремительных",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/0/58892021.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/galaktika_stremitelnykh/0-182",
+      "album_title": "МОУ СОШ №33 - Галактика Стремительных",
+      "title": "МОУ СОШ №33 - Галактика Стремительных",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/0/01407489.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/navigatory_detstva/0-155",
+      "album_title": "МОУ СОШ №33 - Навигаторы детства",
+      "title": "МОУ СОШ №33 - Навигаторы детства",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/0/38320981.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/navigatory_detstva/0-155",
+      "album_title": "МОУ СОШ №33 - Навигаторы детства",
+      "title": "МОУ СОШ №33 - Навигаторы детства",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/0/72421154.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/navigatory_detstva/0-155",
+      "album_title": "МОУ СОШ №33 - Навигаторы детства",
+      "title": "МОУ СОШ №33 - Навигаторы детства",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/04872613.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/07838122.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/10234677.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/13705388.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/17112093.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/17113960.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/18870659.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/54331916.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/64597356.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/69260473.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/71921748.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/76507939.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/80593966.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/85148539.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/87626272.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/92242204.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/97673700.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/99932465.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/juid/0-542",
+      "album_title": "МОУ СОШ №33 - ЮИД",
+      "title": "МОУ СОШ №33 - ЮИД",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/05407685.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/avgust/0-558",
+      "album_title": "МОУ СОШ №33 - август",
+      "title": "МОУ СОШ №33 - август",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/39447419.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/avgust/0-558",
+      "album_title": "МОУ СОШ №33 - август",
+      "title": "МОУ СОШ №33 - август",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/95348007.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/avgust/0-558",
+      "album_title": "МОУ СОШ №33 - август",
+      "title": "МОУ СОШ №33 - август",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/05208015.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/05563574.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/09113291.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/13474437.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/13706518.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/17024486.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/23971178.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/27369932.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/34104095.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/34420197.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/38829244.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/48882981.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/71039519.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/75452616.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/83274106.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/86187932.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/89036874.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/91844942.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/2/92335666.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/meroprijatija/0-485",
+      "album_title": "МОУ СОШ №33 - Мероприятия",
+      "title": "МОУ СОШ №33 - Мероприятия",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/1/41206374.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/akcija_svecha_pamjati/0-339",
+      "album_title": "МОУ СОШ №33 - Акция «Свеча памяти»",
+      "title": "МОУ СОШ №33 - Акция «Свеча памяти»",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/1/46181441.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/akcija_svecha_pamjati/0-339",
+      "album_title": "МОУ СОШ №33 - Акция «Свеча памяти»",
+      "title": "МОУ СОШ №33 - Акция «Свеча памяти»",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/1/49470293.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/akcija_svecha_pamjati/0-339",
+      "album_title": "МОУ СОШ №33 - Акция «Свеча памяти»",
+      "title": "МОУ СОШ №33 - Акция «Свеча памяти»",
+      "date": ""
+    },
+    {
+      "full_url": "https://zwonok.ucoz.ru/_si/1/51154376.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/akcija_svecha_pamjati/0-339",
+      "album_title": "МОУ СОШ №33 - Акция «Свеча памяти»",
+      "title": "МОУ СОШ №33 - Акция «Свеча памяти»",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/1/33499516.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/den_neizvestnogo_soldata/0-231",
+      "album_title": "МОУ СОШ №33 - День неизвестного солдата",
+      "title": "МОУ СОШ №33 - День неизвестного солдата",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/1/65579988.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/den_neizvestnogo_soldata/0-231",
+      "album_title": "МОУ СОШ №33 - День неизвестного солдата",
+      "title": "МОУ СОШ №33 - День неизвестного солдата",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/0/26485203.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/cmotr_stroja_i_pesni/0-183",
+      "album_title": "МОУ СОШ №33 - Cмотр строя и песни",
+      "title": "МОУ СОШ №33 - Cмотр строя и песни",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/0/42202550.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/cmotr_stroja_i_pesni/0-183",
+      "album_title": "МОУ СОШ №33 - Cмотр строя и песни",
+      "title": "МОУ СОШ №33 - Cмотр строя и песни",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/0/07155019.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/den_drevonasazhdenij/0-194",
+      "album_title": "МОУ СОШ №33 - День древонасаждений",
+      "title": "МОУ СОШ №33 - День древонасаждений",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/0/46318397.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/den_drevonasazhdenij/0-194",
+      "album_title": "МОУ СОШ №33 - День древонасаждений",
+      "title": "МОУ СОШ №33 - День древонасаждений",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/0/95916908.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/den_drevonasazhdenij/0-194",
+      "album_title": "МОУ СОШ №33 - День древонасаждений",
+      "title": "МОУ СОШ №33 - День древонасаждений",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/0/12747544.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/kross_nacii_2013/0-144",
+      "album_title": "МОУ СОШ №33 - Кросс нации - 2013",
+      "title": "МОУ СОШ №33 - Кросс нации - 2013",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/0/23764183.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/kross_nacii_2013/0-144",
+      "album_title": "МОУ СОШ №33 - Кросс нации - 2013",
+      "title": "МОУ СОШ №33 - Кросс нации - 2013",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/0/34438611.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/kross_nacii_2013/0-144",
+      "album_title": "МОУ СОШ №33 - Кросс нации - 2013",
+      "title": "МОУ СОШ №33 - Кросс нации - 2013",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/0/54855981.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/prizjor_regionalnogo_tura/0-135",
+      "album_title": "МОУ СОШ №33 - Призёр регионального тура",
+      "title": "МОУ СОШ №33 - Призёр регионального тура",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/0/00669114.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/final_konkursa_lider_goda/0-193",
+      "album_title": "МОУ СОШ №33 - Финал конкурса «Лидер года»",
+      "title": "МОУ СОШ №33 - Финал конкурса «Лидер года»",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/0/96892178.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/final_konkursa_lider_goda/0-193",
+      "album_title": "МОУ СОШ №33 - Финал конкурса «Лидер года»",
+      "title": "МОУ СОШ №33 - Финал конкурса «Лидер года»",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/0/14425387.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/ceremonija_nagrazhdenija_uchitelej_professionalnymi_prizami/0-185",
+      "album_title": "МОУ СОШ №33 - Церемония награждения учителей профессиональными призами",
+      "title": "МОУ СОШ №33 - Церемония награждения учителей профессиональными призами",
+      "date": ""
+    },
+    {
+      "full_url": "http://zwonok.ucoz.ru/_si/0/18056432.jpg",
+      "source_page": "https://zwonok.ucoz.ru/index/ceremonija_nagrazhdenija_uchitelej_professionalnymi_prizami/0-185",
+      "album_title": "МОУ СОШ №33 - Церемония награждения учителей профессиональными призами",
+      "title": "МОУ СОШ №33 - Церемония награждения учителей профессиональными призами",
+      "date": ""
+    }
+  ],
+  "news_links": []
+}

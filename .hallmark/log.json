@@ -1,0 +1,27 @@
+[
+  {
+    "date": "2026-12-22",
+    "shape": "Bento Grid",
+    "theme": "solstice",
+    "axes": "light/high-contrast-serif/warm",
+    "hero": "Ledge",
+    "nav": "floating pill",
+    "footer": "statement",
+    "imagery": "photographs",
+    "photos": "zwonok.ucoz.ru, kommunarskoe.ru, wikimedia commons",
+    "entry": "site/index.html",
+    "fingerprint": "bento/solstice/ledge/pill/statement/photos",
+    "sections": [
+      "hero-ledge",
+      "bento",
+      "yearline-ink",
+      "osm-map-split",
+      "news-rows",
+      "age-grid",
+      "footer-statement"
+    ],
+    "signature": "Grushevka river ledge hero and 1936-2026 village year line",
+    "waived": "",
+    "prompt": "Verkhnegrushevsky village guide, history chronicle, 142-photo archive, and school portal"
+  }
+]

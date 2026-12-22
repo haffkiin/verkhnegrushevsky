@@ -1,0 +1,13 @@
+# Heavy local tools, scratch outputs, and raw video binaries (>100MB GitHub limit / 1GB Pages limit)
+tools/
+scratch/
+site/assets/videos/*.mp4
+site/assets/videos/*.info.json
+research/*.html
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+Thumbs.db

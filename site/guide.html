@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Путеводитель 0 до 100 лет: карта, службы, каналы и викторина</title>
+  <meta name="description" content="Практический путеводитель по посёлку Верхнегрушевский для всех возрастов: карта OpenStreetMap, транспорт, ФАП, почта 346490, детсад, каналы связи, квиз и тетрадь воспоминаний.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Golos+Text:wght@400;500&family=PT+Sans+Narrow:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%233d2817'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' fill='%23e8c477'%3E%D0%92%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+
+  <header class="site-nav-wrap site-nav-wrap--solid">
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a class="brand" href="./index.html" aria-label="На главную, Верхнегрушевский">Верхнегрушевский</a>
+      <ul class="nav-links" id="nav-links" data-nav-links>
+        <li><a href="./index.html">Главная</a></li>
+        <li><a href="./history.html">Летопись</a></li>
+        <li><a href="./archive.html">Фотоархив</a></li>
+        <li><a href="./videos.html">Видео</a></li>
+        <li><a href="./school.html">Школа № 33</a></li>
+        <li><a href="./guide.html" aria-current="page">Путеводитель</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="a11y-btn" type="button" data-toggle-large aria-pressed="false" aria-label="Переключить крупный шрифт">А+</button>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-links">Меню</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Путеводитель от 0 до 100 лет</h1>
+        <p class="lead">Выберите возраст или роль: страница покажет нужные адреса, прогулки и советы. Кнопка «А+» в шапке увеличивает шрифт на всём сайте.</p>
+
+        <div class="age-grid" style="margin-top: var(--space-xl);" role="group" aria-label="Выбор сценария по возрасту">
+          <button class="age-card" type="button" data-age-btn="0-6" aria-pressed="false">
+            <span class="age-card__range">0 до 6</span>
+            <strong>Малышам</strong>
+          </button>
+          <button class="age-card" type="button" data-age-btn="7-17" aria-pressed="false">
+            <span class="age-card__range">7 до 17</span>
+            <strong>Школьникам</strong>
+          </button>
+          <button class="age-card" type="button" data-age-btn="18-60" aria-pressed="true">
+            <span class="age-card__range">18 до 60</span>
+            <strong>Жителям</strong>
+          </button>
+          <button class="age-card" type="button" data-age-btn="60-100" aria-pressed="false">
+            <span class="age-card__range">60+</span>
+            <strong>Старшим</strong>
+          </button>
+          <button class="age-card" type="button" data-age-btn="guest" aria-pressed="false">
+            <span class="age-card__range">Гость</span>
+            <strong>Прогулка</strong>
+          </button>
+        </div>
+
+        <div class="well well--tight" id="age-panel" aria-live="polite" style="margin-top: var(--space-lg);"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="guide-map-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="guide-map-title">Интерактивная карта</h2>
+          <p>Геометрия OpenStreetMap: переключайте слои и нажимайте на пронумерованные метки.</p>
+        </div>
+        <div class="split">
+          <ul class="map-list" id="guide-map-list" aria-label="Метки на карте"></ul>
+          <div class="map-frame">
+            <div class="map-toolbar">
+              <span class="small">Координаты 47.5961, 40.1547</span>
+              <div class="map-layers" role="group" aria-label="Слои карты">
+                <button class="chip" type="button" data-map-toggle="roads" aria-pressed="true">Улицы</button>
+                <button class="chip" type="button" data-map-toggle="buildings" aria-pressed="true">Дома</button>
+                <button class="chip" type="button" data-map-toggle="water" aria-pressed="true">Вода</button>
+              </div>
+            </div>
+            <div class="street-picker" style="padding: 0 var(--space-md) var(--space-sm); margin-top: 0;">
+              <label class="visually-hidden" for="guide-street-select">Подсветить улицу на карте</label>
+              <select class="input" id="guide-street-select" data-map-street style="min-height: 44px; font-size: var(--text-sm);">
+                <option value="">Найти улицу на карте</option>
+              </select>
+              <button class="btn btn--outline btn--sm" type="button" data-map-street-clear style="min-height: 44px;">Сброс</button>
+            </div>
+            <div id="guide-map"></div>
+            <div class="map-info" id="guide-map-info"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--band-paper2" aria-labelledby="dir-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="dir-title">Службы, транспорт и телефоны</h2>
+          <p>Сверено с kommunarskoe.ru, zwonok.ucoz.ru, obr-octob.ru и транспортными справочниками.</p>
+        </div>
+        <div class="grid-3">
+          <div class="ruled-item">
+            <h3>Автобус № 412</h3>
+            <p>Маршрут п. Верхнегрушевский: г. Шахты (Центральный рынок). Остановка у Октябрьского переулка.</p>
+            <p class="small">Актуальное время рейсов проверяйте в Яндекс Картах на дату поездки.</p>
+          </div>
+          <div class="ruled-item">
+            <h3>Платформа «Совхоз-10»</h3>
+            <p>Линия Ростов: Каменоломни (СКЖД, перевозчик СКППК). До октября 2017 г. называлась «1148 км», код ЕСР 513128.</p>
+            <p class="small">Справочная пригородного вокзала (Ростов): 238-36-49.</p>
+          </div>
+          <div class="ruled-item">
+            <h3>Почта России 346490</h3>
+            <p>ул. Школьная, 13 (в старых базах ошибочно встречалась ул. Калинина, 10). Тел. (86360) 2-38-44, горячая линия 8 (800) 100-00-00. График по реестрам: Вт до Пт 09:00 до 17:00, Сб 09:00 до 16:00 (перерыв 13:00 до 14:00), Вс и Пн выходные.</p>
+            <p class="small">В открытых реестрах числится действующей (официальных сообщений о закрытии или выездном обслуживании нет). Возможные перебои отмечены со слов жителей: перед визитом сверьте статус на pochta.ru. Диспетчерская района: (86360) 2-21-40. Водоканал: 8 (863) 285-57-77.</p>
+          </div>
+          <div class="ruled-item">
+            <h3>ФАП и ЦРБ</h3>
+            <p>ФАП п. Верхнегрушевский: ул. Гагарина, 19 (стационарное здание, замена на модульное в 2024 до 2026 гг. не зафиксирована), тел. (86360) 3-75-24. Приём в будние дни (точное время уточняйте по телефону). ЦРБ в Каменоломнях: пер. Садовый, 23а, тел. (86360) 2-29-39.</p>
+            <p class="small">Регулярно проходят выездные приёмы ЦРБ («День здоровья» и передвижной маммограф: 26.11.2026 терапевт осмотрел 27 чел., маммограф принял 20 пациенток). Фамилия фельдшера Степаненко в открытых реестрах ЦРБ 2025 до 2026 гг. не подтверждена (отмечена по прежним архивам и словам жителей).</p>
+          </div>
+          <div class="ruled-item">
+            <h3>Детсад № 22 «Солнышко»</h3>
+            <p>ул. Школьная, 16 (в старой справке 14), тел. (86360) 3-75-46. Почта: mdous22@mail.ru. Зав. С. А. Еськова. Основан 10 декабря 1981 года.</p>
+          </div>
+          <div class="ruled-item">
+            <h3>Сельский клуб, магазины и ПВЗ</h3>
+            <p>СК: ул. Школьная, 20 (в старой справке 16), обновлён в 2025 г. (субсидия 3,065 млн руб.), кружок «Доброе слово». ПВЗ Ozon: пер. Октябрьский, 6А (ежедневно 09:00 до 21:00). ПВЗ Wildberries: пер. Октябрьский, 8 (старый пункт на ул. Школьной, 13 закрыт).</p>
+            <p class="small">Магазин «Дима» (пер. Октябрьский, 6А) закрыт по данным Яндекс Карт (на его месте работает ПВЗ Ozon; в OSM осталась старая метка). Действующие продуктовые точки: магазин «Продукты» в пер. Зелёном (Яндекс Карты) и магазин в пер. Октябрьском, 9 (2ГИС).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sources" aria-labelledby="channels-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="channels-title">Каналы, СМИ и паблики</h2>
+          <p>Только реально подтверждённые адреса. Без выдуманных Telegram-юзернеймов.</p>
+        </div>
+        <div class="grid-2">
+          <ul class="rows" style="border-top: var(--rule-bar) solid var(--color-ink);">
+            <li style="grid-template-columns: minmax(0, 1fr);">
+              <span class="rows__title"><a href="https://vk.ru/ssh33" target="_blank" rel="noopener">МБОУ СОШ № 33 ВКонтакте (vk.ru/ssh33)</a></span>
+              <span class="small">Создано 12.03.2022, 365 подписчиков, 2 148 записей (раздел альбомов закрыт, открыты посты, клипы и видео)</span>
+            </li>
+            <li style="grid-template-columns: minmax(0, 1fr);">
+              <span class="rows__title"><a href="https://vk.ru/public212596723" target="_blank" rel="noopener">Администрация Коммунарского поселения ВК</a></span>
+              <span class="small">vk.ru/public212596723 (117 подп., sp28297@mail.ru, приём 8:00 до 12:00)</span>
+            </li>
+            <li style="grid-template-columns: minmax(0, 1fr);">
+              <span class="rows__title"><a href="https://vk.ru/public211826121" target="_blank" rel="noopener">Молодёжь Коммунарского поселения ВК</a></span>
+              <span class="small">vk.ru/public211826121 (81 подп., волонтёрство и культура)</span>
+            </li>
+            <li style="grid-template-columns: minmax(0, 1fr);">
+              <span class="rows__title"><a href="https://vk.ru/public217173712" target="_blank" rel="noopener">МБДОУ д/с № 22 «Солнышко» ВКонтакте</a></span>
+              <span class="small">vk.ru/public217173712 (133 подп., фото ремонта 2026)</span>
+            </li>
+            <li style="grid-template-columns: minmax(0, 1fr);">
+              <span class="rows__title"><a href="https://vk.ru/public216890469" target="_blank" rel="noopener">Отряд «Юный Патриот» СОШ № 33 ВКонтакте</a></span>
+              <span class="small">vk.ru/public216890469 (97 подп., история обелиска 1967/1977)</span>
+            </li>
+            <li style="grid-template-columns: minmax(0, 1fr);">
+              <span class="rows__title"><a href="https://vk.ru/selskiidvizh" target="_blank" rel="noopener">«сельский движ» ВКонтакте</a></span>
+              <span class="small">vk.ru/selskiidvizh (192 подп., неформальный паблик без краеведческих постов о посёлке, последняя запись 28.11.2023)</span>
+            </li>
+            <li style="grid-template-columns: minmax(0, 1fr);">
+              <span class="rows__title"><a href="https://t.me/kommunarskoe_sp" target="_blank" rel="noopener">Telegram Администрации Коммунарского поселения</a></span>
+              <span class="small">t.me/kommunarskoe_sp (подтверждено паспортом МО 2025)</span>
+            </li>
+            <li style="grid-template-columns: minmax(0, 1fr);">
+              <span class="rows__title"><a href="https://ok.ru/group/70000001030288" target="_blank" rel="noopener">Одноклассники Коммунарского поселения</a></span>
+              <span class="small">ok.ru/group/70000001030288 (из паспорта МО 2025)</span>
+            </li>
+            <li style="grid-template-columns: minmax(0, 1fr);">
+              <span class="rows__title"><a href="https://t.me/octobdonland" target="_blank" rel="noopener">Telegram Администрации Октябрьского района</a></span>
+              <span class="small">t.me/octobdonland: официальные районные новости</span>
+            </li>
+            <li style="grid-template-columns: minmax(0, 1fr);">
+              <span class="rows__title"><a href="https://vk.com/octobdonland" target="_blank" rel="noopener">ВКонтакте Администрации Октябрьского района</a></span>
+              <span class="small">vk.com/octobdonland</span>
+            </li>
+            <li style="grid-template-columns: minmax(0, 1fr);">
+              <span class="rows__title"><a href="http://www.kommunarskoe.ru/info/news/" target="_blank" rel="noopener">Новости Коммунарского сельского поселения</a></span>
+              <span class="small">kommunarskoe.ru: администрация в п. Новосветловский</span>
+            </li>
+          </ul>
+          <ul class="rows" style="border-top: var(--rule-bar) solid var(--color-ink);">
+            <li style="grid-template-columns: minmax(0, 1fr);">
+              <span class="rows__title"><a href="https://zwonok.ucoz.ru/" target="_blank" rel="noopener">Официальный сайт школы (zwonok.ucoz.ru)</a></span>
+              <span class="small">Документы, альбомы, 2024 по 2026</span>
+            </li>
+            <li style="grid-template-columns: minmax(0, 1fr);">
+              <span class="rows__title"><a href="https://selvest.ru/" target="_blank" rel="noopener">Газета «Сельский вестник» (selvest.ru)</a></span>
+              <span class="small">Репортажи об Октябрьском районе</span>
+            </li>
+            <li style="grid-template-columns: minmax(0, 1fr);">
+              <span class="rows__title"><a href="https://shahteparh.ru/" target="_blank" rel="noopener">Шахтинская епархия (shahteparh.ru)</a></span>
+              <span class="small">Хроника часовни и памятных встреч</span>
+            </li>
+            <li style="grid-template-columns: minmax(0, 1fr);">
+              <span class="rows__title"><a href="https://max.ru/id6125023692_gos" target="_blank" rel="noopener">Коммунарское поселение в MAX</a></span>
+              <span class="small">Официальный канал администрации поселения (max.ru/id6125023692_gos)</span>
+            </li>
+            <li style="grid-template-columns: minmax(0, 1fr);">
+              <span class="rows__title"><a href="https://max.ru/id6125011930_gos" target="_blank" rel="noopener">Октябрьский район в MAX</a></span>
+              <span class="small">Официальный канал администрации района (max.ru/id6125011930_gos)</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--band-ink" aria-labelledby="quiz-title">
+      <div class="container split">
+        <div>
+          <h2 id="quiz-title">Викторина: знаешь ли ты Верхнегрушевский?</h2>
+          <p style="margin-top: var(--space-md); color: var(--color-paper);">Восемь вопросов для детей, родителей и старожилов. Каждый ответ опирается на подтверждённые факты из летописи.</p>
+          <p class="weather-big" id="quiz-score" style="color: var(--color-gold-2); margin-top: var(--space-lg);">0 / 8</p>
+          <button class="btn btn--on-dark" type="button" id="quiz-restart" style="margin-top: var(--space-md);">Начать заново</button>
+        </div>
+        <div class="well" style="color: var(--color-ink);">
+          <p class="small" id="quiz-progress"></p>
+          <h3 id="quiz-q" style="margin-top: var(--space-xs); color: var(--color-ink);"></h3>
+          <div class="quiz-options" id="quiz-opts"></div>
+          <p class="small" id="quiz-explain" aria-live="polite" style="min-height: 2.5lh;"></p>
+          <button class="btn btn--outline btn--sm" type="button" id="quiz-next" hidden>Следующий вопрос</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="memory-title">
+      <div class="container split">
+        <div>
+          <h2 id="memory-title">Тетрадь памяти 2026</h2>
+          <p style="margin-top: var(--space-md);">Запишите воспоминание семьи, историю улицы, имя ветерана или подпись к старой фотографии. Записи сохраняются <strong>только локально в вашем браузере</strong> и не отправляются на сервер. Нажмите «Скачать файл», чтобы передать заметки в школьный музей или на обновление портала.</p>
+          <button class="btn btn--outline" type="button" id="export-memories" style="margin-top: var(--space-lg);">Скачать заметки (JSON)</button>
+        </div>
+        <div class="well well--tight">
+          <form id="memory-form" data-endpoint="" novalidate>
+            <div class="field">
+              <label for="mem-author">Кто рассказывает (можно только имя)</label>
+              <input class="input" id="mem-author" name="author" type="text" required>
+            </div>
+            <div class="field" style="margin-top: var(--space-sm);">
+              <label for="mem-era">Годы или место</label>
+              <input class="input" id="mem-era" name="era" type="text" placeholder="Например: 1968, ул. Школьная">
+            </div>
+            <div class="field" style="margin-top: var(--space-sm);">
+              <label for="mem-text">История или подпись к фото</label>
+              <textarea class="input" id="mem-text" name="text" required></textarea>
+            </div>
+            <p class="field__help" id="mem-help" aria-live="polite"></p>
+            <button class="btn" type="submit">Сохранить в браузере</button>
+          </form>
+          <ul id="mem-list" class="rows" style="margin-top: var(--space-lg);" aria-label="Сохранённые локальные заметки"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-statement">Портал для тех, кто родился здесь, учился или приехал впервые.</p>
+      <div class="footer-bottom">
+        <ul class="footer-links">
+          <li><a href="./index.html">Главная</a></li>
+          <li><a href="./history.html">Летопись</a></li>
+          <li><a href="./archive.html">Фотоархив</a></li>
+          <li><a href="./school.html">Школа № 33</a></li>
+          <li><a href="./guide.html">Путеводитель</a></li>
+        </ul>
+        <p>Индекс 346490. Координаты: 47.5961° с. ш., 40.1547° в. д. Администрация поселения: п. Новосветловский, ул. Мокроусова, 251.</p>
+        <p class="footer-credit">Карта: OpenStreetMap. Погода: Open-Meteo. Тетрадь памяти работает локально без отправки данных в сеть.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/shared.js"></script>
+  <script src="./js/map.js"></script>
+  <script>
+    const AGE_PLANS = {
+      '0-6': {
+        title: 'Малышам и родителям (0 до 6 лет)',
+        points: [
+          'Прогулка в новом сквере «Семейный» (ул. Школьная, 20, у СДК; открыт 13 апреля 2025 г., площадь до 1 га).',
+          'Детский сад № 22 «Солнышко»: ул. Школьная, 16, тел. (86360) 3-75-46, после капитального ремонта.',
+          'ФАП для плановых осмотров: ул. Гагарина, 19, тел. (86360) 3-75-24.',
+          'Детский кружок «Доброе слово» на базе сельского клуба.'
+        ]
+      },
+      '7-17': {
+        title: 'Школьникам и молодёжи (7 до 17 лет)',
+        points: [
+          'МБОУ СОШ № 33 им. Н. П. Ксагорариса: Центр «Точка роста» (химия, биология, LEGO, шахматы).',
+          'Отряды «Галактика Стремительных», ЮИД «NEXT» и юнармия «Патриот».',
+          'Пройдите 8 вопросов викторины ниже и проверьте знание истории посёлка.',
+          'Школьный раздел и поиск по 297 ссылкам: school.html.'
+        ]
+      },
+      '18-60': {
+        title: 'Жителям и семьям (18 до 60 лет)',
+        points: [
+          'Автобус № 412 (Верхнегрушевский: Шахты, Центральный рынок) и платформа СКЖД «Совхоз-10».',
+          'Почта России 346490 (ул. Школьная, 13; статус перед визитом сверьте на pochta.ru), ПВЗ Ozon (пер. Октябрьский, 6А, 09:00 до 21:00, на месте закрытого магазина «Дима»), ПВЗ Wildberries (пер. Октябрьский, 8) и продуктовые точки в пер. Зелёном и пер. Октябрьском, 9.',
+          'Свежие новости поселения и приём граждан: kommunarskoe.ru.',
+          'Диспетчерская служба Октябрьского района: (86360) 2-21-40.'
+        ]
+      },
+      '60-100': {
+        title: 'Старшему поколению (60+ лет)',
+        points: [
+          'Нажмите «А+» в правом верхнем углу, чтобы увеличить шрифт на всех страницах.',
+          'Почта 346490: (86360) 2-38-44. ФАП: (86360) 3-75-24. ЦРБ Каменоломни: (86360) 2-29-39.',
+          'Загляните в главу «с 1947 по 1986» в летописи и посмотрите архивные фото школы № 33.',
+          'Запишите семейную историю в «Тетрадь памяти 2026» ниже: её можно сохранить файлом.'
+        ]
+      },
+      'guest': {
+        title: 'Гостю посёлка: маршрут первой прогулки',
+        points: [
+          '1. О.п. «Совхоз-10» (бывший «1148 км»): отсюда исторически начиналось имя посёлка.',
+          '2. Улица Школьная: школа № 33 им. Н. П. Ксагорариса, почта 346490, детсад № 22 и сельский клуб.',
+          '3. Сквер «Семейный» (ул. Школьная, 20) и улица Железнодорожная, 28 (памятник воинам ВОВ, рядом часовня новомучеников).',
+          '4. Берег реки Грушевки: давшей имя и посёлку, и соседним городам.'
+        ]
+      }
+    };
+
+    const agePanel = document.getElementById('age-panel');
+    const ageBtns = document.querySelectorAll('[data-age-btn]');
+    function setAge(key) {
+      const plan = AGE_PLANS[key] || AGE_PLANS['18-60'];
+      ageBtns.forEach((b) => b.setAttribute('aria-pressed', b.dataset.ageBtn === key ? 'true' : 'false'));
+      agePanel.innerHTML = '';
+      const h = document.createElement('h3');
+      h.textContent = plan.title;
+      const ul = document.createElement('ul');
+      ul.style.margin = 'var(--space-sm) 0 0';
+      ul.style.paddingLeft = 'var(--space-lg)';
+      plan.points.forEach((pt) => {
+        const li = document.createElement('li');
+        li.textContent = pt;
+        ul.appendChild(li);
+      });
+      agePanel.append(h, ul);
+    }
+    ageBtns.forEach((b) => b.addEventListener('click', () => setAge(b.dataset.ageBtn)));
+    const initAge = new URLSearchParams(location.search).get('age');
+    setAge(AGE_PLANS[initAge] ? initAge : '18-60');
+
+    VGMap.mount('guide-map', 'guide-map-list', 'guide-map-info');
+
+    // Quiz
+    const QUIZ = [
+      { q: 'В каком году основана усадьба совхоза № 10 (будущий Верхнегрушевский)?', opts: ['1920', '1936', '1949', '1963'], ans: 1, exp: 'Совхоз № 10 комбината «Ростовуголь» организован в 1936 году.' },
+      { q: 'Как изначально специализировался совхоз № 10 при директоре Г. В. Вергусте?', opts: ['Чаеводство', 'Коневодство', 'Рыболовство', 'Виноградарство'], ans: 1, exp: 'Совхоз был коневодческим: лошадей передавали в кавалерийскую часть.' },
+      { q: 'Когда был освобождён Октябрьский район от оккупации?', opts: ['13 февраля 1943 г.', '9 мая 1944 г.', '22 июля 1942 г.', '18 июня 1941 г.'], ans: 0, exp: 'Октябрьский район и ж/д узел Каменоломни освобождены 13 февраля 1943 года.' },
+      { q: 'Чьё имя официально носит школа № 33 с 15 ноября 2023 года?', opts: ['М. А. Поваляева', 'Н. П. Ксагорариса', 'П. П. Хохловского', 'Г. В. Вергуста'], ans: 1, exp: 'Ветеран ВОВ Николай Пантелеевич Ксагорарис возглавлял школу 26 лет (с 1955 по 1981).' },
+      { q: 'Как до октября 2017 года называлась платформа «Совхоз-10»?', opts: ['«Грушевская»', '«1148 км»', '«Каменоломни-2»', '«Разъезд № 10»'], ans: 1, exp: 'Остановочный пункт СКЖД прежде назывался «1148 км».' },
+      { q: 'Какая песня указана гимном школы № 33 на zwonok.ucoz.ru?', opts: ['«Дорогою добра»', '«Прекрасное далёко»', '«Учат в школе»', '«Крылатые качели»'], ans: 0, exp: 'Музыка М. Минкова, слова Ю. Энтина: «Дорогою добра».' },
+      { q: 'Какой почтовый индекс у посёлка Верхнегрушевский?', opts: ['346470', '346480', '346490', '346500'], ans: 2, exp: 'Почтовое отделение 346490 находится по адресу ул. Школьная, 13.' },
+      { q: 'Как называется новый сквер, открытый в апреле 2025 года?', opts: ['«Грушевский»', '«Семейный»', '«Южный»', '«Точка роста»'], ans: 1, exp: 'Сквер «Семейный» площадью до 1 га открыли в апреле 2025 года.' },
+    ];
+    let qIdx = 0, score = 0, answered = false;
+    function renderQuiz() {
+      const item = QUIZ[qIdx];
+      answered = false;
+      document.getElementById('quiz-progress').textContent = `Вопрос ${qIdx + 1} из ${QUIZ.length}`;
+      document.getElementById('quiz-q').textContent = item.q;
+      document.getElementById('quiz-explain').textContent = '';
+      document.getElementById('quiz-next').hidden = true;
+      document.getElementById('quiz-score').textContent = `${score} / ${QUIZ.length}`;
+      const box = document.getElementById('quiz-opts');
+      box.innerHTML = '';
+      item.opts.forEach((opt, i) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'quiz-option';
+        b.textContent = opt;
+        b.addEventListener('click', () => {
+          if (answered) return;
+          answered = true;
+          if (i === item.ans) {
+            score++;
+            b.classList.add('is-correct');
+          } else {
+            b.classList.add('is-wrong');
+            box.children[item.ans].classList.add('is-correct');
+          }
+          document.getElementById('quiz-score').textContent = `${score} / ${QUIZ.length}`;
+          document.getElementById('quiz-explain').textContent = item.exp;
+          const next = document.getElementById('quiz-next');
+          next.textContent = qIdx < QUIZ.length - 1 ? 'Следующий вопрос' : 'Завершить и начать заново';
+          next.hidden = false;
+        });
+        box.appendChild(b);
+      });
+    }
+    document.getElementById('quiz-next').addEventListener('click', () => {
+      if (qIdx < QUIZ.length - 1) qIdx++;
+      else { qIdx = 0; score = 0; }
+      renderQuiz();
+    });
+    document.getElementById('quiz-restart').addEventListener('click', () => { qIdx = 0; score = 0; renderQuiz(); });
+    renderQuiz();
+
+    // Local-only Memory Notebook (no fake server send)
+    const MEM_KEY = 'vg_memories_local';
+    const memForm = document.getElementById('memory-form');
+    const memList = document.getElementById('mem-list');
+    const memHelp = document.getElementById('mem-help');
+    function loadMemories() {
+      try { return JSON.parse(localStorage.getItem(MEM_KEY) || '[]'); } catch (_) { return []; }
+    }
+    function renderMemories() {
+      const items = loadMemories();
+      memList.innerHTML = '';
+      if (!items.length) {
+        const li = document.createElement('li');
+        li.style.gridTemplateColumns = 'minmax(0, 1fr)';
+        li.textContent = 'Локальных заметок пока нет.';
+        memList.appendChild(li);
+        return;
+      }
+      items.forEach((m) => {
+        const li = document.createElement('li');
+        li.style.gridTemplateColumns = 'minmax(0, 1fr)';
+        const strong = document.createElement('strong');
+        strong.textContent = `${m.author}${m.era ? ': ' + m.era : ''}`;
+        const p = document.createElement('p');
+        p.textContent = m.text;
+        li.append(strong, p);
+        memList.appendChild(li);
+      });
+    }
+    memForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const author = document.getElementById('mem-author').value.trim();
+      const era = document.getElementById('mem-era').value.trim();
+      const text = document.getElementById('mem-text').value.trim();
+      if (!author || !text) {
+        memHelp.textContent = 'Заполните имя и текст истории.';
+        return;
+      }
+      const items = loadMemories();
+      items.unshift({ author, era, text, saved_at: new Date().toISOString().slice(0, 10) });
+      try { localStorage.setItem(MEM_KEY, JSON.stringify(items)); } catch (_) {}
+      memForm.reset();
+      memHelp.textContent = 'Сохранено только в этом браузере. Никакие данные на сервер не отправлялись.';
+      renderMemories();
+    });
+    document.getElementById('export-memories').addEventListener('click', () => {
+      const blob = new Blob([JSON.stringify(loadMemories(), null, 2)], { type: 'application/json;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'verkhnegrushevsky-memories.json';
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+    renderMemories();
+  </script>
+</body>
+</html>

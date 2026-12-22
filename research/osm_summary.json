@@ -1,0 +1,452 @@
+[
+  {
+    "type": "node",
+    "id": 311311601,
+    "tags": {
+      "esr:user": "513128",
+      "name": "Совхоз-10",
+      "old_name": "1148 км",
+      "operator": "ОАО «РЖД»",
+      "operator:branch": "Северо-Кавказская железная дорога",
+      "railway": "halt",
+      "train": "yes",
+      "uic_ref": "2064914"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1052205483,
+    "tags": {
+      "addr:country": "RU",
+      "addr:district": "Октябрьский район",
+      "addr:region": "Ростовская область",
+      "name": "Верхнегрушевский",
+      "name:de": "Werchnegruschewski",
+      "name:en": "Verkhnegrushevskiy",
+      "name:ru": "Верхнегрушевский",
+      "official_status": "ru:посёлок",
+      "place": "village",
+      "population": "1319",
+      "wikidata": "Q4108340",
+      "wikipedia": "ru:Верхнегрушевский (Октябрьский район)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1469542081,
+    "tags": {
+      "addr:country": "RU",
+      "addr:district": "Октябрьский район",
+      "addr:region": "Ростовская область",
+      "name": "Привольный",
+      "name:de": "Priwolny",
+      "name:en": "Privolnyi",
+      "name:ru": "Привольный",
+      "official_status": "ru:хутор",
+      "place": "village",
+      "population": "415",
+      "wikidata": "Q4377993",
+      "wikipedia": "ru:Привольный (Октябрьский район)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2185734518,
+    "tags": {
+      "shop": "convenience"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2185734543,
+    "tags": {
+      "name": "Дима",
+      "shop": "convenience"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4310522638,
+    "tags": {
+      "name": "Совхоз-10",
+      "public_transport": "stop_position",
+      "railway": "stop",
+      "train": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4338221755,
+    "tags": {
+      "highway": "bus_stop"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4338221756,
+    "tags": {
+      "highway": "bus_stop"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7657146809,
+    "tags": {
+      "name": "Совхоз-10",
+      "public_transport": "stop_position",
+      "railway": "stop",
+      "train": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11368465118,
+    "tags": {
+      "contact:phone": "+7 495 2321000",
+      "contact:website": "https://www.ozon.ru",
+      "name": "Ozon",
+      "opening_hours": "Mo-Su 09:00-21:00",
+      "shop": "outpost"
+    }
+  },
+  {
+    "type": "way",
+    "id": 84673124,
+    "tags": {
+      "highway": "tertiary",
+      "name": "Октябрьский переулок",
+      "name:etymology:wikidata": "Q42976"
+    }
+  },
+  {
+    "type": "way",
+    "id": 84673126,
+    "tags": {
+      "highway": "residential",
+      "name": "Железнодорожная улица",
+      "name:de": "Schelesnodoroschnaja uliza",
+      "name:en": "Zheleznodorozhnaya Street",
+      "name:ru": "Железнодорожная улица"
+    }
+  },
+  {
+    "type": "way",
+    "id": 108073914,
+    "tags": {
+      "boat": "no",
+      "name": "Грушевка",
+      "name:de": "Gruschewka",
+      "name:en": "Grushevka",
+      "name:ru": "Грушевка",
+      "waterway": "river"
+    }
+  },
+  {
+    "type": "way",
+    "id": 124322955,
+    "tags": {
+      "highway": "tertiary",
+      "name": "Набережная улица"
+    }
+  },
+  {
+    "type": "way",
+    "id": 124323272,
+    "tags": {
+      "highway": "residential",
+      "name": "Тепличная улица"
+    }
+  },
+  {
+    "type": "way",
+    "id": 133488011,
+    "tags": {
+      "admin_level": "8",
+      "boat": "no",
+      "boundary": "administrative",
+      "name": "Грушевка",
+      "name:de": "Gruschewka",
+      "name:en": "Grushevka",
+      "name:ru": "Грушевка",
+      "name:uk": "Грушівка",
+      "waterway": "river",
+      "wikidata": "Q4150888",
+      "wikipedia": "ru:Грушевка (приток Тузлова)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 208260106,
+    "tags": {
+      "highway": "residential",
+      "name": "улица Ленина",
+      "name:de": "uliza Lenina",
+      "name:en": "Lenina Street",
+      "name:etymology:wikidata": "Q1394",
+      "name:ru": "улица Ленина"
+    }
+  },
+  {
+    "type": "way",
+    "id": 208260107,
+    "tags": {
+      "highway": "residential",
+      "name": "улица Ленина",
+      "name:de": "uliza Lenina",
+      "name:en": "Lenina Street",
+      "name:etymology:wikidata": "Q1394",
+      "name:ru": "улица Ленина"
+    }
+  },
+  {
+    "type": "way",
+    "id": 208260108,
+    "tags": {
+      "highway": "residential",
+      "name": "Школьная улица"
+    }
+  },
+  {
+    "type": "way",
+    "id": 208260109,
+    "tags": {
+      "highway": "residential",
+      "name": "улица Ленина",
+      "name:de": "uliza Lenina",
+      "name:en": "Lenina Street",
+      "name:etymology:wikidata": "Q1394",
+      "name:ru": "улица Ленина"
+    }
+  },
+  {
+    "type": "way",
+    "id": 208260110,
+    "tags": {
+      "highway": "residential",
+      "name": "Полевая улица"
+    }
+  },
+  {
+    "type": "way",
+    "id": 208260111,
+    "tags": {
+      "highway": "residential",
+      "name": "Московская улица",
+      "name:etymology:wikidata": "Q649"
+    }
+  },
+  {
+    "type": "way",
+    "id": 208260113,
+    "tags": {
+      "highway": "residential",
+      "name": "улица Кирова",
+      "name:etymology:wikidata": "Q207682"
+    }
+  },
+  {
+    "type": "way",
+    "id": 208260115,
+    "tags": {
+      "highway": "residential",
+      "name": "Октябрьский переулок",
+      "name:etymology:wikidata": "Q42976"
+    }
+  },
+  {
+    "type": "way",
+    "id": 208260118,
+    "tags": {
+      "highway": "residential",
+      "name": "Южная улица"
+    }
+  },
+  {
+    "type": "way",
+    "id": 208260119,
+    "tags": {
+      "highway": "residential",
+      "name": "Новая улица"
+    }
+  },
+  {
+    "type": "way",
+    "id": 208260122,
+    "tags": {
+      "highway": "residential",
+      "name": "улица Мичурина",
+      "name:de": "uliza Mitschurina",
+      "name:en": "Michurina Street",
+      "name:ru": "улица Мичурина"
+    }
+  },
+  {
+    "type": "way",
+    "id": 273588673,
+    "tags": {
+      "highway": "residential",
+      "name": "Дачная улица"
+    }
+  },
+  {
+    "type": "way",
+    "id": 273588679,
+    "tags": {
+      "highway": "residential",
+      "name": "Северная улица"
+    }
+  },
+  {
+    "type": "way",
+    "id": 378665474,
+    "tags": {
+      "highway": "tertiary",
+      "name": "улица Гагарина",
+      "name:de": "uliza Gagarina",
+      "name:en": "Gagarina Street",
+      "name:etymology:wikidata": "Q7327",
+      "name:ru": "улица Гагарина"
+    }
+  },
+  {
+    "type": "way",
+    "id": 525108248,
+    "tags": {
+      "highway": "residential",
+      "name": "Московская улица",
+      "name:etymology:wikidata": "Q649"
+    }
+  },
+  {
+    "type": "way",
+    "id": 525108250,
+    "tags": {
+      "highway": "residential",
+      "name": "переулок 1 Мая",
+      "name:etymology:wikidata": "Q47499"
+    }
+  },
+  {
+    "type": "way",
+    "id": 525108251,
+    "tags": {
+      "highway": "tertiary",
+      "name": "Молодёжная улица"
+    }
+  },
+  {
+    "type": "way",
+    "id": 557230392,
+    "tags": {
+      "highway": "primary",
+      "lanes": "2",
+      "lanes:backward": "1",
+      "lanes:forward": "1",
+      "maxspeed": "90",
+      "name": "Новочеркасск — Каменоломни",
+      "ref": "60Н-254",
+      "smoothness": "good",
+      "surface": "asphalt"
+    }
+  },
+  {
+    "type": "way",
+    "id": 612512700,
+    "tags": {
+      "addr:housenumber": "1",
+      "addr:street": "Школьная улица",
+      "amenity": "school",
+      "name": "Школа №33"
+    }
+  },
+  {
+    "type": "way",
+    "id": 903148223,
+    "tags": {
+      "boat": "no",
+      "name": "Грушевка",
+      "name:de": "Gruschewka",
+      "name:en": "Grushevka",
+      "name:ru": "Грушевка",
+      "waterway": "river"
+    }
+  },
+  {
+    "type": "way",
+    "id": 903148224,
+    "tags": {
+      "boat": "no",
+      "layer": "-1",
+      "name": "Грушевка",
+      "name:de": "Gruschewka",
+      "name:en": "Grushevka",
+      "name:ru": "Грушевка",
+      "tunnel": "culvert",
+      "waterway": "river"
+    }
+  },
+  {
+    "type": "way",
+    "id": 903167853,
+    "tags": {
+      "boat": "no",
+      "name": "Грушевка",
+      "name:de": "Gruschewka",
+      "name:en": "Grushevka",
+      "name:ru": "Грушевка",
+      "waterway": "river"
+    }
+  },
+  {
+    "type": "way",
+    "id": 903167854,
+    "tags": {
+      "boat": "no",
+      "layer": "-1",
+      "name": "Грушевка",
+      "name:de": "Gruschewka",
+      "name:en": "Grushevka",
+      "name:ru": "Грушевка",
+      "tunnel": "culvert",
+      "waterway": "river"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 5931499,
+    "tags": {
+      "addr:country": "RU",
+      "addr:district": "Октябрьский район",
+      "addr:region": "Ростовская область",
+      "name": "Верхнегрушевский",
+      "name:de": "Werchnegruschewski",
+      "name:en": "Verkhnegrushevskiy",
+      "name:ru": "Верхнегрушевский",
+      "official_status": "ru:посёлок",
+      "place": "village",
+      "population": "1319",
+      "type": "multipolygon",
+      "wikidata": "Q4108340",
+      "wikipedia": "ru:Верхнегрушевский (Октябрьский район)"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 5931503,
+    "tags": {
+      "addr:country": "RU",
+      "addr:district": "Октябрьский район",
+      "addr:region": "Ростовская область",
+      "name": "Привольный",
+      "name:de": "Priwolny",
+      "name:en": "Privolnyi",
+      "name:ru": "Привольный",
+      "official_status": "ru:хутор",
+      "place": "village",
+      "population": "415",
+      "type": "multipolygon",
+      "wikidata": "Q4377993",
+      "wikipedia": "ru:Привольный (Октябрьский район)"
+    }
+  }
+]

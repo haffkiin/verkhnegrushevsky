@@ -1,0 +1,768 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Летопись посёлка Верхнегрушевский: от степей Дона до 2026 года</title>
+  <meta name="description" content="Полная проверяемая история посёлка Верхнегрушевский (Октябрьский район, Ростовская область): археологический контекст, совхоз № 10, война, школа № 33, улицы, здания и известные земляки.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Golos+Text:wght@400;500&family=PT+Sans+Narrow:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%233d2817'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' fill='%23e8c477'%3E%D0%92%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+
+  <header class="site-nav-wrap site-nav-wrap--solid">
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a class="brand" href="./index.html" aria-label="На главную, Верхнегрушевский">Верхнегрушевский</a>
+      <ul class="nav-links" id="nav-links" data-nav-links>
+        <li><a href="./index.html">Главная</a></li>
+        <li><a href="./history.html" aria-current="page">Летопись</a></li>
+        <li><a href="./archive.html">Фотоархив</a></li>
+        <li><a href="./videos.html">Видео</a></li>
+        <li><a href="./school.html">Школа № 33</a></li>
+        <li><a href="./guide.html">Путеводитель</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="a11y-btn" type="button" data-toggle-large aria-pressed="false" aria-label="Переключить крупный шрифт">А+</button>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-links">Меню</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Летопись Верхнегрушевского</h1>
+        <p class="lead">От древних степей Нижнего Дона и угольных пластов Грушевки до 90-летия посёлка и 39-й годовщины присвоения имени 22 декабря 2026 года.</p>
+        <div class="hero-actions no-print" style="margin-top: var(--space-lg);">
+          <button class="btn btn--outline btn--sm" type="button" id="tts-btn" aria-pressed="false">Слушать летопись</button>
+          <button class="btn btn--outline btn--sm" type="button" id="print-btn">Печать и PDF</button>
+          <a class="btn btn--outline btn--sm" href="#people">Люди и герои</a>
+          <a class="btn btn--outline btn--sm" href="#calendar">Памятные даты</a>
+        </div>
+        <p class="small no-print" id="tts-status" aria-live="polite" style="margin-top: var(--space-xs);"></p>
+        <div class="stats" style="margin-top: var(--space-xl);">
+          <div class="stats__cell">
+            <span class="stats__num">1936</span>
+            <span class="small">основание совхоза № 10</span>
+          </div>
+          <div class="stats__cell">
+            <span class="stats__num">1949</span>
+            <span class="small">открытие школы № 33</span>
+          </div>
+          <div class="stats__cell">
+            <span class="stats__num">1987</span>
+            <span class="small">указ о переименовании</span>
+          </div>
+          <div class="stats__cell">
+            <span class="stats__num">1 389</span>
+            <span class="small">жителей (паспорт 2025 г.)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="chapters-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="chapters-title">Главы истории</h2>
+          <p>Каждый факт опирается на открытый источник. Белые пятна и расхождения дат отмечены прямо в тексте.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Фильтр эпох">
+          <button class="chip" type="button" data-era-filter="all" aria-pressed="true">Все эпохи</button>
+          <button class="chip" type="button" data-era-filter="ancient" aria-pressed="false">До 1936 года</button>
+          <button class="chip" type="button" data-era-filter="sovkhoz" aria-pressed="false">с 1936 по 1945</button>
+          <button class="chip" type="button" data-era-filter="postwar" aria-pressed="false">с 1947 по 1986</button>
+          <button class="chip" type="button" data-era-filter="renaming" aria-pressed="false">с 1987 по 1999</button>
+          <button class="chip" type="button" data-era-filter="modern" aria-pressed="false">с 2001 по 2026</button>
+        </div>
+
+        <div id="chapters-list">
+          <article class="chapter" data-era-cat="ancient">
+            <div>
+              <div class="chapter__year">Древность</div>
+              <p class="small">Палеолит, бронза, раннее железо</p>
+            </div>
+            <div class="chapter__body">
+              <h3>Древние степи Нижнего Дона и бассейн Грушевки</h3>
+              <p>Территория современного Октябрьского района заселялась с глубокой древности вдоль степных рек и балок, впадающих в Тузлов и Дон. На государственном учёте в Октябрьском районе состоит 369 памятников археологии: курганы и курганные группы эпох энеолита, бронзового века, раннего железа (скифо-сарматский круг) и средневековья.</p>
+              <ul class="chapter__facts">
+                <li>В районе зафиксированы курганные группы «Тиуса II» (14 курганов), «Скирдовой II» (4), «Молчанов II» (2), «Туруза III» (6) и древнее поселение Ягодинка II.</li>
+                <li>Насыпи в нижнем течении Грушевки (у ст. Грушевской) изучались археологами и дали многослойные погребения ямной, катакомбной культур и раннескифского времени.</li>
+                <li>Внимание к точности: отдельных паспортов раскопок внутри самой черты п. Верхнегрушевский в открытых сводах мы пока не нашли.</li>
+              </ul>
+              <p class="chapter__source">Источники: Википедия (Октябрьский район Ростовской области), КиберЛенинка (курганы бассейна Грушевки).</p>
+            </div>
+          </article>
+
+          <article class="chapter" data-era-cat="ancient">
+            <div>
+              <div class="chapter__year">1822 по 1920</div>
+              <p class="small">Область Войска Донского и угли</p>
+            </div>
+            <div class="chapter__body">
+              <h3>Река Грушевка, казачьи земли и донецкий антрацит</h3>
+              <p>Река Грушевка (в верховьях балка Грушевая) протяжённостью 82 км берёт начало на южных склонах Донецкого кряжа и впадает в Тузлов. С её названием связаны город Шахты (прежде Горное Грушевское и Александровск-Грушевский), угольный пласт Верхне-Грушевский, станица Грушевская и наш посёлок Верхнегрушевский.</p>
+              <ul class="chapter__facts">
+                <li>1822 по 1832 гг.: река Грушевка описана в «Статистическом описании земли Донских Казаков», позже вошла в словарь Брокгауза и Ефрона (ЭСБЕ) благодаря богатым грушевским антрацитным копям.</li>
+                <li>Весной 1920 года по соседству (на территории нынешнего х. Коммуна) возникла трудовая коммуна «Пролетарский Светоч», давшая имя будущему Коммунарскому сельскому поселению.</li>
+              </ul>
+              <figure style="margin: var(--space-md) 0 0; max-width: 680px;">
+                <img class="history-zoom-img" src="./assets/photos/vg-river-grushevka.jpg" width="1200" height="800" alt="Река Грушевка, давшая имя посёлку Верхнегрушевский" style="border: 1px solid var(--color-rule);">
+                <figcaption style="margin-top: var(--space-xs);">Река Грушевка (Wikimedia Commons), вдоль бассейна которой исторически сложились поселения и угольные копи края. Нажмите на любой снимок в летописи, чтобы открыть его на весь экран.</figcaption>
+              </figure>
+              <p class="chapter__source">Источники: Википедия (Грушевка), kommunarskoe.ru/settlement/history/, ЭСБЕ.</p>
+            </div>
+          </article>
+
+          <article class="chapter" data-era-cat="sovkhoz">
+            <div>
+              <div class="chapter__year">с 1936 по 1941</div>
+              <p class="small">Рождение усадьбы</p>
+            </div>
+            <div class="chapter__body">
+              <h3>Коневодческий совхоз № 10 комбината «Ростовуголь»</h3>
+              <p>В 1936 году на месте будущего посёлка возникла центральная усадьба совхоза № 10. Долгое время и посёлок, и близлежащий остановочный пункт железной дороги звали просто «Совхоз № 10».</p>
+              <ul class="chapter__facts">
+                <li>Первым директором совхоза стал Г. В. Вергуст.</li>
+                <li>Изначально хозяйство было коневодческим: выращенных лошадей передавали в кавалерийскую воинскую часть. По данным сайта администрации поселения, сюда неоднократно приезжали К. Е. Ворошилов и С. М. Будённый.</li>
+                <li>До февраля 1938 года территория входила в Октябрьский район г. Шахты. 7 февраля 1938 года указом Президиума ВЦИК образован Октябрьский район; совхоз № 10 вошёл в Каменоломенский поселковый совет.</li>
+                <li>18 июня 1941 года административный центр Октябрьского района перенесли в посёлок Каменоломни.</li>
+              </ul>
+              <p class="chapter__source">Источники: kommunarskoe.ru/settlement/history/, Википедия, selvest.ru.</p>
+            </div>
+          </article>
+
+          <article class="chapter" data-era-cat="sovkhoz">
+            <div>
+              <div class="chapter__year">с 1941 по 1945</div>
+              <p class="small">Великая Отечественная война</p>
+            </div>
+            <div class="chapter__body">
+              <h3>Оккупация, освобождение 13 февраля 1943 года и память</h3>
+              <p>22 июля 1942 года Октябрьский район был оккупирован немецко-фашистскими войсками. Оккупация длилась почти семь месяцев (около 207 дней). Наступление Красной Армии в этих краях началось 13 января 1943 года в ходе Ростовской наступательной операции.</p>
+              <ul class="chapter__facts">
+                <li>11 до 13 февраля 1943 года: в ходе Ростовской наступательной операции на шахтинско-каменоломенском направлении наступали соединения 5-й ударной армии (40-я гвардейская стрелковая дивизия генерал-майора А. И. Пастревича, 119-й гвардейский стрелковый полк И. И. Блажевича, 258-я и 315-я стрелковые дивизии) при взаимодействии со 2-й гвардейской армией Южного фронта.</li>
+                <li>Оборонительный рубеж противника проходил по западному (правому) берегу реки Грушевка: части 40-й гв. сд преодолевали минные поля, заграждения и арьергарды. При отступлении из Каменоломен немецкая спецкоманда взорвала ДК железнодорожников и локомотивное депо.</li>
+                <li>12 до 13 февраля 1943 года: освобождены соседний совхоз «Горняк» (12 февраля), совхоз № 10 (п. Верхнегрушевский) и железнодорожный узел Каменоломни (официальная дата освобождения района: 13 февраля 1943 года). Уже 18 февраля началось восстановление хозяйств.</li>
+                <li>В посёлке Верхнегрушевский по адресу ул. Железнодорожная, 28 находится памятник «Советским воинам, погибшим в годы Великой Отечественной войны».</li>
+                <li>С войной тесно связана судьба Николая Пантелеевича Ксагорариса (р. 2 декабря 1925 года): в 1943 году он добровольцем ушёл на фронт, был награждён орденами Отечественной войны I и II степеней и медалью «За боевые заслуги».</li>
+              </ul>
+              <div class="grid-2" style="margin-top: var(--space-md);">
+                <figure style="margin: 0;">
+                  <img class="history-zoom-img" src="./assets/photos/vk-obelisk-2026-27b5ec43.jpg" width="1000" height="564" alt="Обелиск воинам Великой Отечественной войны в п. Верхнегрушевский и купол часовни справа" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">Май 2026 года (vk.ru/ssh33): ученики школы № 33 наводят порядок у обелиска. Справа видна железная дорога и золотой купол новой часовни.</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img class="history-zoom-img" src="./assets/photos/vk-s33-2120-1.jpg" width="1280" height="1009" alt="Митинг у обелиска п. Верхнегрушевский в День Неизвестного Солдата" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">2 декабря 2026 года (vk.ru/ssh33): День Неизвестного Солдата, митинг и возложение цветов у братской могилы.</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img class="history-zoom-img" src="./assets/photos/vk-s33-1865-1.jpg" width="1280" height="960" alt="Летнее возложение цветов у обелиска п. Верхнегрушевский" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">23 июня 2026 года (vk.ru/ssh33): воспитанники лагеря «Экоград» на памятной линейке у обелиска (ул. Железнодорожная, 28).</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img class="history-zoom-img" src="./assets/photos/tg-ksp-20260420-monument-4-b662c089.jpg" width="960" height="720" alt="Весенний субботник и благоустройство у обелиска и часовни в Верхнегрушевском" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">20 апреля 2026 года (t.me/kommunarskoe_sp): весенняя уборка территории мемориала перед Днём Победы.</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img class="history-zoom-img" src="./assets/photos/sw-tg-komm-9-1.jpg" width="800" height="600" alt="Волонтёры школы № 33 наводят порядок у обелиска воинам ВОВ в апреле 2022 года" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">11 апреля 2022 года (t.me/kommunarskoe_sp): волонтёры школы № 33 убирают территорию памятника воинам ВОВ.</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img class="history-zoom-img" src="./assets/photos/sw-shahteparh-3-4.jpg" width="1024" height="768" alt="Мемориальные доски погибшим выпускникам на фасаде школы № 33 и памятный митинг" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">Митинг памяти погибшим выпускникам у мемориальных досок на фасаде МБОУ СОШ № 33 (shahteparh.ru).</figcaption>
+                </figure>
+              </div>
+              <p class="chapter__source">Источники: pamyat-naroda.ru, lib-kamenolomni.ru, octobdonland.ru, mfc61.ru, kamenolomninskoe.ru, selvest.ru, shakhty-media.ru, shahteparh.ru, vk.ru/ssh33, t.me/kommunarskoe_sp.</p>
+            </div>
+          </article>
+
+          <article class="chapter" data-era-cat="postwar">
+            <div>
+              <div class="chapter__year">с 1947 по 1986</div>
+              <p class="small">Школа, труд и расцвет совхоза</p>
+            </div>
+            <div class="chapter__body">
+              <h3>Школа № 33, овощеводство и Герой Социалистического Труда</h3>
+              <p>После ухода кавалерийской части в Казачьи Лагери совхоз № 10 перешёл на выращивание зерновых, овощей (капуста, картофель, лук, огурцы, томаты) и животноводство, снабжая город Шахты и шахтёрские посёлки АО «Ростовуголь». Руководителем был П. П. Хохловский.</p>
+              <ul class="chapter__facts">
+                <li>1947 год: до открытия семилетки дети учились сначала в хуторе Привольный, затем в маленькой начальной школе совхоза № 10 (заведующая Ефросинья Степановна Прокопенко).</li>
+                <li>1 сентября 1949 года: открыта 7-летняя школа № 33. Первый директор: Михаил Антонович Поваляев.</li>
+                <li>1954 год: после замужества в г. Шахты переехала и трудилась в совхозе № 10 Александра Ивановна Чернышова (в девичестве Матовникова, 1927, ум. 1997): Герой Социалистического Труда (1950, за рекордный урожай чайного листа в Грузинской ССР).</li>
+                <li>с 1955 по 1981 гг.: 26 лет школой № 33 руководил Н. П. Ксагорарис. При нём школа выросла из семилетней в восьмилетнюю и среднюю, было построено новое типовое здание на ул. Школьной, 1 (по аналогу школы № 1 в х. Керчик-Савров).</li>
+                <li>с 1962 по 1968 гг.: совхоз окреп; в 1963 году вошёл в состав Коммунарского сельсовета; в 1964 году коллективу животноводов оставлено переходящее Красное Знамя райкома партии и райисполкома; к концу 1968 года полностью укомплектован машинно-тракторный парк (МТП). Хозяйственную инфраструктуру совхоза № 10 дополняли конюшни (с 1936 г.), зерноток за школьным двором (подтверждён школьным отчётом от 04.04.2014), весовая (сохранилась в названии ул. Весовой) и тепличное хозяйство (ул. Тепличная).</li>
+                <li>10 декабря 1981 года: основан детский сад № 22 «Солнышко» (ул. Школьная, 16).</li>
+                <li>1967 год и 9 мая 1977 года (по данным юнармейцев школы № 33): к 50-летию Октябрьской революции у въезда в совхоз № 10 воздвигнут обелиск воинам ВОВ (ул. Железнодорожная, 28); в 1977 году близ железной дороги вскрыта могила неизвестного воина, и 9 мая его останки торжественно перезахоронили у обелиска.</li>
+                <li>1985 год: директором школы № 33 стала Татьяна Витальевна Долматова (Отличник народного просвещения).</li>
+              </ul>
+              <div class="grid-2" style="margin-top: var(--space-md);">
+                <figure style="margin: 0;">
+                  <img class="history-zoom-img" src="./assets/photos/vg-002-a06c9a22.jpg" width="1600" height="1216" alt="Архивный стенд Наши учителя школы № 33 с портретом Н. П. Ксагорариса" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">Подлинный архивный стенд «Наши учителя» (zwonok.ucoz.ru): Н. П. Ксагорарис, Е. Е. Склярова, М. И. Старцева, А. И. Козьменко, В. И. Авилов и коллеги.</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img class="history-zoom-img" src="./assets/photos/vg-001-5faca5fd.jpg" width="1600" height="1122" alt="Архивное фото педагогов школы № 33 с цветами (XX век)" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">XX век (zwonok.ucoz.ru): педагогический коллектив школы № 33 совхоза № 10.</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img class="history-zoom-img" src="./assets/photos/vg-003-4123055f.jpg" width="1600" height="1062" alt="Архивное фото учителей совхоза № 10 ранние годы" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">XX век (zwonok.ucoz.ru): ранний архивный снимок учителей совхоза № 10.</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img class="history-zoom-img" src="./assets/photos/vg-006-ef329658.jpg" width="800" height="600" alt="Фасад МБОУ СОШ № 33 в 2012 году" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">2012 год (zwonok.ucoz.ru): фасад МБОУ СОШ № 33 к 75-летию Ростовской области.</figcaption>
+                </figure>
+              </div>
+              <p class="chapter__source">Источники: zwonok.ucoz.ru/index/istorija_shkoly/0-8, kommunarskoe.ru/settlement/history/, Википедия (Чернышова А. И.), octobdonland.ru.</p>
+            </div>
+          </article>
+
+          <article class="chapter" data-era-cat="renaming">
+            <div>
+              <div class="chapter__year">с 1987 по 1999</div>
+              <p class="small">Новое имя и перемены</p>
+            </div>
+            <div class="chapter__body">
+              <h3>Рождение имени Верхнегрушевский и «Донская Нива»</h3>
+              <p>В конце 1980-х годов безымянные номерные усадьбы и отделения совхоза № 10 получили собственные имена. Центральной усадьбе было присвоено название посёлок Верхнегрушевский.</p>
+              <ul class="chapter__facts">
+                <li>22 декабря 1987 года: Указ Президиума Верховного Совета РСФСР о переименовании посёлка подсобного хозяйства № 10 в Верхнегрушевский. Одновременно 3-й и 4-й участки совхоза стали посёлками Малая Сопка и Староковыльный.</li>
+                <li>1990 год: зарегистрирована первая в Октябрьском районе ассоциация крестьянских хозяйств АКХ «Донская Нива» (позже ООО «Донская Нива», директор на протяжении 20 лет: Василий Иванович Мокриков).</li>
+                <li>1 февраля 1994 года: в школе № 33 создано детское общественное объединение «Галактика Стремительных» (9 отрядов, 137 ребят на момент паспорта).</li>
+              </ul>
+              <p class="chapter__source">Источники: Википедия, kommunarskoe.ru/settlement/history/, zwonok.ucoz.ru/index/detskoe_obshhestvennoe_obedinenie_quot_galaktika_stremitelnykh_quot/0-90.</p>
+            </div>
+          </article>
+
+          <article class="chapter" data-era-cat="modern">
+            <div>
+              <div class="chapter__year">с 2001 по 2026</div>
+              <p class="small">Новейшее время и 90-летие</p>
+            </div>
+            <div class="chapter__body">
+              <h3>От платформы «Совхоз-10» до сквера «Семейный»</h3>
+              <p>Современный Верхнегрушевский сохраняет школьные традиции, обновляет дороги, общественные пространства и память о земляках разных поколений.</p>
+              <ul class="chapter__facts">
+                <li>2001 и 2011 годы: школа № 33 преобразована сначала в МОУ СОШ № 33, затем в МБОУ СОШ № 33.</li>
+                <li>Октябрь 2017 года: остановочный пункт СКЖД «1148 км» переименован в «Совхоз-10» (код ЕСР 513128).</li>
+                <li>Сентябрь 2022 года: освящение купола и креста строящейся часовни святых новомучеников и исповедников Церкви Русской (участие Шахтинской епархии и местных фермеров).</li>
+                <li>Сентябрь 2023 года: открыт Центр образования «Точка роста» в школе № 33 (кабинет № 12 химии и биологии, кружки LEGO и робототехники).</li>
+                <li>15 ноября 2023 года: школе № 33 официально присвоено имя Н. П. Ксагорариса и открыта мемориальная доска (участвовали дочь Н. П. Ксагорариса Татьяна Протасова с супругом Михаилом Протасовым). 14 октября 2024 года открыта мемориальная доска выпускнику Константину Бондарю (погиб 13.01.1995 в Чечне; доску открыла мать Екатерина Ивановна Бондарь). Также открывались мемориальные доски Артуру Гургеняну, Данилу Скрибцову и Денису Касьянову.</li>
+                <li>18 ноября 2024 года: статус «казачье» официально присвоен детскому саду № 22 «Солнышко» и школе № 33 им. Н. П. Ксагорариса.</li>
+                <li>2024 до апреля 2025 года: по нацпроекту «Жильё и городская среда» построен сквер «Семейный» (ул. Школьная, 20, рядом с СДК; бюджет 30,1 млн руб., проектировщик ООО «Парадигма», генподрядчик ООО «РостАрт Медиа», открыт 13 апреля 2025 г.). Выполнены капремонт д/с № 22 «Солнышко» (кровля, водостоки, отмостки, ограждение и канализация) и асфальтирование ул. Железнодорожной.</li>
+                <li>По паспорту Коммунарского сельского поселения 2025 года: на 01.01.2025 в п. Верхнегрушевский числятся 1 389 жителей (в том числе 717 работающих, 318 пенсионеров, 173 учащихся, 114 дошкольников, 1 035 избирателей), 410 домовладений, 6,86 км уличных дорог с твёрдым покрытием, газификация 81 %, 304 ЛПХ и 6 КФХ, 1 ФАП, 1 клуб, 7 спортивных объектов (стадион, 2 спортзала, 4 площадки).</li>
+                <li>2026 год: 90 лет со дня основания посёлка (с 1936 по 2026) и 39 лет имени Верхнегрушевский (от 22.12.1987 до 22.12.2026). Выполнены замена 90 м водовода на ул. Короткой (июль), ремонт отопления в школе № 33 (август), ремонт 600 м дороги по ул. Весовой (октябрь, 10,5 млн руб.); 2 июня команда «Монолит 161» школы № 33 заняла 3-е место в районной «Семейной зарнице»; 13 ноября главой Коммунарского поселения назначен Алексей Точеный (сменил Ольгу Безрукавую); 18 ноября прошёл выездной семинар руководителей культуры района, 26 ноября: День здоровья с маммографом.</li>
+              </ul>
+              <div class="grid-2" style="margin-top: var(--space-md);">
+                <figure style="margin: 0;">
+                  <img class="history-zoom-img" src="./assets/photos/sw-shahteparh-2-4.jpg" width="1024" height="768" alt="Освящение золотого купола и креста перед установкой на часовню новомучеников в Верхнегрушевском" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">Сентябрь 2022 года (shahteparh.ru): освящение купола и креста для часовни святых новомучеников и исповедников Церкви Русской.</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img class="history-zoom-img" src="./assets/photos/sw-shahteparh-1-2.jpg" width="1024" height="724" alt="Благоустройство территории у кирпичной часовни новомучеников вдоль железной дороги" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">Благоустройство территории у часовни святых новомучеников на фоне железнодорожной насыпи (shahteparh.ru).</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img class="history-zoom-img" src="./assets/photos/tg-ksp-20231021-trees-1-18b8f6b2.jpg" width="600" height="800" alt="Краснокирпичная часовня новомучеников с золотым куполом в п. Верхнегрушевский" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">21 октября 2023 года (t.me/kommunarskoe_sp): посадка деревьев у часовни новомучеников в п. Верхнегрушевский.</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img src="./assets/photos/tg-ksp-20240821-park-build-1-674d772d.jpg" width="800" height="600" alt="Стройплощадка сквера Семейный у здания сельского клуба в августе 2024 года" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">21 августа 2024 года (t.me/kommunarskoe_sp): строительство сквера «Семейный» у СДК (ул. Школьная, 20).</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img src="./assets/photos/tg-20260326-park-3-d0472d8b.jpg" width="800" height="800" alt="Благоустроенный парк посёлка Верхнегрушевский с детской горкой, дорожками и спортплощадкой" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">26 марта 2026 года (t.me/octobdonland): тот же участок у СДК после завершения работ.</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img src="./assets/photos/vk-ds22-renovation-1-24ff2349.jpg" width="540" height="405" alt="Центральный вход детского сада № 22 Солнышко после капитального ремонта" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">Сентябрь 2026 года (vk.ru/public217173712): д/с № 22 «Солнышко» после капитального ремонта.</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img src="./assets/photos/vk-semeyny-plan-2023-26563c73.jpg" width="749" height="987" alt="Проектный генплан сквера Семейный между улицами Школьной, Весовой и Гагарина" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">Июль 2023 года (vk.ru/public212596723): проектный генплан сквера «Семейный» у ДК (между ул. Школьной, Весовой и Гагарина).</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img src="./assets/photos/vk-ksagoraris-grave-1-d1755bdc.jpg" width="640" height="853" alt="Волонтёры и педагог школы № 33 у могилы Н. П. Ксагорариса" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover; object-position: center 22%;">
+                  <figcaption style="margin-top: var(--space-xs);">12 апреля 2024 года (vk.ru/ssh33): волонтёры школы № 33 ухаживают за могилой Н. П. Ксагорариса в Верхнегрушевском.</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img class="history-zoom-img" src="./assets/photos/vk-park-trees-2026-7f567d88.jpg" width="1280" height="960" alt="День древонасаждения старшеклассников школы № 33 в парке п. Верхнегрушевский" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">Осень 2026 года (vk.ru/ssh33): старшеклассники МБОУ СОШ № 33 высаживают деревья в парке.</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img class="history-zoom-img" src="./assets/photos/vk-s33-2148-2.jpg" width="1280" height="725" alt="Поздравление сотрудников ФАП п. Верхнегрушевский с Новым годом 22 декабря 2026" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">22 декабря 2026 года (vk.ru/ssh33): школьники поздравили медиков ФАП Верхнегрушевского в рамках акции «Российский детский Дед Мороз».</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img class="history-zoom-img" src="./assets/photos/vk-s33-2012-1.jpg" width="1280" height="720" alt="Школьники и воспитанники д/с № 22 Солнышко в п. Верхнегрушевский" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover;">
+                  <figcaption style="margin-top: var(--space-xs);">25 сентября 2026 года (vk.ru/ssh33): акция «Орлята дошколятам» в детском саду № 22 «Солнышко».</figcaption>
+                </figure>
+                <figure style="margin: 0;">
+                  <img class="history-zoom-img" src="./assets/photos/vk-s33-2027-1.jpg" width="1182" height="1774" alt="Военизированный поход отряда Юный патриот в окрестностях п. Верхнегрушевский" style="border: 1px solid var(--color-rule); aspect-ratio: 4 / 3; object-fit: cover; object-position: center 22%;">
+                  <figcaption style="margin-top: var(--space-xs);">2 октября 2026 года (vk.ru/ssh33): поход отряда «Юный патриот» в окрестностях Верхнегрушевского.</figcaption>
+                </figure>
+              </div>
+              <p class="chapter__source">Источники: паспорт МО 2025 (kommunarskoe.ru), t.me/kommunarskoe_sp, t.me/octobdonland, vk.ru/octobdonland, vk.ru/ssh33, nashtransport.ru, shahteparh.ru, octobdonland.ru, obr-octob.ru, don24.ru, zwonok.ucoz.ru.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--band-paper2" aria-labelledby="buildings-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="buildings-title">Значимые здания и объекты</h2>
+          <p>Адреса, проверенные по официальному каталогу администрации, школьному сайту и OpenStreetMap.</p>
+        </div>
+        <div style="overflow-x: auto;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Объект</th>
+                <th>Адрес / ориентир</th>
+                <th>История и сведения</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>МБОУ СОШ № 33 им. Н. П. Ксагорариса</strong></td>
+                <td>ул. Школьная, 1 (1а)</td>
+                <td>Создана 01.09.1949; новое здание возведено при Н. П. Ксагорарисе; с 2023 г. работает «Точка роста».</td>
+              </tr>
+              <tr>
+                <td><strong>МБДОУ д/с № 22 «Солнышко»</strong></td>
+                <td>ул. Школьная, 16 (в старой справке 14)</td>
+                <td>Основан 10 декабря 1981 года. Проведён капитальный ремонт кровли, ограждения и инженерных систем; зав. С. А. Еськова.</td>
+              </tr>
+              <tr>
+                <td><strong>Сельский клуб (СК)</strong></td>
+                <td>ул. Школьная, 20 (в старой справке 16)</td>
+                <td>Один из пяти домов культуры Коммунарского поселения; в 2025 г. обновлён по федеральной субсидии (3,065 млн руб.), работает кружок «Доброе слово».</td>
+              </tr>
+              <tr>
+                <td><strong>ФАП п. Верхнегрушевский</strong></td>
+                <td>ул. Гагарина, 19</td>
+                <td>Стационарное здание ФАП, тел. (86360) 3-75-24. Регулярные выездные приёмы ЦРБ и передвижной маммограф («День здоровья»).</td>
+              </tr>
+              <tr>
+                <td><strong>Отделение Почты России № 346490</strong></td>
+                <td>ул. Школьная, 13</td>
+                <td>В открытых реестрах числится действующим (Вт до Пт 09:00 до 17:00, Сб 09:00 до 16:00), тел. (86360) 2-38-44. Возможные перебои отмечены со слов жителей.</td>
+              </tr>
+              <tr>
+                <td><strong>Памятник воинам ВОВ</strong></td>
+                <td>ул. Железнодорожная, 28</td>
+                <td>Мемориал «Советским воинам, погибшим в годы Великой Отечественной войны».</td>
+              </tr>
+              <tr>
+                <td><strong>О.п. Совхоз-10</strong></td>
+                <td>СКЖД (бывш. «1148 км»)</td>
+                <td>Переименован в октябре 2017 г. Код ЕСР 513128. Линия Ростов: Каменоломни.</td>
+              </tr>
+              <tr>
+                <td><strong>Сквер «Семейный»</strong></td>
+                <td>ул. Школьная, 20 (у СДК)</td>
+                <td>Открыт 13 апреля 2025 г. Площадь до 1 га, бюджет 30,1 млн руб. (проект ООО «Парадигма», подрядчик ООО «РостАрт Медиа»).</td>
+              </tr>
+              <tr>
+                <td><strong>Часовня новомучеников</strong></td>
+                <td>п. Верхнегрушевский</td>
+                <td>Купол и крест освящены в сентябре 2022 г.; благоустройство с участием местных фермеров.</td>
+              </tr>
+              <tr>
+                <td><strong>ПВЗ Ozon, Wildberries и бывший магазин «Дима»</strong></td>
+                <td>пер. Октябрьский, 6А и 8; пер. Зелёный</td>
+                <td>Магазин «Дима» (пер. Октябрьский, 6А) закрыт по данным Яндекс Карт, на его месте работает ПВЗ Ozon (09:00 до 21:00). ПВЗ Wildberries действует в пер. Октябрьском, 8. Продуктовые магазины отмечены в пер. Зелёном и пер. Октябрьском, 9.</td>
+              </tr>
+              <tr>
+                <td><strong>Исторические постройки совхоза № 10 (с 1936 г.)</strong></td>
+                <td>центральная усадьба, ул. Весовая, ул. Тепличная</td>
+                <td>Подтверждены конюшни (1936), МТП (укомплектован к 1968 г.), зерноток за школой, весовая и теплицы. По бане, пекарне, столовой и магазинам ОРС именно в совхозе № 10 прямые архивные описи ещё не найдены (в справках подробно описаны аналогичные постройки соседнего совхоза «Горняк» 1938 до 1939 гг.).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="streets-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="streets-title">Улицы и переулки посёлка</h2>
+          <p>Свод из Википедии и базы OpenStreetMap. Названия вроде Дачной, Северной, Набережной и Тепличной добавлены из карты OSM.</p>
+        </div>
+        <ul class="street-grid">
+          <li>ул. Весовая</li>
+          <li>ул. Гагарина</li>
+          <li>ул. Дачная (OSM)</li>
+          <li>ул. Железнодорожная</li>
+          <li>ул. Кирова</li>
+          <li>ул. Короткая</li>
+          <li>ул. Ленина</li>
+          <li>ул. Луговая</li>
+          <li>ул. Мичурина</li>
+          <li>ул. Молодёжная</li>
+          <li>ул. Московская</li>
+          <li>ул. Набережная (OSM)</li>
+          <li>ул. Новая</li>
+          <li>ул. Полевая</li>
+          <li>ул. Северная (OSM)</li>
+          <li>ул. Тепличная (OSM)</li>
+          <li>ул. Чкалова</li>
+          <li>ул. Школьная</li>
+          <li>ул. Южная</li>
+          <li>пер. 1 Мая</li>
+          <li>пер. 8 Марта</li>
+          <li>пер. Дружбы</li>
+          <li>пер. Зелёный</li>
+          <li>пер. Октябрьский</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="people" aria-labelledby="people-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="people-title">Люди и герои посёлка</h2>
+          <p>Имена, подтверждённые школьным сайтом, паспортом поселения 2025 года, Википедией, газетами и архивным стендом «Наши учителя».</p>
+        </div>
+        <div class="grid-3">
+          <div class="ruled-item">
+            <h3>Г. В. Вергуст и П. П. Хохловский</h3>
+            <p>Первые руководители совхоза № 10: при Г. В. Вергусте (с 1936 г.) создавалось коневодческое хозяйство; при П. П. Хохловском совхоз перешёл на овощеводство, зерновые и животноводство.</p>
+            <span class="small">kommunarskoe.ru/settlement/history/</span>
+          </div>
+          <div class="ruled-item">
+            <h3>Александра Ивановна Чернышова</h3>
+            <p>В девичестве Матовникова (1927, ум. 1997). Герой Социалистического Труда (1950, чайный лист в Грузинской ССР). С 1954 года работала в совхозе № 10.</p>
+            <span class="small">Википедия, «Шахтинские известия»</span>
+          </div>
+          <div class="ruled-item">
+            <h3>Николай Пантелеевич Ксагорарис</h3>
+            <p>Род. 2 декабря 1925 г., участник ВОВ. Директор школы № 33 с 1955 по 1981 год. С 15 ноября 2023 года школа официально носит его имя.</p>
+            <span class="small">zwonok.ucoz.ru, octobdonland.ru</span>
+          </div>
+          <div class="ruled-item">
+            <h3>Выпускники с мемориальными досками</h3>
+            <p>Константин Бондарь (погиб 13.01.1995 в Чечне), Артур К. Гургенян, Данил Скрибцов и Денис Касьянов. В школе № 33 открыты мемориальные доски в их память.</p>
+            <span class="small">zwonok.ucoz.ru, vk.ru/ssh33</span>
+          </div>
+          <div class="ruled-item">
+            <h3>Директора и педагоги школы № 33</h3>
+            <p>Е. С. Прокопенко (нач. школа 1947 г.), М. А. Поваляев (1-й директор 1949 г.), Т. В. Долматова (с 1985 г.), Л. И. Правдивцева (замдиректора, зампред Собрания депутатов), С. В. Долматов.</p>
+            <span class="small">zwonok.ucoz.ru, паспорт МО 2025</span>
+          </div>
+          <div class="ruled-item">
+            <h3>АКХ «Донская Нива» и поселение</h3>
+            <p>В. И. Мокриков (директор «Донской Нивы» 20 лет). А. Ю. Точеный (ХКО «Староковыльное», с 13.11.2026 глава Коммунарского СП; сменил О. В. Безрукавую). Председатели ТОС посёлка: Н. И. Иващенко, А. А. Буцанов, С. В. Голоднов.</p>
+            <span class="small">kommunarskoe.ru, паспорт МО 2025, t.me/octobdonland</span>
+          </div>
+          <div class="ruled-item">
+            <h3>Детсад № 22 и ФАП</h3>
+            <p>Заведующая д/с № 22 «Солнышко» С. А. Еськова; воспитатели Анна Горбенко и Яна Абакумова; нянечка Евгения Никитина. Медсестра ФАПа К. И. Степаненко.</p>
+            <span class="small">t.me/octobdonland, vk.ru/ssh33, obr-octob.ru</span>
+          </div>
+          <div class="ruled-item">
+            <h3>Педагоги «Точки роста»</h3>
+            <p>Учителя и наставники школьного центра с 2023 г.: Ковригина, Крылова, Ламакина, Блажко, Долматов, Васянина.</p>
+            <span class="small">zwonok.ucoz.ru</span>
+          </div>
+          <div class="ruled-item">
+            <h3>Стенд «Наши учителя» (XX век)</h3>
+            <p>Е. Е. Склярова, Н. П. Ксагорарис, М. И. Старцева, А. И. Козьменко, В. И. Авилов, В. Г. Шерстнева, Т. И. Канищева, В. И. Мисиков, И. И. Назарова, Т. А. Калиниченко, Н. А. Трофименко.</p>
+            <span class="small">Фото vg-002-a06c9a22.jpg</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--band-paper2" id="calendar" aria-labelledby="calendar-title">
+      <div class="container split">
+        <div>
+          <h2 id="calendar-title">Памятные даты посёлка</h2>
+          <p style="margin-top: var(--space-sm);">Скачайте ежегодный календарь памятных дат Верхнегрушевского в формате `.ics` и добавьте в телефон или компьютер.</p>
+          <button class="btn no-print" type="button" id="ics-btn" style="margin-top: var(--space-lg);">Скачать календарь (.ics)</button>
+          <p class="small no-print" id="ics-status" aria-live="polite" style="margin-top: var(--space-xs);"></p>
+        </div>
+        <ul class="calendar-list">
+          <li><strong>13 января</strong><span>Память выпускника школы № 33 Константина Бондаря (погиб 13.01.1995)</span></li>
+          <li><strong>1 февраля</strong><span>День рождения школьной ДОО «Галактика Стремительных» (1994 г.)</span></li>
+          <li><strong>13 февраля</strong><span>День освобождения Октябрьского района от оккупации (1943 г.)</span></li>
+          <li><strong>13 апреля</strong><span>День открытия сквера «Семейный» в Верхнегрушевском (2025 г.)</span></li>
+          <li><strong>1 сентября</strong><span>День открытия семилетней школы № 33 (1949 г.)</span></li>
+          <li><strong>15 ноября</strong><span>Присвоение школе № 33 имени Н. П. Ксагорариса (2023 г.)</span></li>
+          <li><strong>18 ноября</strong><span>Присвоение статуса «казачье» школе № 33 и д/с № 22 (2024 г.)</span></li>
+          <li><strong>2 декабря</strong><span>День рождения Н. П. Ксагорариса (1925 г.)</span></li>
+          <li><strong>22 декабря</strong><span>Указ о переименовании в посёлок Верхнегрушевский (1987 г.)</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--band-paper2" id="oral-memory" aria-labelledby="oral-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="oral-title">Устная память и предания старожилов</h2>
+          <p>Семейные рассказы жителей посёлка, которые мы бережно фиксируем отдельно от архивных сводок. В каждой карточке честно отмечено, что уже подтверждено документами, а что записано со слов старожилов и ждёт уточнений в школьном музее.</p>
+        </div>
+        <div class="grid-3">
+          <div class="ruled-item">
+            <h3>Молочный комбинат или ферма совхоза № 10</h3>
+            <p><strong>Со слов старожилов:</strong> в семейной памяти сохранились рассказы о молочном комбинате (молокозаводе), действовавшем в совхозе № 10.</p>
+            <p class="small"><strong>Проверка по архивам:</strong> крупный промышленный молокозавод непосредственно в Верхнегрушевском в открытых реестрах не подтверждён. Подтверждены сильное животноводство в совхозе № 10 (переходящее Красное Знамя 1964 г.), соседний мясо-молочный госплемзавод «Горняк» в Красногорняцком и молочный завод ОАО «Молоко» в р.п. Каменоломни (ул. Дзержинского, 2Б, около 9 км). Был ли в посёлке свой молокоприёмный пункт или сепараторная, предстоит уточнить у старожилов.</p>
+          </div>
+          <div class="ruled-item">
+            <h3>«Пули на бугру» после боёв 1943 года</h3>
+            <p><strong>Со слов старожилов:</strong> на бугре рядом с посёлком после Великой Отечественной войны находили россыпи стреляных пуль и гильз.</p>
+            <p class="small"><strong>Проверка по архивам:</strong> рассказ географически и исторически согласуется с боями 11 до 13 февраля 1943 года на подступах к Каменоломням и по западному берегу р. Грушевка (наступление 40-й гв. сд и 119-го гв. сп 5-й ударной армии). Точная привязка конкретного бугра как огневой позиции или полевого склада боеприпасов в открытых сводках пока не зафиксирована и требует проверки по журналам боевых действий на pamyat-naroda.ru.</p>
+          </div>
+          <div class="ruled-item">
+            <h3>«Пули вместо денег» в послевоенном магазине</h3>
+            <p><strong>Со слов старожилов:</strong> найденные на бугре пули и гильзы дети и жители приносили в магазин, где их принимали в обмен на товары и мелочи.</p>
+            <p class="small"><strong>Проверка по архивам:</strong> прямой архивной записи именно по магазину совхоза № 10 пока не найдено. Однако сам сюжет подтверждается региональным историческим контекстом 1943 до 1946 годов в Ростовской области: по постановлениям обкомов ВКП(б) и ВЛКСМ школьники и жители массово собирали цветной металл (латунные гильзы, свинец) и сдавали его в заготконторы и сельпо за деньги, тетради и промтовары (фонды ЦДНИРО/ГАРО, КиберЛенинка).</p>
+          </div>
+        </div>
+        <p class="small" style="margin-top: var(--space-lg);">Если вы помните расположение старых построек совхоза № 10, ферм, молокоприёмного пункта или того самого бугра, запишите воспоминания в <a href="./guide.html#memory-title">Тетрадь памяти 2026</a> в путеводителе.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="notes-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="notes-title">Расхождения источников и проверка фактов</h2>
+          <p>Мы не приглаживаем противоречия: здесь честно собраны расхождения дат, адресов и частые путаницы в поиске.</p>
+        </div>
+        <div class="grid-2">
+          <div class="note-box">
+            <h3>Не путать со станицей Грушевской</h3>
+            <p>Соседняя станица Грушевская находится в Аксайском районе (ближе к устью р. Грушевки). Именно там стоят старинные церкви Святой Варвары (1884) и Иоанна Богослова (1901). Наш посёлок Верхнегрушевский: это Октябрьский район, бывший совхоз № 10.</p>
+          </div>
+          <div class="note-box">
+            <h3>Что расходится в официальных текстах</h3>
+            <p>Дата переименования: Википедия указывает указ Президиума ВС РСФСР от 22 декабря 1987 года, сайт поселения пишет «с 1988 года решением Совета Министров СССР». Дата присвоения имени Н. П. Ксагорариса школе № 33: в посте ВК школы указано 1 сентября 2023 г., торжественная церемония в новостях администрации прошла 15 ноября 2023 г. Доска К. Бондарю: в ВК школы пост от 11 октября 2024 г., в Telegram поселения от 14 октября 2024 г. У детсада № 22 встречаются дома 14 и 16 по ул. Школьной, у СК: 16 и 20. В паспорте МО 2025 указано 1 389 жителей (сумма строк пола 788 + 534 = 1 322), а перепись 2010 г. давала 1 319 чел.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-statement">Каждая дата здесь открыта для проверки и дополнения старожилами.</p>
+      <div class="footer-bottom">
+        <ul class="footer-links">
+          <li><a href="./index.html">Главная</a></li>
+          <li><a href="./history.html">Летопись</a></li>
+          <li><a href="./archive.html">Фотоархив</a></li>
+          <li><a href="./school.html">Школа № 33</a></li>
+          <li><a href="./guide.html">Путеводитель</a></li>
+        </ul>
+        <p>Если у вас есть старые фотографии совхоза № 10 или точные годы постройки зданий, их можно записать в «Тетрадь памяти» в путеводителе.</p>
+        <p class="footer-credit">Источники: kommunarskoe.ru, zwonok.ucoz.ru, octobdonland.ru, obr-octob.ru, shahteparh.ru, selvest.ru, don24.ru, Википедия.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="h-lightbox" role="dialog" aria-modal="true" aria-labelledby="h-lb-title" hidden>
+    <div class="lightbox__inner">
+      <div class="lightbox__media">
+        <img id="h-lb-img" src="./assets/photos/vg-river-grushevka.jpg" alt="Просмотр снимка летописи">
+      </div>
+      <div class="lightbox__meta">
+        <h2 id="h-lb-title" style="font-size: var(--text-lg);"></h2>
+        <div class="lightbox__quality" id="h-lb-quality" role="group" aria-label="Качество изображения" hidden>
+          <button class="chip" type="button" id="h-lb-q-orig" aria-pressed="false">Оригинал</button>
+          <button class="chip" type="button" id="h-lb-q-up" aria-pressed="true">Улучшенное (AI)</button>
+        </div>
+        <div class="lightbox__controls">
+          <button class="btn btn--outline btn--sm" type="button" id="h-lb-fs" aria-pressed="false">На весь экран</button>
+          <button class="btn btn--sm" type="button" id="h-lb-close">Закрыть</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/shared.js"></script>
+  <script>
+    const chips = document.querySelectorAll('[data-era-filter]');
+    const chapters = document.querySelectorAll('#chapters-list .chapter');
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const filter = chip.dataset.eraFilter;
+        chips.forEach((c) => c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'));
+        chapters.forEach((ch) => {
+          ch.hidden = filter !== 'all' && ch.dataset.eraCat !== filter;
+        });
+      });
+    });
+
+    // Print button
+    const printBtn = document.getElementById('print-btn');
+    if (printBtn) printBtn.addEventListener('click', () => window.print());
+
+    // Web Speech API (ru-RU) read-aloud toggle
+    const ttsBtn = document.getElementById('tts-btn');
+    const ttsStatus = document.getElementById('tts-status');
+    let speaking = false;
+    function stopSpeech() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      speaking = false;
+      if (ttsBtn) {
+        ttsBtn.setAttribute('aria-pressed', 'false');
+        ttsBtn.textContent = 'Слушать летопись';
+      }
+    }
+    if (ttsBtn) {
+      ttsBtn.addEventListener('click', () => {
+        if (!('speechSynthesis' in window)) {
+          ttsStatus.textContent = 'Этот браузер не поддерживает озвучивание текста (Web Speech API).';
+          return;
+        }
+        if (speaking) {
+          stopSpeech();
+          ttsStatus.textContent = 'Чтение остановлено.';
+          return;
+        }
+        const visibleText = [...document.querySelectorAll('#chapters-list .chapter')]
+          .filter((c) => !c.hidden)
+          .map((c) => c.innerText.replace(/\s+/g, ' ').trim())
+          .join('. ');
+        if (!visibleText) return;
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(visibleText.slice(0, 12000));
+        utter.lang = 'ru-RU';
+        utter.rate = 0.96;
+        utter.onend = () => {
+          stopSpeech();
+          ttsStatus.textContent = 'Чтение завершено.';
+        };
+        utter.onerror = () => {
+          stopSpeech();
+          ttsStatus.textContent = 'Не удалось запустить голос в системе.';
+        };
+        speaking = true;
+        ttsBtn.setAttribute('aria-pressed', 'true');
+        ttsBtn.textContent = 'Остановить чтение';
+        ttsStatus.textContent = 'Читаю видимые главы летописи (ru-RU)…';
+        window.speechSynthesis.speak(utter);
+      });
+      window.addEventListener('beforeunload', stopSpeech);
+    }
+
+    // Export memorable dates calendar (.ics)
+    const ICS_EVENTS = [
+      { m: '01', d: '13', uid: 'bondar-1995', sum: 'Память Константина Бондаря (погиб 13.01.1995)', desc: 'Выпускник школы № 33 п. Верхнегрушевский.' },
+      { m: '02', d: '01', uid: 'galaktika-1994', sum: 'День ДОО «Галактика Стремительных» (1994)', desc: 'Детское объединение МБОУ СОШ № 33.' },
+      { m: '02', d: '13', uid: 'liberation-1943', sum: 'День освобождения Октябрьского района (1943)', desc: '13 февраля 1943 года.' },
+      { m: '04', d: '13', uid: 'semeyny-2025', sum: 'Открытие сквера «Семейный» (2025)', desc: 'п. Верхнегрушевский, Октябрьский район.' },
+      { m: '09', d: '01', uid: 'school33-1949', sum: 'Открытие школы № 33 (1949)', desc: 'МБОУ СОШ № 33 им. Н. П. Ксагорариса.' },
+      { m: '11', d: '15', uid: 'ksagoraris-name-2023', sum: 'Школе № 33 присвоено имя Н. П. Ксагорариса (2023)', desc: 'Открытие мемориальной доски.' },
+      { m: '11', d: '18', uid: 'kazak-status-2024', sum: 'Статус «казачье» для школы № 33 и д/с № 22 (2024)', desc: 'Официальное присвоение статуса.' },
+      { m: '12', d: '02', uid: 'ksagoraris-birth-1925', sum: 'День рождения Н. П. Ксагорариса (1925)', desc: 'Директор школы № 33 в 1955-1981 гг.' },
+      { m: '12', d: '22', uid: 'rename-1987', sum: 'День имени посёлка Верхнегрушевский (1987)', desc: 'Указ Президиума ВС РСФСР от 22.12.1987.' },
+    ];
+    const icsBtn = document.getElementById('ics-btn');
+    const icsStatus = document.getElementById('ics-status');
+    if (icsBtn) {
+      icsBtn.addEventListener('click', () => {
+        const year = new Date().getFullYear();
+        const lines = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Verkhnegrushevsky Portal//RU',
+          'CALSCALE:GREGORIAN',
+        ];
+        ICS_EVENTS.forEach((ev) => {
+          lines.push(
+            'BEGIN:VEVENT',
+            `UID:${ev.uid}@verkhnegrushevsky.local`,
+            `DTSTART;VALUE=DATE:${year}${ev.m}${ev.d}`,
+            `RRULE:FREQ=YEARLY`,
+            `SUMMARY:${ev.sum}`,
+            `DESCRIPTION:${ev.desc}`,
+            'END:VEVENT'
+          );
+        });
+        lines.push('END:VCALENDAR');
+        const blob = new Blob([lines.join('\r\n')], { type: 'text/calendar;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'verkhnegrushevsky-dates.ics';
+        a.click();
+        URL.revokeObjectURL(url);
+        icsStatus.textContent = 'Файл verkhnegrushevsky-dates.ics скачан.';
+      });
+    }
+
+    // Fullscreen lightbox for all history photos (with AI upscale toggle when available)
+    const hLb = document.getElementById('h-lightbox');
+    const hImg = document.getElementById('h-lb-img');
+    const hCap = document.getElementById('h-lb-title');
+    const hQual = document.getElementById('h-lb-quality');
+    const hQOrig = document.getElementById('h-lb-q-orig');
+    const hQUp = document.getElementById('h-lb-q-up');
+    const hFsBtn = document.getElementById('h-lb-fs');
+    let hUpMap = {};
+    let hCurOrig = '';
+    let hCurUp = '';
+    let hMode = 'upscaled';
+    let hIsFs = false;
+
+    fetch('data/photos.json').then((r) => r.json()).then((arr) => {
+      arr.forEach((p) => { if (p.upscaled_file) hUpMap['./' + p.file] = './' + p.upscaled_file; });
+    }).catch(() => {});
+
+    function hApplyQual() {
+      const hasUp = Boolean(hCurUp);
+      hQual.hidden = !hasUp;
+      const useUp = hasUp && hMode === 'upscaled';
+      hImg.src = useUp ? hCurUp : hCurOrig;
+      hQOrig.setAttribute('aria-pressed', useUp ? 'false' : 'true');
+      hQUp.setAttribute('aria-pressed', useUp ? 'true' : 'false');
+    }
+
+    function hSetFs(on) {
+      hIsFs = Boolean(on);
+      hLb.classList.toggle('lightbox--fullscreen', hIsFs);
+      hFsBtn.setAttribute('aria-pressed', hIsFs ? 'true' : 'false');
+      hFsBtn.textContent = hIsFs ? 'Обычный вид' : 'На весь экран';
+      if (hIsFs && !document.fullscreenElement && hLb.requestFullscreen) hLb.requestFullscreen().catch(() => {});
+      else if (!hIsFs && document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(() => {});
+    }
+
+    document.querySelectorAll('#chapters-list figure img').forEach((im) => {
+      im.classList.add('history-zoom-img');
+      im.addEventListener('click', () => {
+        hCurOrig = im.getAttribute('src');
+        hCurUp = hUpMap[hCurOrig] || '';
+        hMode = 'upscaled';
+        hImg.alt = im.alt || '';
+        const figcap = im.closest('figure')?.querySelector('figcaption');
+        hCap.textContent = figcap ? figcap.textContent : im.alt;
+        hApplyQual();
+        hLb.hidden = false;
+        document.getElementById('h-lb-close').focus();
+      });
+    });
+
+    hQOrig.addEventListener('click', () => { hMode = 'orig'; hApplyQual(); });
+    hQUp.addEventListener('click', () => { hMode = 'upscaled'; hApplyQual(); });
+    hFsBtn.addEventListener('click', () => hSetFs(!hIsFs));
+    hImg.addEventListener('click', () => hSetFs(!hIsFs));
+    document.getElementById('h-lb-close').addEventListener('click', () => { if (hIsFs) hSetFs(false); hLb.hidden = true; });
+    hLb.addEventListener('click', (e) => { if (e.target === hLb) { if (hIsFs) hSetFs(false); hLb.hidden = true; } });
+    document.addEventListener('keydown', (e) => {
+      if (hLb.hidden) return;
+      if (e.key === 'Escape') { if (hIsFs) hSetFs(false); hLb.hidden = true; }
+      if (e.key === 'f' || e.key === 'F' || e.key === 'а' || e.key === 'А') hSetFs(!hIsFs);
+    });
+  </script>
+</body>
+</html>
