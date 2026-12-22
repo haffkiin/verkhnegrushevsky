@@ -7,8 +7,8 @@
   <meta name="description" content="Полная выкачанная фотоколлекция посёлка Верхнегрушевский, школы № 33 и детсада № 22 по 9 категориям и годам: школа, садик, ФАП, магазины и инфраструктура, активности, памятник, субботники.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Golos+Text:wght@400;500&family=PT+Sans+Narrow:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%233d2817'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' fill='%23e8c477'%3E%D0%92%3C/text%3E%3C/svg%3E">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231d6f42'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='18' fill='%23ffffff'%3E%D0%92%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -593,19 +593,19 @@
     function drawPostcard() {
       const W = 1200, H = 800;
       const isDark = pcTheme === 'dark';
-      const bg = isDark ? '#3a2717' : '#f7eed8';
-      const ink = isDark ? '#f7eed8' : '#2d1e12';
-      const muted = isDark ? '#e8c477' : '#6c523b';
-      const rule = isDark ? '#d9ab54' : '#2d1e12';
+      const bg = isDark ? '#0f2920' : '#ffffff';
+      const ink = isDark ? '#ffffff' : '#13201a';
+      const muted = isDark ? '#9cd0f8' : '#5b6e64';
+      const rule = isDark ? '#1d6f42' : '#d5e2da';
 
       pcCtx.fillStyle = bg;
       pcCtx.fillRect(0, 0, W, H);
       pcCtx.strokeStyle = rule;
-      pcCtx.lineWidth = 4;
+      pcCtx.lineWidth = 3;
       pcCtx.strokeRect(28, 28, W - 56, H - 56);
 
       const frameX = 56, frameY = 56, frameW = W - 112, frameH = 540;
-      pcCtx.fillStyle = '#2d1e12';
+      pcCtx.fillStyle = '#0f2920';
       pcCtx.fillRect(frameX, frameY, frameW, frameH);
 
       const opt = pcPhotoSel.options[pcPhotoSel.selectedIndex];
@@ -629,16 +629,16 @@
 
       pcCtx.fillStyle = ink;
       pcCtx.textBaseline = 'top';
-      pcCtx.font = 'bold 46px "Yeseva One", Georgia, serif';
+      pcCtx.font = '800 44px "Manrope", Arial, sans-serif';
       pcCtx.fillText((pcTitleEl.value || 'Верхнегрушевский').slice(0, 48), 58, 622);
 
       pcCtx.fillStyle = muted;
       pcCtx.font = '500 24px "Golos Text", Arial, sans-serif';
-      pcCtx.fillText((pcSubEl.value || '').slice(0, 72), 58, 686);
+      pcCtx.fillText((pcSubEl.value || '').slice(0, 72), 58, 684);
 
       const credit = (opt && opt.dataset.credit) || '';
-      pcCtx.font = '18px "PT Sans Narrow", Arial, sans-serif';
-      pcCtx.fillText(`${credit}  |  Октябрьский район, индекс 346490`, 58, 728);
+      pcCtx.font = '600 18px "Manrope", Arial, sans-serif';
+      pcCtx.fillText(`${credit}  |  Октябрьский район, индекс 346490`, 58, 726);
     }
 
     function loadAndDrawPostcard() {

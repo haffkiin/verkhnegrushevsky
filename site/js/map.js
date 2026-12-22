@@ -102,8 +102,8 @@ window.VGMap = (() => {
           gLand.appendChild(
             el('polygon', {
               points: ptsStr(ring),
-              fill: 'oklch(96% 0.02 85)',
-              stroke: 'oklch(74% 0.14 75)',
+              fill: '#f7fbf8',
+              stroke: '#7bb595',
               'stroke-width': 2,
               'stroke-dasharray': '8 5',
             })
@@ -112,8 +112,8 @@ window.VGMap = (() => {
 
         // Landuse polygons
         (data.landuses || []).forEach((lu) => {
-          const fill = lu.cls === 'residential' ? 'oklch(93% 0.03 82)' : 'oklch(86% 0.05 140)';
-          gLand.appendChild(el('polygon', { points: ptsStr(lu.pts), fill, opacity: '0.65' }));
+          const fill = lu.cls === 'residential' ? '#eef5f0' : '#d8eedf';
+          gLand.appendChild(el('polygon', { points: ptsStr(lu.pts), fill, opacity: '0.78' }));
         });
 
         // Ponds / rivers
@@ -121,9 +121,9 @@ window.VGMap = (() => {
           gWater.appendChild(
             el('polygon', {
               points: ptsStr(w.pts),
-              fill: 'oklch(76% 0.06 230)',
-              stroke: 'oklch(58% 0.08 230)',
-              'stroke-width': 1,
+              fill: '#7bc3f5',
+              stroke: '#3b9ae1',
+              'stroke-width': 1.2,
             })
           );
         });
@@ -132,8 +132,8 @@ window.VGMap = (() => {
             el('polyline', {
               points: ptsStr(ww.pts),
               fill: 'none',
-              stroke: 'oklch(58% 0.09 230)',
-              'stroke-width': ww.tunnel ? 2 : 3.5,
+              stroke: '#3b9ae1',
+              'stroke-width': ww.tunnel ? 2.2 : 4,
               'stroke-dasharray': ww.tunnel ? '4 4' : 'none',
               'stroke-linecap': 'round',
             })
@@ -145,8 +145,8 @@ window.VGMap = (() => {
           gBuildings.appendChild(
             el('polygon', {
               points: ptsStr(b.pts),
-              fill: b.school ? 'oklch(54% 0.20 24)' : 'oklch(85% 0.04 75)',
-              stroke: b.school ? 'oklch(27% 0.05 50)' : 'oklch(66% 0.05 60)',
+              fill: b.school ? '#1d6f42' : '#d2dfd7',
+              stroke: b.school ? '#13201a' : '#8ea699',
               'stroke-width': b.school ? 1.5 : 0.7,
             })
           );
@@ -161,7 +161,7 @@ window.VGMap = (() => {
           const outer = el('polyline', {
             points: ptsStr(r.pts),
             fill: 'none',
-            stroke: isMain ? 'oklch(27% 0.05 50)' : 'oklch(76% 0.05 70)',
+            stroke: isMain ? '#6b8577' : '#c6d6cd',
             'stroke-width': isMain ? 6.5 : isTert ? 4 : 2.6,
             'stroke-linejoin': 'round',
             'stroke-linecap': 'round',
@@ -172,8 +172,8 @@ window.VGMap = (() => {
               el('polyline', {
                 points: ptsStr(r.pts),
                 fill: 'none',
-                stroke: isMain ? 'oklch(74% 0.14 75)' : 'oklch(98% 0.01 85)',
-                'stroke-width': isMain ? 3.2 : 2,
+                stroke: isMain ? '#ffffff' : '#f7fbf8',
+                'stroke-width': isMain ? 3.4 : 2,
                 'stroke-linejoin': 'round',
                 'stroke-linecap': 'round',
               })
@@ -184,7 +184,7 @@ window.VGMap = (() => {
             const hl = el('polyline', {
               points: ptsStr(r.pts),
               fill: 'none',
-              stroke: 'oklch(54% 0.20 24)',
+              stroke: '#1e73be',
               'stroke-width': 6,
               'stroke-linejoin': 'round',
               'stroke-linecap': 'round',
@@ -205,8 +205,8 @@ window.VGMap = (() => {
           const t = el('text', {
             x: mid[0] + 6,
             y: mid[1] - 6,
-            fill: 'oklch(38% 0.09 230)',
-            'font-family': 'PT Sans Narrow, sans-serif',
+            fill: '#1e73be',
+            'font-family': 'Manrope, sans-serif',
             'font-size': 13,
             'font-weight': 700,
           });
@@ -227,11 +227,11 @@ window.VGMap = (() => {
         }).filter(Boolean);
 
         const markerColor = {
-          school: 'oklch(54% 0.20 24)',
-          rail: 'oklch(27% 0.05 50)',
-          bus: 'oklch(42% 0.09 155)',
-          shop: 'oklch(62% 0.14 65)',
-          center: 'oklch(27% 0.05 50)',
+          school: '#1d6f42',
+          rail: '#13201a',
+          bus: '#1e73be',
+          shop: '#d49b27',
+          center: '#145330',
         };
 
         let activeId = resolved[0] ? resolved[0].id : null;
@@ -269,16 +269,16 @@ window.VGMap = (() => {
               cx: lm.xy[0],
               cy: lm.xy[1],
               r: lm.kind === 'school' ? 11 : 8.5,
-              fill: markerColor[lm.kind] || 'oklch(27% 0.05 50)',
-              stroke: 'oklch(97% 0.02 85)',
+              fill: markerColor[lm.kind] || '#13201a',
+              stroke: '#ffffff',
               'stroke-width': 2.5,
             })
           );
           const lbl = el('text', {
             x: lm.xy[0] + 13,
             y: lm.xy[1] + 4 + (lm.id === 'lm-ozon' ? 14 : 0),
-            fill: 'oklch(27% 0.05 50)',
-            'font-family': 'PT Sans Narrow, sans-serif',
+            fill: '#13201a',
+            'font-family': 'Manrope, sans-serif',
             'font-size': 13,
             'font-weight': 700,
           });
@@ -368,9 +368,9 @@ window.VGMap = (() => {
                   y: ly,
                   width: estW,
                   height: 24,
-                  rx: 4,
-                  fill: 'oklch(27% 0.05 50)',
-                  stroke: 'oklch(86% 0.12 80)',
+                  rx: 6,
+                  fill: '#0f2920',
+                  stroke: '#9cd0f8',
                   'stroke-width': 1.5,
                 })
               );
@@ -378,8 +378,8 @@ window.VGMap = (() => {
                 x: lx + estW / 2,
                 y: ly + 16,
                 'text-anchor': 'middle',
-                fill: 'oklch(97% 0.02 85)',
-                'font-family': 'PT Sans Narrow, sans-serif',
+                fill: '#ffffff',
+                'font-family': 'Manrope, sans-serif',
                 'font-size': 13,
                 'font-weight': 700,
               });
