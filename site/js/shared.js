@@ -2,6 +2,7 @@
 (() => {
   const LARGE_KEY = 'vg_large_text';
   const root = document.documentElement;
+  root.classList.add('js');
 
   function applyLargeText(on) {
     root.classList.toggle('large-text', on);
@@ -45,11 +46,11 @@
       });
     }
 
-    // Live Open-Meteo weather (real coordinates 47.5961, 40.1547)
-    const wEl = document.querySelector('[data-weather-temp]');
-    const wDesc = document.querySelector('[data-weather-desc]');
-    const wMeta = document.querySelector('[data-weather-meta]');
-    if (wEl) {
+    // Live Open-Meteo weather (real coordinates 47.5961, 40.1547) — updates all weather slots
+    const wEls = document.querySelectorAll('[data-weather-temp]');
+    const wDescs = document.querySelectorAll('[data-weather-desc]');
+    const wMetas = document.querySelectorAll('[data-weather-meta]');
+    if (wEls.length) {
       const codeMap = {
         0: 'Ясно',
         1: 'Преимущественно ясно',
@@ -73,15 +74,45 @@
         .then((d) => {
           const cur = d.current;
           if (!cur) return;
-          wEl.textContent = `${Math.round(cur.temperature_2m)} °C`;
-          if (wDesc) wDesc.textContent = codeMap[cur.weather_code] || 'Наблюдение по координатам посёлка';
-          if (wMeta) wMeta.textContent = `Ветер ${Math.round(cur.wind_speed_10m)} км/ч, влажность ${Math.round(cur.relative_humidity_2m)}%`;
+          const tempStr = `${Math.round(cur.temperature_2m)} °C`;
+          const descStr = codeMap[cur.weather_code] || 'Наблюдение по координатам посёлка';
+          const metaStr = `Ветер ${Math.round(cur.wind_speed_10m)} км/ч, влажность ${Math.round(cur.relative_humidity_2m)}%`;
+          wEls.forEach((el) => { el.textContent = tempStr; });
+          wDescs.forEach((el) => { el.textContent = descStr; });
+          wMetas.forEach((el) => { el.textContent = metaStr; });
         })
         .catch(() => {
-          wEl.textContent = 'Нет связи';
-          if (wDesc) wDesc.textContent = 'Прогноз Open-Meteo временно недоступен офлайн';
-          if (wMeta) wMeta.textContent = 'Координаты 47.5961° с. ш., 40.1547° в. д.';
+          wEls.forEach((el) => { el.textContent = 'Нет связи'; });
+          wDescs.forEach((el) => { el.textContent = 'Прогноз Open-Meteo недоступен офлайн'; });
+          wMetas.forEach((el) => { el.textContent = 'Координаты 47.5961° с. ш., 40.1547° в. д.'; });
         });
+    }
+
+    // Smooth scroll-reveal via IntersectionObserver (respects reduced-motion + immediate viewport fallback)
+    const reveals = document.querySelectorAll('.reveal');
+    if (reveals.length) {
+      const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduced || !('IntersectionObserver' in window)) {
+        reveals.forEach((el) => el.classList.add('is-visible'));
+      } else {
+        const vh = window.innerHeight || 900;
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+        reveals.forEach((el) => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < vh * 0.96) {
+            el.classList.add('is-visible');
+          } else {
+            io.observe(el);
+          }
+        });
+      }
     }
   });
 })();

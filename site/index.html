@@ -34,49 +34,87 @@
 
   <main id="main">
     <section class="hero-ledge" aria-labelledby="hero-title">
-      <div class="hero-ledge__media">
-        <img src="./assets/photos/vg-river-grushevka.jpg" width="1280" height="857" alt="Река Грушевка среди осенних камышей в Ростовской области" fetchpriority="high">
+      <div class="hero-ledge__media" aria-hidden="true">
+        <div class="hero-slide is-active" data-hero-slide="0">
+          <img src="./assets/photos/tg-oct-20251018-14005-4-39a7f290.jpg" width="800" height="534" alt="Солнечная аллея сквера Семейный и сельский Дом культуры в п. Верхнегрушевский" fetchpriority="high">
+        </div>
+        <div class="hero-slide" data-hero-slide="1">
+          <img src="./assets/photos/sw-shahteparh-1-2.jpg" width="1024" height="724" alt="Кирпичная часовня с золотым куполом под голубым небом у въезда в Верхнегрушевский" loading="eager">
+        </div>
+        <div class="hero-slide" data-hero-slide="2">
+          <img src="./assets/photos/vk-s33-1865-1.jpg" width="1280" height="960" alt="Летний обелиск воинам Великой Отечественной войны в п. Верхнегрушевский под высоким небом" loading="eager">
+        </div>
       </div>
       <div class="container hero-ledge__inner">
-        <h1 class="hero-ledge__title" id="hero-title">Верхнегрушевский</h1>
+        <div class="hero-main-col">
+          <div class="hero-capsule" aria-label="Живая сводка посёлка">
+            <span data-weather-temp>…</span>
+            <span class="hero-capsule__dot" aria-hidden="true"></span>
+            <span>47.59° N, 40.15° E</span>
+            <span class="hero-capsule__dot" aria-hidden="true"></span>
+            <span>90 лет посёлку</span>
+          </div>
+          <h1 class="hero-ledge__title" id="hero-title">Верхнегрушевский</h1>
+        </div>
         <div class="hero-ledge__aside">
-          <p class="hero-ledge__lead">Путеводитель, живая летопись и фотоархив посёлка у реки Грушевки, основанного в 1936 году.</p>
+          <p class="hero-ledge__lead">Солнечный гид, живая летопись с 1936 года и фотоархив посёлка у реки Грушевки в Октябрьском районе Ростовской области.</p>
           <div class="hero-actions">
             <a class="btn" href="./history.html">Открыть летопись</a>
             <a class="btn btn--on-dark" href="./guide.html">Карта и справочник</a>
+          </div>
+          <div class="hero-thumbs" role="group" aria-label="Выбор кадра первого экрана">
+            <button class="hero-thumb" type="button" data-hero-btn="0" aria-pressed="true">
+              <img src="./assets/photos/tg-oct-20251018-14005-4-39a7f290.jpg" width="68" height="45" alt="">
+              <span>Сквер</span>
+            </button>
+            <button class="hero-thumb" type="button" data-hero-btn="1" aria-pressed="false">
+              <img src="./assets/photos/sw-shahteparh-1-2.jpg" width="68" height="48" alt="">
+              <span>Часовня</span>
+            </button>
+            <button class="hero-thumb" type="button" data-hero-btn="2" aria-pressed="false">
+              <img src="./assets/photos/vk-s33-1865-1.jpg" width="68" height="51" alt="">
+              <span>Обелиск</span>
+            </button>
           </div>
         </div>
       </div>
     </section>
     <div class="hero-caption">
       <div class="container hero-caption__inner">
-        <span>Река Грушевка, давшая имя посёлку (фото: Wikimedia Commons)</span>
+        <span id="hero-slide-caption">Солнечная аллея, зелень и здание сельского Дома культуры: новый сквер «Семейный» на ул. Школьной, 20.</span>
         <span>Октябрьский район, Ростовская область, индекс 346490</span>
       </div>
     </div>
 
-    <section class="section" aria-labelledby="bento-title">
+    <section class="section reveal" aria-labelledby="bento-title">
       <div class="container">
         <div class="section-head">
           <h2 id="bento-title">Что собрано на портале сегодня</h2>
-          <p>Проверенные сведения из школьного сайта, администрации поселения и карт OpenStreetMap.</p>
+          <p>Проверенные сведения из школьного сайта, администрации поселения, архивов и живой карты OpenStreetMap.</p>
         </div>
 
         <div class="bento">
-          <article class="bento__lead">
-            <div class="bento__media">
-              <img src="./assets/photos/vg-006-ef329658.jpg" width="1600" height="1200" alt="Фасад МБОУ СОШ № 33 с зелёной крышей и флагштоками" loading="lazy">
-            </div>
-            <div class="bento__body">
+          <article class="bento-photo bento-photo--wide">
+            <img class="bento-photo__img" src="./assets/photos/vg-006-ef329658.jpg" width="1600" height="1200" alt="Солнечный фасад МБОУ СОШ № 33 с зелёной крышей и флагами" loading="eager">
+            <div class="bento-photo__body">
               <h3>МБОУ СОШ № 33 им. Н. П. Ксагорариса</h3>
-              <p>История с 1 сентября 1949 года, центр «Точка роста», педагоги, гимн и удобный поиск по 297 ссылкам школьного сайта.</p>
-              <a class="btn btn--secondary bento__action" href="./school.html">Перейти в раздел школы</a>
+              <p>История с 1 сентября 1949 года, Центр «Точка роста», педагоги, гимн и быстрый поиск по 297 документам и страницам zwonok.ucoz.ru.</p>
+              <a class="bento-photo__link" href="./school.html">Перейти в раздел школы</a>
             </div>
           </article>
 
-          <aside class="bento__side" aria-label="Сводка посёлка">
+          <article class="bento-photo bento-photo--mid">
+            <img class="bento-photo__img" src="./assets/photos/tg-20260317-memorial-hike-2-abed769a.jpg" width="800" height="450" alt="Поход Донские горизонты под синим небом в окрестностях Верхнегрушевского" loading="eager">
+            <div class="bento-photo__body">
+              <h3>Фотоархив посёлка: 822 живых снимка</h3>
+              <p>Девять категорий, поиск по годам, полноэкранный лайтбокс и 141 чистый AI-апскейл (Real-ESRGAN) для малых кадров.</p>
+              <a class="bento-photo__link" href="./archive.html">Открыть фотоархив</a>
+            </div>
+          </article>
+
+          <aside class="bento__dash" aria-label="Сводка посёлка и погода">
             <div>
-              <h3>Погода и дата</h3>
+              <h3>Посёлок в цифрах</h3>
               <p class="weather-big" data-weather-temp>…</p>
               <p class="small" data-weather-desc>Загрузка наблюдения Open-Meteo</p>
               <p class="small" data-weather-meta>47.5961° с. ш., 40.1547° в. д.</p>
@@ -91,137 +129,136 @@
                 <dd>22.12.1987</dd>
               </div>
               <div class="ledger__row">
+                <dt>Жителей (2025)</dt>
+                <dd>1 389</dd>
+              </div>
+              <div class="ledger__row">
                 <dt>Почта</dt>
                 <dd>346490</dd>
               </div>
               <div class="ledger__row">
-                <dt>Снимков в архиве</dt>
-                <dd>822</dd>
+                <dt>Снимков / видео</dt>
+                <dd>822 / 55</dd>
               </div>
             </dl>
           </aside>
 
-          <article class="bento__third">
-            <div class="bento__third-thumb">
-              <img src="./assets/photos/vg-028-2d099c29.jpg" width="1600" height="1200" alt="Вход в МБОУ СОШ № 33 на улице Школьной, 1" loading="lazy">
+          <article class="bento-split-left">
+            <div class="bento-split-left__media">
+              <img src="./assets/photos/vg-001-5faca5fd.jpg" width="1600" height="1122" alt="Архивное фото педагогов и старожилов совхоза № 10" loading="eager">
             </div>
-            <h3>Фотоархив посёлка</h3>
-            <p>Выкачанные локально снимки со школьного сайта, из поселения и Wikimedia Commons с честными подписями.</p>
-            <a class="btn btn--secondary bento__action" href="./archive.html">Смотреть снимки</a>
+            <div class="bento-split-left__body">
+              <h3>Летопись от степей до 2026 года</h3>
+              <p>Курганы Дона, коневодческий совхоз № 10, хроника февраля 1943 года, постройки усадьбы, устная память старожилов и сквер «Семейный».</p>
+              <a class="btn btn--secondary bento__action" href="./history.html">Читать летопись</a>
+            </div>
           </article>
 
-          <article class="bento__third">
-            <div class="bento__third-thumb">
-              <img src="./assets/photos/vg-060-c8838480.jpg" width="1600" height="1200" alt="Урок 1 сентября 2014 года в школе № 33" loading="lazy">
+          <article class="bento-guide">
+            <div>
+              <h3>Путеводитель от 0 до 100 лет</h3>
+              <p style="margin-top: var(--space-xs);">Маршруты прогулок, автобус № 412, платформа «Совхоз-10», детсад № 22, ФАП, почта 346490, ПВЗ Ozon и Wildberries, викторина и Тетрадь памяти.</p>
             </div>
-            <h3>Летопись от степей до 2026 года</h3>
-            <p>Курганы Дона, совхоз № 10, годы войны, А. И. Чернышова, переименование 1987 года и сквер «Семейный».</p>
-            <a class="btn btn--secondary bento__action" href="./history.html">Читать историю</a>
-          </article>
-
-          <article class="bento__third">
-            <div class="bento__third-thumb">
-              <img src="./assets/photos/tg-20260326-park-3-d0472d8b.jpg" width="800" height="800" alt="Благоустроенный сквер Семейный у сельского клуба в Верхнегрушевском" loading="lazy">
+            <div class="bento-age-tags" aria-label="Быстрый выбор возраста">
+              <a class="bento-age-tag" href="./guide.html?age=0-6">0 до 6 лет</a>
+              <a class="bento-age-tag" href="./guide.html?age=7-17">7 до 17</a>
+              <a class="bento-age-tag" href="./guide.html?age=18-60">18 до 60</a>
+              <a class="bento-age-tag" href="./guide.html?age=60-100">60+</a>
+              <a class="bento-age-tag" href="./guide.html?age=guest">Гостю</a>
             </div>
-            <h3>Путеводитель 0 до 100 лет</h3>
-            <p>Автобус № 412, платформа «Совхоз-10», детсад № 22, сквер «Семейный», ФАП, почта, ПВЗ Ozon и викторина.</p>
-            <a class="btn btn--secondary bento__action" href="./guide.html">Открыть гид</a>
+            <a class="btn btn--secondary bento__action" href="./guide.html">Открыть путеводитель</a>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section--band-paper2" aria-labelledby="showcase-title">
+    <section class="section section--band-paper2 reveal" aria-labelledby="showcase-title">
       <div class="container">
         <div class="section-head">
           <h2 id="showcase-title">Витрина живых кадров</h2>
-          <p>Восемь проверенных документальных снимков посёлка, школы № 33, часовни, обелиска и детсада из нашего локального архива.</p>
+          <p>Семь документальных сцен жизни Верхнегрушевского: школа, новый сквер, часовня, походы, детсад № 22, ФАП и посадка деревьев.</p>
         </div>
 
-        <div class="showcase-grid">
-          <figure class="showcase-card">
+        <div class="showcase-mosaic">
+          <figure class="showcase-card showcase-card--featured">
             <div class="showcase-card__media">
-              <img src="./assets/photos/tg-20260326-park-3-d0472d8b.jpg" width="800" height="800" alt="Сквер Семейный у сельского клуба в п. Верхнегрушевский" loading="lazy">
-              <span class="showcase-card__badge">2026</span>
+              <img src="./assets/photos/vg-006-ef329658.jpg" width="1600" height="1200" alt="МБОУ СОШ № 33 им. Н. П. Ксагорариса на ул. Школьной, 1" loading="eager">
             </div>
+            <span class="showcase-card__badge">Школа № 33</span>
             <figcaption class="showcase-card__cap">
-              <span class="showcase-card__title">Сквер «Семейный» у СДК</span>
-              <span class="small">t.me/octobdonland</span>
+              <span class="showcase-card__title">МБОУ СОШ № 33 им. Н. П. Ксагорариса</span>
+              <span class="showcase-card__sub">ул. Школьная, 1 · архив zwonok.ucoz.ru</span>
             </figcaption>
           </figure>
+
           <figure class="showcase-card">
             <div class="showcase-card__media">
-              <img src="./assets/photos/sw-shahteparh-1-2.jpg" width="1024" height="724" alt="Кирпичная часовня святых новомучеников вдоль железной дороги" loading="lazy">
-              <span class="showcase-card__badge">Часовня</span>
+              <img src="./assets/photos/tg-oct-20251018-14005-4-39a7f290.jpg" width="800" height="534" alt="Солнечная аллея нового сквера Семейный и СДК" loading="eager">
             </div>
+            <span class="showcase-card__badge">Сквер</span>
             <figcaption class="showcase-card__cap">
-              <span class="showcase-card__title">Часовня новомучеников у СКЖД</span>
-              <span class="small">shahteparh.ru</span>
+              <span class="showcase-card__title">Сквер «Семейный» и СДК</span>
+              <span class="showcase-card__sub">t.me/octobdonland</span>
             </figcaption>
           </figure>
+
           <figure class="showcase-card">
             <div class="showcase-card__media">
-              <img src="./assets/photos/sw-shahteparh-2-4.jpg" width="1024" height="768" alt="Освящение золотого купола и креста для часовни в Верхнегрушевском" loading="lazy">
-              <span class="showcase-card__badge">2022</span>
+              <img src="./assets/photos/sw-shahteparh-1-2.jpg" width="1024" height="724" alt="Часовня святых новомучеников у въезда в посёлок" loading="eager">
             </div>
+            <span class="showcase-card__badge">Часовня</span>
             <figcaption class="showcase-card__cap">
-              <span class="showcase-card__title">Освящение купола и креста</span>
-              <span class="small">shahteparh.ru</span>
+              <span class="showcase-card__title">Часовня у въезда в посёлок</span>
+              <span class="showcase-card__sub">shahteparh.ru</span>
             </figcaption>
           </figure>
+
           <figure class="showcase-card">
             <div class="showcase-card__media">
-              <img src="./assets/photos/vk-obelisk-2026-27b5ec43.jpg" width="1000" height="564" alt="Обелиск воинам Великой Отечественной войны на ул. Железнодорожной, 28" loading="lazy">
-              <span class="showcase-card__badge">2026</span>
+              <img src="./assets/photos/tg-20260317-memorial-hike-2-abed769a.jpg" width="800" height="450" alt="Поход Донские горизонты с флагами на фоне неба" loading="eager">
             </div>
+            <span class="showcase-card__badge">2026</span>
             <figcaption class="showcase-card__cap">
-              <span class="showcase-card__title">Обелиск воинам ВОВ</span>
-              <span class="small">vk.ru/ssh33</span>
+              <span class="showcase-card__title">Поход «Донские горизонты»</span>
+              <span class="showcase-card__sub">t.me/octobdonland</span>
             </figcaption>
           </figure>
+
           <figure class="showcase-card">
             <div class="showcase-card__media">
-              <img src="./assets/photos/sw-shahteparh-3-4.jpg" width="1024" height="768" alt="Мемориальные доски погибшим выпускникам на фасаде школы № 33" loading="lazy">
-              <span class="showcase-card__badge">Память</span>
+              <img src="./assets/photos/vk-ds22-renovation-1-24ff2349.jpg" width="540" height="405" alt="Фасад обновлённого детского сада № 22 Солнышко" loading="eager">
             </div>
+            <span class="showcase-card__badge">Садик № 22</span>
             <figcaption class="showcase-card__cap">
-              <span class="showcase-card__title">Мемориальные доски СОШ № 33</span>
-              <span class="small">shahteparh.ru</span>
+              <span class="showcase-card__title">Детский сад № 22 «Солнышко»</span>
+              <span class="showcase-card__sub">vk.ru/public217173712</span>
             </figcaption>
           </figure>
+
           <figure class="showcase-card">
             <div class="showcase-card__media">
-              <img src="./assets/photos/vg-002-a06c9a22.jpg" width="1600" height="1216" alt="Архивный стенд Наши учителя школы № 33 с портретом Н. П. Ксагорариса" loading="lazy">
-              <span class="showcase-card__badge">XX век</span>
+              <img src="./assets/photos/tg-20261126-1-3c5366e2.jpg" width="800" height="800" alt="День здоровья и передвижной маммограф у ФАПа п. Верхнегрушевский" loading="eager">
             </div>
+            <span class="showcase-card__badge">ФАП</span>
             <figcaption class="showcase-card__cap">
-              <span class="showcase-card__title">Стенд «Наши учителя»</span>
-              <span class="small">zwonok.ucoz.ru</span>
+              <span class="showcase-card__title">День здоровья и маммограф</span>
+              <span class="showcase-card__sub">t.me/octobdonland</span>
             </figcaption>
           </figure>
+
           <figure class="showcase-card">
             <div class="showcase-card__media">
-              <img src="./assets/photos/vk-ds22-renovation-1-24ff2349.jpg" width="540" height="405" alt="Детский сад № 22 Солнышко после капитального ремонта" loading="lazy">
-              <span class="showcase-card__badge">2026</span>
+              <img src="./assets/photos/tg-oct-20251018-14005-2-5c77d604.jpg" width="800" height="534" alt="Жители посёлка на Дне древонасаждения в сквере Семейный" loading="eager">
             </div>
+            <span class="showcase-card__badge">Жители</span>
             <figcaption class="showcase-card__cap">
-              <span class="showcase-card__title">Детсад № 22 «Солнышко»</span>
-              <span class="small">vk.ru/public217173712</span>
-            </figcaption>
-          </figure>
-          <figure class="showcase-card">
-            <div class="showcase-card__media">
-              <img src="./assets/photos/vk-s33-2148-2.jpg" width="1280" height="725" alt="Поздравление сотрудников ФАП п. Верхнегрушевский в декабре 2026 года" loading="lazy">
-              <span class="showcase-card__badge">2026</span>
-            </div>
-            <figcaption class="showcase-card__cap">
-              <span class="showcase-card__title">Медики ФАП и школьники</span>
-              <span class="small">vk.ru/ssh33</span>
+              <span class="showcase-card__title">День древонасаждения в сквере</span>
+              <span class="showcase-card__sub">t.me/octobdonland</span>
             </figcaption>
           </figure>
         </div>
 
-        <div class="ornament-divider" aria-hidden="true"><span>Архив и видеохроника</span></div>
+        <div class="ornament-divider" aria-hidden="true"><span>Полный архив и видеохроника</span></div>
 
         <div class="showcase-actions">
           <a class="btn" href="./archive.html">Открыть все 822 снимка</a>
@@ -230,11 +267,11 @@
       </div>
     </section>
 
-    <section class="section section--roomy section--band-ink" aria-labelledby="timeline-title">
+    <section class="section section--roomy section--band-ink reveal" aria-labelledby="timeline-title">
       <div class="container">
         <div class="section-head">
           <h2 id="timeline-title">Девяносто лет у реки Грушевки</h2>
-          <p>Выберите год на линии времени, чтобы прочитать краткую справку и перейти к полной главе.</p>
+          <p>Выберите год на линии времени: рядом обновится документальная фотография эпохи и краткая хроника.</p>
         </div>
 
         <div class="yearline" role="group" aria-label="Ключевые даты Верхнегрушевского">
@@ -256,7 +293,7 @@
           </button>
           <button class="yearline__stop" type="button" data-era="2023" aria-pressed="false">
             <span class="yearline__year">2023</span>
-            <span class="yearline__label">Имя Ксагорариса</span>
+            <span class="yearline__label">Часовня и школа</span>
           </button>
           <button class="yearline__stop" type="button" data-era="2026" aria-pressed="false">
             <span class="yearline__year">2026</span>
@@ -265,30 +302,39 @@
         </div>
 
         <div class="yearline-panel" aria-live="polite">
-          <div class="yearline-panel__date" id="era-date">1936</div>
-          <div>
+          <div class="yearline-panel__copy">
+            <div class="yearline-panel__date" id="era-date">1936</div>
             <p class="yearline-panel__text" id="era-text">Основана центральная усадьба коневодческого совхоза № 10 комбината «Ростовуголь». Первым директором стал Г. В. Вергуст; лошадей передавали в кавалерийскую часть.</p>
             <p class="small" id="era-source">Источник: kommunarskoe.ru, Википедия</p>
+            <div>
+              <a class="btn btn--on-dark btn--sm" href="./history.html">Открыть полную летопись</a>
+            </div>
           </div>
+          <figure class="yearline-panel__media">
+            <div class="yearline-panel__frame">
+              <img id="era-img" src="./assets/photos/vg-001-5faca5fd.jpg" width="1600" height="1122" alt="Старожилы и педагоги совхоза № 10 (архивный снимок)" loading="eager">
+            </div>
+            <figcaption id="era-caption">Старожилы и педагоги совхоза № 10 (архивный снимок)</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="map-title">
+    <section class="section reveal" aria-labelledby="map-title">
       <div class="container">
         <div class="section-head">
           <h2 id="map-title">Живая карта посёлка</h2>
-          <p>Реальные дороги, дома, берега реки Грушевки и метки транспорта из базы OpenStreetMap.</p>
+          <p>Интерактивная карта улиц и спутниковый снимок Верхнегрушевского с пронумерованными ориентирами и подсветкой 18 улиц.</p>
         </div>
 
         <div class="split">
           <div>
             <ul class="map-list" id="home-map-list" aria-label="Точки на карте"></ul>
-            <p class="small" style="margin-top: var(--space-md);">На схеме отмечены объекты с точными координатами OSM. Полный адресный список (детсад, ФАП, СДК, почта, памятник) собран в путеводителе.</p>
+            <p class="small" style="margin-top: var(--space-md);">Переключайте режим «Карта улиц» и «Спутник» прямо на карте. Полный адресный список служб собран в путеводителе.</p>
           </div>
           <div class="map-frame">
             <div class="map-toolbar">
-              <span class="small">Схема OpenStreetMap</span>
+              <span class="small">Интерактивная карта (OpenStreetMap + Спутник)</span>
               <div class="map-layers" role="group" aria-label="Слои карты">
                 <button class="chip" type="button" data-map-toggle="roads" aria-pressed="true">Улицы</button>
                 <button class="chip" type="button" data-map-toggle="buildings" aria-pressed="true">Дома</button>
@@ -309,7 +355,7 @@
       </div>
     </section>
 
-    <section class="section section--band-paper2" aria-labelledby="news-title">
+    <section class="section section--band-paper2 reveal" aria-labelledby="news-title">
       <div class="container">
         <div class="section-head">
           <h2 id="news-title">События последних лет</h2>
@@ -345,7 +391,7 @@
       </div>
     </section>
 
-    <section class="section" aria-labelledby="ages-title">
+    <section class="section reveal" aria-labelledby="ages-title">
       <div class="container">
         <div class="section-head">
           <h2 id="ages-title">Путеводитель от 0 до 100 лет</h2>
@@ -390,6 +436,7 @@
           <li><a href="./index.html">Главная</a></li>
           <li><a href="./history.html">Летопись</a></li>
           <li><a href="./archive.html">Фотоархив</a></li>
+          <li><a href="./videos.html">Видео</a></li>
           <li><a href="./school.html">Школа № 33</a></li>
           <li><a href="./guide.html">Путеводитель</a></li>
           <li><a href="https://zwonok.ucoz.ru/" target="_blank" rel="noopener">Сайт школы zwonok.ucoz.ru</a></li>
@@ -399,7 +446,7 @@
           <p>346490, Ростовская область, Октябрьский район, п. Верхнегрушевский.</p>
           <p class="small" style="color: var(--color-gold-2); margin-top: var(--space-xs);">Школа № 33: ул. Школьная, 1, тел. 8 (86360) 3-75-21. Почта: ул. Школьная, 13. ФАП: ул. Гагарина, 19.</p>
         </div>
-        <p class="footer-credit">Фотографии: архив МБОУ СОШ № 33 (zwonok.ucoz.ru), Администрация Коммунарского СП (kommunarskoe.ru), Wikimedia Commons (CC). Картографическая основа: OpenStreetMap. Погода: Open-Meteo.</p>
+        <p class="footer-credit">Фотографии: архив МБОУ СОШ № 33 (zwonok.ucoz.ru), Администрация Коммунарского СП (kommunarskoe.ru), Шахтинская епархия (shahteparh.ru). Карта: OpenStreetMap и Esri. Погода: Open-Meteo.</p>
       </div>
     </div>
   </footer>
@@ -407,36 +454,70 @@
   <script src="./js/shared.js"></script>
   <script src="./js/map.js"></script>
   <script>
+    // Interactive sunlit Hero slider
+    const HERO_CAPTIONS = [
+      'Солнечная аллея, зелень и здание сельского Дома культуры: новый сквер «Семейный» на ул. Школьной, 20.',
+      'Кирпичная часовня с золотым куполом в ясный солнечный день у въезда в п. Верхнегрушевский (shahteparh.ru).',
+      'Летняя линейка памяти у обелиска воинам Великой Отечественной войны под высоким донским небом (vk.ru/ssh33).'
+    ];
+    const heroSlides = document.querySelectorAll('[data-hero-slide]');
+    const heroBtns = document.querySelectorAll('[data-hero-btn]');
+    const heroCap = document.getElementById('hero-slide-caption');
+    let activeHero = 0;
+
+    function setHeroSlide(idx) {
+      activeHero = idx % heroSlides.length;
+      heroSlides.forEach((s, i) => s.classList.toggle('is-active', i === activeHero));
+      heroBtns.forEach((b, i) => b.setAttribute('aria-pressed', i === activeHero ? 'true' : 'false'));
+      if (heroCap && HERO_CAPTIONS[activeHero]) heroCap.textContent = HERO_CAPTIONS[activeHero];
+    }
+    heroBtns.forEach((b) => {
+      b.addEventListener('click', () => setHeroSlide(parseInt(b.dataset.heroBtn, 10) || 0));
+    });
+
+    // Interactive Timeline with epoch photography
     const ERAS = {
       '1936': {
         date: '1936',
         text: 'Основана центральная усадьба коневодческого совхоза № 10 комбината «Ростовуголь». Первым директором стал Г. В. Вергуст; выращенных лошадей передавали в кавалерийскую часть.',
-        source: 'Источник: kommunarskoe.ru/settlement/history/, Википедия'
+        source: 'Источник: kommunarskoe.ru/settlement/history/, Википедия',
+        img: './assets/photos/vg-001-5faca5fd.jpg',
+        caption: 'Старожилы и педагоги совхоза № 10 (архивный снимок)'
       },
       '1943': {
         date: '13.02.1943',
-        text: 'После оккупации с 22 июля 1942 года Октябрьский район освободили части 5-й ударной и 2-й гвардейской армий Южного фронта в ходе Ростовской наступательной операции.',
-        source: 'Источник: octobdonland.ru, selvest.ru, kamenolomninskoe.ru'
+        text: 'После оккупации с 22 июля 1942 года Октябрьский район освободили части 5-й ударной (40-я гв. сд и 119-й гв. сп) и 2-й гвардейской армий Южного фронта в ходе Ростовской операции.',
+        source: 'Источник: pamyat-naroda.ru, octobdonland.ru, selvest.ru',
+        img: './assets/photos/vk-s33-1865-1.jpg',
+        caption: 'Обелиск воинам Великой Отечественной войны в п. Верхнегрушевский'
       },
       '1949': {
         date: '01.09.1949',
         text: 'Открыта семилетняя школа № 33 (первый директор М. А. Поваляев). Позже в течение 26 лет (с 1955 по 1981 год) ею руководил ветеран войны Н. П. Ксагорарис; построено новое здание.',
-        source: 'Источник: zwonok.ucoz.ru/index/istorija_shkoly/0-8, octobdonland.ru'
+        source: 'Источник: zwonok.ucoz.ru/index/istorija_shkoly/0-8, octobdonland.ru',
+        img: './assets/photos/vg-003-4123055f.jpg',
+        caption: 'Учителя школы совхоза № 10 (архив МБОУ СОШ № 33)'
       },
       '1987': {
         date: '22.12.1987',
         text: 'Указом Президиума Верховного Совета РСФСР посёлок подсобного хозяйства № 10 получил имя Верхнегрушевский. На сайте поселения годом решения также указан 1988-й.',
-        source: 'Источник: Википедия, kommunarskoe.ru/settlement/history/'
+        source: 'Источник: Википедия, kommunarskoe.ru/settlement/history/',
+        img: './assets/photos/vg-006-ef329658.jpg',
+        caption: 'Фасад и двор МБОУ СОШ № 33 с флагами на ул. Школьной, 1'
       },
       '2023': {
         date: '15.11.2023',
-        text: 'Открыт Центр образования «Точка роста» (сентябрь 2023), а 15 ноября школе № 33 официально присвоено имя Н. П. Ксагорариса и открыта мемориальная доска.',
-        source: 'Источник: octobdonland.ru, zwonok.ucoz.ru'
+        text: 'Освящены купол и крест новой часовни, открыт Центр образования «Точка роста», а 15 ноября школе № 33 официально присвоено имя Н. П. Ксагорариса и открыта мемориальная доска.',
+        source: 'Источник: shahteparh.ru, octobdonland.ru, zwonok.ucoz.ru',
+        img: './assets/photos/sw-shahteparh-2-4.jpg',
+        caption: 'Освящение золотого купола и креста для часовни в Верхнегрушевском'
       },
       '2026': {
         date: '90 лет',
-        text: 'Девяносто лет со дня основания посёлка (1936, юбилей 2026) и тридцать девять лет со дня присвоения имени Верхнегрушевский (22 декабря 1987 года). Весной 2025 года открыт сквер «Семейный», школа перешла на платформу «Госуслуги Моя школа».',
-        source: 'Источник: zwonok.ucoz.ru/index/avgust/0-558, octobdonland.ru'
+        text: 'Девяносто лет со дня основания посёлка (1936, юбилей 2026) и тридцать девять лет со дня присвоения имени Верхнегрушевский (22 декабря 1987 года). Открыт сквер «Семейный», обновлён сельский клуб.',
+        source: 'Источник: t.me/octobdonland, zwonok.ucoz.ru, octobdonland.ru',
+        img: './assets/photos/tg-oct-20251018-14005-4-39a7f290.jpg',
+        caption: 'Благоустроенный сквер «Семейный» в посёлке Верхнегрушевский'
       }
     };
 
@@ -444,6 +525,8 @@
     const dEl = document.getElementById('era-date');
     const tEl = document.getElementById('era-text');
     const sEl = document.getElementById('era-source');
+    const iEl = document.getElementById('era-img');
+    const cEl = document.getElementById('era-caption');
     buttons.forEach((btn) => {
       btn.addEventListener('click', () => {
         const key = btn.dataset.era;
@@ -453,6 +536,11 @@
         dEl.textContent = item.date;
         tEl.textContent = item.text;
         sEl.textContent = item.source;
+        if (iEl && item.img) {
+          iEl.src = item.img;
+          iEl.alt = item.caption || item.date;
+        }
+        if (cEl && item.caption) cEl.textContent = item.caption;
       });
     });
 
