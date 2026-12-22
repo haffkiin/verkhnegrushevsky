@@ -499,7 +499,7 @@ a:hover {
 }
 .section-head p {
   color: var(--color-ink-2);
-  max-width: 44ch;
+  max-width: 46ch;
   justify-self: end;
 }
 .section--band-ink .section-head p {

@@ -154,10 +154,7 @@
     "width": 640,
     "height": 308,
     "year": 2026,
-    "year_label": "2026",
-    "upscaled_file": "assets/photos_upscaled/tg-20260602-zarnica-1-77100d15_up.jpg",
-    "upscaled_width": 1920,
-    "upscaled_height": 924
+    "year_label": "2026"
   },
   {
     "id": "ph-r2-09",
@@ -184,7 +181,7 @@
     "file": "assets/photos/tg-ksp-20260420-monument-1-75b653c9.jpg",
     "title": "Обелиск воинам ВОВ в п. Верхнегрушевский (акция «Дон помнит»)",
     "album": "Telegram kommunarskoe_sp",
-    "category": "subbotnik",
+    "category": "monument",
     "date": "20.04.2026",
     "source_site": "t.me/kommunarskoe_sp",
     "source_page": "https://t.me/kommunarskoe_sp/2247",
@@ -264,7 +261,7 @@
     "file": "assets/photos/tg-ksp-20260420-monument-5-c8d7d7b0.jpg",
     "title": "Чистка стелы обелиска перед Днём Победы",
     "album": "Telegram kommunarskoe_sp",
-    "category": "subbotnik",
+    "category": "monument",
     "date": "20.04.2026",
     "source_site": "t.me/kommunarskoe_sp",
     "source_page": "https://t.me/kommunarskoe_sp/2247",
@@ -485,7 +482,7 @@
     "title": "Уборка территории обелиска в п. Верхнегрушевский ко Дню Победы",
     "album": "Посёлок Верхнегрушевский (ВК, 2023–2026)",
     "date": "05.2026",
-    "category": "subbotnik",
+    "category": "monument",
     "source_site": "vk.ru/ssh33",
     "source_page": "https://vk.ru/wall-211382737_1802",
     "source_url": "https://sun9-82.userapi.com/s/v1/ig2/qSlkO1I3lQJPo2j2sLsAbxmHW9XBNuc5aAJ0FIhOykHzy7ZLEY4LvTpkZwC-L5aWzzw_b2gfMGC1s1ltYGLxZBQM.jpg?quality=95&crop=0,0,1000,564&as=32x18,48x27,72x41,108x61,160x90,240x135,360x203,480x271,540x305,640x361,720x406,1000x564&from=bu&u=yPisTOUPakpd9V-hq5qCTeXaGDn6r1v5kQDCWVn70aA&cs=1000x0",
@@ -968,10 +965,7 @@
     "width": 749,
     "height": 987,
     "year": 2023,
-    "year_label": "2023",
-    "upscaled_file": "assets/photos_upscaled/vk-semeyny-plan-2023-26563c73_up.jpg",
-    "upscaled_width": 1457,
-    "upscaled_height": 1920
+    "year_label": "2023"
   },
   {
     "id": "ph-060",
@@ -1032,10 +1026,7 @@
     "verified_caption": true,
     "caption_note": "Подлинный чёрно-белый снимок с официального альбома zwonok.ucoz.ru/photo/1. Будем рады уточнить год и имена с помощью старожилов.",
     "year": 1970,
-    "year_label": "XX век",
-    "upscaled_file": "assets/photos_upscaled/vg-001-5faca5fd_up.jpg",
-    "upscaled_width": 1920,
-    "upscaled_height": 1346
+    "year_label": "XX век"
   },
   {
     "id": "ph-002",
@@ -1054,10 +1045,7 @@
     "verified_caption": true,
     "caption_note": "На стенде: Е. Е. Склярова, Н. П. Ксагорарис, М. И. Старцева, А. И. Козьменко, В. И. Авилов, В. Г. Шерстнева, Т. И. Канищева, В. И. Мисиков, И. И. Назарова, Т. А. Калиниченко, Н. А. Трофименко. Источник: zwonok.ucoz.ru/photo/1.",
     "year": 1970,
-    "year_label": "XX век",
-    "upscaled_file": "assets/photos_upscaled/vg-002-a06c9a22_up.jpg",
-    "upscaled_width": 1920,
-    "upscaled_height": 1459
+    "year_label": "XX век"
   },
   {
     "id": "ph-003",
@@ -1076,10 +1064,7 @@
     "verified_caption": true,
     "caption_note": "Подлинный чёрно-белый снимок с весенними ветками и флажком из альбома zwonok.ucoz.ru/photo/1.",
     "year": 1970,
-    "year_label": "XX век",
-    "upscaled_file": "assets/photos_upscaled/vg-003-4123055f_up.jpg",
-    "upscaled_width": 1920,
-    "upscaled_height": 1413
+    "year_label": "XX век"
   },
   {
     "id": "ph-007",
@@ -1609,10 +1594,7 @@
     "height": 405,
     "category": "kindergarten",
     "year": 2026,
-    "year_label": "2026",
-    "upscaled_file": "assets/photos_upscaled/vk-ds22-937cc0cb_up.jpg",
-    "upscaled_width": 1920,
-    "upscaled_height": 1440
+    "year_label": "2026"
   },
   {
     "id": "ph-ds22-022",
@@ -2083,10 +2065,7 @@
     "height": 202,
     "category": "kindergarten",
     "year": 2026,
-    "year_label": "2026",
-    "upscaled_file": "assets/photos_upscaled/vk-ds22-e6ef11ac_up.jpg",
-    "upscaled_width": 1440,
-    "upscaled_height": 808
+    "year_label": "2026"
   },
   {
     "id": "ph-ds22-056",
@@ -2143,10 +2122,7 @@
     "height": 270,
     "category": "kindergarten",
     "year": 2026,
-    "year_label": "2026",
-    "upscaled_file": "assets/photos_upscaled/vk-ds22-44aa6bdb_up.jpg",
-    "upscaled_width": 1440,
-    "upscaled_height": 1080
+    "year_label": "2026"
   },
   {
     "id": "ph-ds22-059",
@@ -2183,10 +2159,7 @@
     "height": 270,
     "category": "kindergarten",
     "year": 2026,
-    "year_label": "2026",
-    "upscaled_file": "assets/photos_upscaled/vk-ds22-07a46380_up.jpg",
-    "upscaled_width": 1440,
-    "upscaled_height": 1080
+    "year_label": "2026"
   },
   {
     "id": "ph-ds22-061",
@@ -2243,10 +2216,7 @@
     "height": 480,
     "category": "kindergarten",
     "year": 2026,
-    "year_label": "2026",
-    "upscaled_file": "assets/photos_upscaled/vk-ds22-4d16482b_up.jpg",
-    "upscaled_width": 1440,
-    "upscaled_height": 1920
+    "year_label": "2026"
   },
   {
     "id": "ph-s33b1-001",
@@ -7758,10 +7728,7 @@
     "height": 400,
     "category": "village",
     "year": 2024,
-    "year_label": "2024",
-    "upscaled_file": "assets/photos_upscaled/sw-tg-komm-1009-1_up.jpg",
-    "upscaled_width": 1908,
-    "upscaled_height": 1600
+    "year_label": "2024"
   },
   {
     "id": "ph-tgo-012",
@@ -13092,7 +13059,7 @@
     "verified_caption": false,
     "width": 800,
     "height": 600,
-    "category": "monument",
+    "category": "kindergarten",
     "year": null,
     "year_label": "Год уточняется"
   },
@@ -13109,7 +13076,7 @@
     "verified_caption": false,
     "width": 1024,
     "height": 768,
-    "category": "monument",
+    "category": "kindergarten",
     "year": null,
     "year_label": "Год уточняется"
   },
@@ -13126,7 +13093,7 @@
     "verified_caption": false,
     "width": 1024,
     "height": 768,
-    "category": "monument",
+    "category": "kindergarten",
     "year": null,
     "year_label": "Год уточняется"
   },
@@ -13143,7 +13110,7 @@
     "verified_caption": false,
     "width": 1024,
     "height": 768,
-    "category": "monument",
+    "category": "kindergarten",
     "year": null,
     "year_label": "Год уточняется"
   },

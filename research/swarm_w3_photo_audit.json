@@ -1,0 +1,119 @@
+{
+  "audited_upscales": 152,
+  "audited_photos": 822,
+  "bad_upscales": [
+    "assets/photos/tg-20260602-zarnica-1-77100d15.jpg",
+    "assets/photos/vk-semeyny-plan-2023-26563c73.jpg",
+    "assets/photos/vg-001-5faca5fd.jpg",
+    "assets/photos/vg-002-a06c9a22.jpg",
+    "assets/photos/vg-003-4123055f.jpg",
+    "assets/photos/vk-ds22-937cc0cb.jpg",
+    "assets/photos/vk-ds22-6f46f774.jpg",
+    "assets/photos/vk-ds22-e6ef11ac.jpg",
+    "assets/photos/vk-ds22-4c8bbf44.jpg",
+    "assets/photos/vk-ds22-44aa6bdb.jpg",
+    "assets/photos/vk-ds22-07a46380.jpg",
+    "assets/photos/vk-ds22-4d16482b.jpg",
+    "assets/photos/sw-tg-komm-1009-1.jpg"
+  ],
+  "bad_upscales_details": [
+    {
+      "file": "assets/photos/tg-20260602-zarnica-1-77100d15.jpg",
+      "reason": "640x308 широкое групповое фото (~35 мелких лиц): 4x апскейл делает лица восковыми/искажёнными"
+    },
+    {
+      "file": "assets/photos/vk-semeyny-plan-2023-26563c73.jpg",
+      "reason": "Генплан-схема сквера с мелким шрифтом: Real-ESRGAN искажает мелкий текст и линии чертежа"
+    },
+    {
+      "file": "assets/photos/vg-001-5faca5fd.jpg",
+      "reason": "Архивное ч/б групповое фото (оригинал уже 1600x1122): апскейл замыливает зерно и искажает черты лиц"
+    },
+    {
+      "file": "assets/photos/vg-002-a06c9a22.jpg",
+      "reason": "Архивный стенд «НАШИ УЧИТЕЛЯ» (оригинал уже 1600x1216): апскейл портит рукописные фамилии под портретами"
+    },
+    {
+      "file": "assets/photos/vg-003-4123055f.jpg",
+      "reason": "Архивное ч/б фото учителей (оригинал уже 1360x1001): апскейл добавляет восковость на лицах"
+    },
+    {
+      "file": "assets/photos/vk-ds22-937cc0cb.jpg",
+      "reason": "540x405 большое групповое фото (~40 детей): мелкие лица искажаются при 4x апскейле"
+    },
+    {
+      "file": "assets/photos/vk-ds22-6f46f774.jpg",
+      "reason": "360x270 низкое разрешение группового фото детей: 4x апскейл искажает глаза и лица"
+    },
+    {
+      "file": "assets/photos/vk-ds22-e6ef11ac.jpg",
+      "reason": "360x202 низкое разрешение утренника: 4x апскейл даёт артефакты на лицах"
+    },
+    {
+      "file": "assets/photos/vk-ds22-4c8bbf44.jpg",
+      "reason": "360x202 низкое разрешение утренника: 4x апскейл искажает мелкие лица"
+    },
+    {
+      "file": "assets/photos/vk-ds22-44aa6bdb.jpg",
+      "reason": "360x270 низкое разрешение: 4x апскейл даёт заметные искажения глаз/лиц"
+    },
+    {
+      "file": "assets/photos/vk-ds22-07a46380.jpg",
+      "reason": "360x270 низкое разрешение группового фото: 4x апскейл искажает лица"
+    },
+    {
+      "file": "assets/photos/vk-ds22-4d16482b.jpg",
+      "reason": "360x480 низкое разрешение группового фото: 4x апскейл искажает лица"
+    },
+    {
+      "file": "assets/photos/sw-tg-komm-1009-1.jpg",
+      "reason": "Паспорт объекта (сквер «Семейный») с мелким печатным текстом: Real-ESRGAN искажает буквы и телефоны"
+    }
+  ],
+  "recategorize": [
+    {
+      "file": "assets/photos/sw-shahteparh-6-1.jpg",
+      "old_cat": "monument",
+      "new_cat": "kindergarten",
+      "reason": "Выступление воскресной школы в детском саду № 22 п. Верхнегрушевский"
+    },
+    {
+      "file": "assets/photos/sw-shahteparh-6-2.jpg",
+      "old_cat": "monument",
+      "new_cat": "kindergarten",
+      "reason": "Выступление воскресной школы в детском саду № 22 п. Верхнегрушевский"
+    },
+    {
+      "file": "assets/photos/sw-shahteparh-6-4.jpg",
+      "old_cat": "monument",
+      "new_cat": "kindergarten",
+      "reason": "Выступление воскресной школы в детском саду № 22 п. Верхнегрушевский"
+    },
+    {
+      "file": "assets/photos/sw-shahteparh-6-6.jpg",
+      "old_cat": "monument",
+      "new_cat": "kindergarten",
+      "reason": "Выступление воскресной школы в детском саду № 22 п. Верхнегрушевский"
+    },
+    {
+      "file": "assets/photos/tg-ksp-20260420-monument-1-75b653c9.jpg",
+      "old_cat": "subbotnik",
+      "new_cat": "monument",
+      "reason": "Обелиск воинам ВОВ (акция «Дон помнит»)"
+    },
+    {
+      "file": "assets/photos/tg-ksp-20260420-monument-5-c8d7d7b0.jpg",
+      "old_cat": "subbotnik",
+      "new_cat": "monument",
+      "reason": "Чистка стелы обелиска перед Днём Победы"
+    },
+    {
+      "file": "assets/photos/vk-obelisk-2026-27b5ec43.jpg",
+      "old_cat": "subbotnik",
+      "new_cat": "monument",
+      "reason": "Обелиск в п. Верхнегрушевский ко Дню Победы"
+    }
+  ],
+  "remove_non_photos": [],
+  "title_fixes": []
+}
