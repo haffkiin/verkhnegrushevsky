@@ -114,5 +114,14 @@
         });
       }
     }
+
+    // Load cross-site search module on every page without editing all 6 headers
+    if (!window.VGSearch && !document.querySelector('script[data-vg-search]')) {
+      const sc = document.createElement('script');
+      sc.src = './js/search.js';
+      sc.defer = true;
+      sc.setAttribute('data-vg-search', '1');
+      document.head.appendChild(sc);
+    }
   });
 })();

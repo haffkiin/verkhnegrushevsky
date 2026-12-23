@@ -1222,6 +1222,47 @@ textarea.input {
   color: var(--color-muted);
 }
 
+/* Sticky compact TOC for history.html */
+.history-toc {
+  position: sticky;
+  top: calc(var(--nav-height) + var(--space-xs));
+  z-index: var(--z-sticky);
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  gap: var(--space-2xs);
+  padding: var(--space-xs);
+  margin-bottom: var(--space-xl);
+  background: color-mix(in oklch, var(--color-surface) 92%, transparent);
+  backdrop-filter: blur(12px);
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: var(--radius-media);
+  box-shadow: var(--shadow-card);
+}
+.history-toc::-webkit-scrollbar {
+  display: none;
+}
+.history-toc a {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 var(--space-sm);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-outlier);
+  font-size: var(--text-xs);
+  font-weight: var(--fw-strong);
+  color: var(--color-ink-2);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+}
+.history-toc a:hover {
+  background: var(--color-accent-soft);
+  color: var(--color-accent-dark);
+}
+
 /* Timeline chapters (history.html) */
 .chapter {
   display: grid;

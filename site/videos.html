@@ -70,6 +70,19 @@
       );
       text-align: center;
     }
+    .video-fallback iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+    .video-fallback__actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+    }
     .video-fallback__note {
       font-family: var(--font-outlier);
       font-size: var(--text-xs);
@@ -193,6 +206,17 @@
       return m ? m[1] : 'Без даты';
     }
 
+    function getEmbedUrl(v) {
+      const url = v.source_url || '';
+      const yt = url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([A-Za-z0-9_-]{6,})/);
+      if (yt) return `https://www.youtube-nocookie.com/embed/${yt[1]}?autoplay=1&rel=0`;
+      const vk = url.match(/(?:video|clip)(-?\d+)_(\d+)/);
+      if (vk) return `https://vkvideo.ru/video_ext.php?oid=${vk[1]}&id=${vk[2]}&hd=2&autoplay=1`;
+      const idm = (v.id || '').match(/^[vc](\d+)_(\d+)$/);
+      if (idm) return `https://vkvideo.ru/video_ext.php?oid=-${idm[1]}&id=${idm[2]}&hd=2&autoplay=1`;
+      return '';
+    }
+
     function createPosterFallback(v, isExternal) {
       const box = document.createElement('div');
       box.className = 'video-fallback';
@@ -205,18 +229,53 @@
       }
       const ov = document.createElement('div');
       ov.className = 'video-fallback__overlay';
-      const cta = document.createElement('a');
-      cta.className = 'btn btn--sm';
-      cta.href = v.source_url;
-      cta.target = '_blank';
-      cta.rel = 'noopener';
-      cta.textContent = isExternal ? 'Смотреть на YouTube' : 'Смотреть видео на ВК';
+      const actions = document.createElement('div');
+      actions.className = 'video-fallback__actions';
+
+      const embedUrl = getEmbedUrl(v);
+      const mountEmbed = () => {
+        if (!embedUrl) return;
+        const iframe = document.createElement('iframe');
+        iframe.src = embedUrl;
+        iframe.title = v.title;
+        iframe.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock;';
+        iframe.allowFullscreen = true;
+        iframe.loading = 'eager';
+        box.innerHTML = '';
+        box.appendChild(iframe);
+      };
+
+      if (embedUrl) {
+        const playBtn = document.createElement('button');
+        playBtn.type = 'button';
+        playBtn.className = 'btn btn--sm';
+        playBtn.textContent = 'Смотреть на сайте';
+        playBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          mountEmbed();
+        });
+        actions.appendChild(playBtn);
+        box.style.cursor = 'pointer';
+        box.addEventListener('click', (e) => {
+          if (e.target.closest('a, button')) return;
+          mountEmbed();
+        });
+      }
+
+      const origLink = document.createElement('a');
+      origLink.className = embedUrl ? 'btn btn--outline btn--sm' : 'btn btn--sm';
+      origLink.href = v.source_url;
+      origLink.target = '_blank';
+      origLink.rel = 'noopener';
+      origLink.textContent = 'Открыть оригинал';
+      actions.appendChild(origLink);
+
       const note = document.createElement('span');
       note.className = 'video-fallback__note';
       note.textContent = isExternal
-        ? `Внешний ролик (${v.source_site || 'YouTube'})`
-        : 'Веб-версия портала (локальные MP4 играют при запуске с диска)';
-      ov.append(cta, note);
+        ? `Встроенный плеер (${v.source_site || 'YouTube'})`
+        : 'Встроенный плеер ВК (локальные MP4 играют при запуске с диска)';
+      ov.append(actions, note);
       box.appendChild(ov);
       return box;
     }
@@ -236,7 +295,7 @@
       const totalMb = list.reduce((s, v) => s + (v.size_mb || 0), 0).toFixed(1);
       countEl.textContent = localMp4Available
         ? `Показано ${list.length} роликов (${localCount} локальных MP4, ${totalMb} МБ${extCount ? `, +${extCount} YouTube` : ''})`
-        : `Показано ${list.length} роликов (онлайн-версия: постеры и прямой переход к первоисточнику; локальные MP4 ${totalMb} МБ доступны при запуске с диска)`;
+        : `Показано ${list.length} роликов (онлайн-версия: встроенный плеер ВК и YouTube прямо на сайте; локальные MP4 ${totalMb} МБ доступны при запуске с диска)`;
       grid.innerHTML = '';
       if (!list.length) {
         const p = document.createElement('p');

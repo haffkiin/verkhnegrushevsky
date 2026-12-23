@@ -23,8 +23,8 @@
 ├── site/                    # Статический сайт (публикуется на GitHub Pages)
 │   ├── index.html           # Главная страница-альманах
 │   ├── history.html         # Летопись, здания совхоза № 10, 1943 г., устная память
-│   ├── archive.html         # Фотоархив (929 уникальных живых фото, 141 AI-апскейл)
-│   ├── videos.html          # Видеоархив (58 роликов: 55 VK MP4 + 3 YouTube; фолбэк-постеры на Pages)
+│   ├── archive.html         # Фотоархив (1 009 уникальных живых фото, WebP-превью, 141 AI-апскейл)
+│   ├── videos.html          # Видеоархив (60 роликов: 57 VK MP4 + 3 YouTube; VK/YouTube iframe на Pages)
 │   ├── school.html          # Витрина МБОУ СОШ № 33 им. Н. П. Ксагорариса (297 ссылок)
 │   ├── guide.html           # Путеводитель 0–100, службы, OSM-карта, Тетрадь памяти
 │   ├── tokens.css           # Дизайн-токены Solstice (:root)
@@ -34,15 +34,17 @@
 │   │   ├── shared.js        # Навигация, погода Open-Meteo, TTS, общие утилиты
 │   │   └── map.js           # Интерактивная векторная карта OpenStreetMap
 │   ├── data/                # Единые JSON-датасеты сайта
-│   │   ├── photos.json      # 929 записей
-│   │   ├── videos.json      # 58 записей (55 локальных MP4 + 3 YouTube)
+│   │   ├── photos.json      # 1 009 записей (с полем thumb)
+│   │   ├── videos.json      # 60 записей (57 локальных MP4 + 3 YouTube)
+│   │   ├── search_index.json# 1 476 записей сквозного поиска (Ctrl+K)
 │   │   ├── news.json        # 68 событий
 │   │   ├── school_links.json# 297 ссылок zwonok.ucoz.ru
 │   │   └── map_data.json    # Векторы OSM (дороги, здания, водотоки, POI)
 │   └── assets/
-│       ├── photos/          # Оригиналы 929 фото
+│       ├── photos/          # Оригиналы 1 009 фото + hero-1..3.webp (1920px)
+│       ├── thumbs/          # 1 009 лёгких WebP-превью (480px, ~29 КБ)
 │       ├── photos_upscaled/ # 141 чистый AI-апскейл Real-ESRGAN (x4plus, RTX 4060)
-│       └── videos/          # 58 JPG-постеров (+ 55 локальных .mp4, исключённых из Git)
+│       └── videos/          # 60 JPG-постеров (+ 57 локальных .mp4, исключённых из Git)
 ├── scripts/                 # Пайплайн сбора, очистки, апскейла и проверок (72 скрипта)
 ├── research/                # Сырые выгрузки, паспорта, отчёты роя (swarm_*.json/.md)
 ├── tools/realesrgan/        # Локальный Real-ESRGAN NCNN Vulkan (исключён из Git)

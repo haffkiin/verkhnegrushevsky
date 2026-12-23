@@ -707,5 +707,29 @@
     "thumb": "assets/videos/yt_fnMnLcC4NP8.jpg",
     "source_site": "YouTube (Телекомпания Видеотон)",
     "source_url": "https://www.youtube.com/watch?v=fnMnLcC4NP8"
+  },
+  {
+    "id": "v211382737_456239245",
+    "kind": "video",
+    "title": "Флешмоб МойЩитЯпривит",
+    "date": "21.04.2026",
+    "duration": "0:59",
+    "file": "assets/videos/v211382737_456239245.mp4",
+    "thumb": "assets/videos/v211382737_456239245.jpg",
+    "size_mb": 7.93,
+    "source_url": "https://vkvideo.ru/video-211382737_456239245",
+    "source_site": "vk.ru/ssh33"
+  },
+  {
+    "id": "v211382737_456239247",
+    "kind": "video",
+    "title": "Видео МБОУ СОШ № 33 (4 мая 2026)",
+    "date": "04.05.2026",
+    "duration": "2:10",
+    "file": "assets/videos/v211382737_456239247.mp4",
+    "thumb": "assets/videos/v211382737_456239247.jpg",
+    "size_mb": 23.72,
+    "source_url": "https://vkvideo.ru/video-211382737_456239247",
+    "source_site": "vk.ru/ssh33"
   }
 ]

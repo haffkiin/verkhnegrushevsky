@@ -237,8 +237,13 @@
       <div class="container split">
         <div>
           <h2 id="memory-title">Тетрадь памяти 2026</h2>
-          <p style="margin-top: var(--space-md);">Запишите воспоминание семьи, историю улицы, имя ветерана или подпись к старой фотографии. Записи сохраняются <strong>только локально в вашем браузере</strong> и не отправляются на сервер. Нажмите «Скачать файл», чтобы передать заметки в школьный музей или на обновление портала.</p>
-          <button class="btn btn--outline" type="button" id="export-memories" style="margin-top: var(--space-lg);">Скачать заметки (JSON)</button>
+          <p style="margin-top: var(--space-md);">Запишите воспоминание семьи, историю улицы, имя ветерана или подпись к старой фотографии. Записи сохраняются <strong>локально в вашем браузере</strong>. Нажмите «Отправить историю в архив посёлка», чтобы открыть готовую заявку на GitHub, либо скопируйте текст или скачайте файл JSON для передачи в школьный музей.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-lg);">
+            <button class="btn" type="button" id="submit-memory-issue">Отправить историю / фото в архив посёлка</button>
+            <button class="btn btn--outline" type="button" id="copy-memories">Скопировать для отправки</button>
+            <button class="btn btn--outline" type="button" id="export-memories">Скачать заметки (JSON)</button>
+          </div>
+          <p class="small" id="memory-share-status" aria-live="polite" style="margin-top: var(--space-xs);"></p>
         </div>
         <div class="well well--tight">
           <form id="memory-form" data-endpoint="" novalidate>
@@ -453,6 +458,49 @@
       memForm.reset();
       memHelp.textContent = 'Сохранено только в этом браузере. Никакие данные на сервер не отправлялись.';
       renderMemories();
+    });
+    function formatMemoriesText() {
+      const authorInput = document.getElementById('mem-author').value.trim();
+      const eraInput = document.getElementById('mem-era').value.trim();
+      const textInput = document.getElementById('mem-text').value.trim();
+      const items = loadMemories();
+      if (textInput) {
+        return {
+          title: `История для архива: ${authorInput || 'житель посёлка'}${eraInput ? ' (' + eraInput + ')' : ''}`,
+          body: `Автор: ${authorInput || 'не указан'}\nГоды / место: ${eraInput || 'не указаны'}\n\nИстория:\n${textInput}\n\n(Если хотите прикрепить старое фото, перетащите его прямо в это сообщение.)`,
+        };
+      }
+      if (items.length) {
+        const latest = items[0];
+        const allText = items
+          .map((m, i) => `${i + 1}. ${m.author}${m.era ? ' (' + m.era + ')' : ''}\n${m.text}`)
+          .join('\n\n---\n\n');
+        return {
+          title: `История для архива: ${latest.author}${latest.era ? ' (' + latest.era + ')' : ''}`,
+          body: `${allText}\n\n(Если хотите прикрепить старое фото, перетащите его прямо в это сообщение.)`,
+        };
+      }
+      return {
+        title: 'История / фото для архива п. Верхнегрушевский',
+        body: 'Автор: \nГоды / место: \n\nИстория:\n\n(Перетащите старое фото прямо в это сообщение.)',
+      };
+    }
+    const shareStatus = document.getElementById('memory-share-status');
+    document.getElementById('submit-memory-issue').addEventListener('click', () => {
+      const payload = formatMemoriesText();
+      const url = `https://github.com/haffkiin/verkhnegrushevsky/issues/new?title=${encodeURIComponent(payload.title)}&body=${encodeURIComponent(payload.body)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+      if (shareStatus) shareStatus.textContent = 'Открыта предзаполненная заявка в архив посёлка (GitHub Issue).';
+    });
+    document.getElementById('copy-memories').addEventListener('click', async () => {
+      const payload = formatMemoriesText();
+      const full = `${payload.title}\n\n${payload.body}`;
+      try {
+        await navigator.clipboard.writeText(full);
+        if (shareStatus) shareStatus.textContent = 'Текст истории скопирован в буфер обмена.';
+      } catch (_) {
+        if (shareStatus) shareStatus.textContent = 'Не удалось скопировать автоматически. Выделите текст вручную.';
+      }
     });
     document.getElementById('export-memories').addEventListener('click', () => {
       const blob = new Blob([JSON.stringify(loadMemories(), null, 2)], { type: 'application/json;charset=utf-8' });
